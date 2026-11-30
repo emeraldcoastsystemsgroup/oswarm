@@ -1,9 +1,31 @@
 # oswarm
 
-oswarm is a self-hosted kernel for running AI-assisted applications for the people in your
-household, team or company. One container image holds the kernel, the browser platform and the
-pinned runtimes; applications come from a public catalog and run in isolated sandboxes; an
-assistant, Jarvis, works across them. You bring your own AI provider and your own PostgreSQL.
+oswarm brings your applications, specialist AI assistants and connected computers into one
+self-hosted workspace. Work with Jarvis across your day, learning, career and creative
+projects, while each application keeps its own records and tools. Choose your AI providers
+and connect supported computers through Orbit with permissions you manage.
+
+## What you can use it for
+
+| Part of your day | Applications to explore | Work they support |
+| --- | --- | --- |
+| Home and everyday life | Calendar, Smart Home and Marquee | Organize your day, find connected devices and plan what to watch. |
+| Learning | Little Monsters | Lessons, practice, flashcards and a tutor working with class materials. |
+| Work and opportunity | Intelligent Career, Finance and Intelligent Operations | Organize a job search, understand household money and investigate operational alerts. |
+| Create and make | Create, Presentations, Scene Studio and CAD Studio | Work on images, decks, 3D scenes and engineering documents in the applications that own them. |
+
+These are examples from the application catalog. Availability depends on the server version,
+selected catalog, application access and required connections. Read the
+[product guide](docs/product.md) for example workflows and the
+[published-component guide](docs/releases-and-compatibility.md) for version boundaries.
+See the [product tour and screenshots](https://oswarm.ai/) for the workspace in use.
+
+## The workspace and this repository
+
+**Swarm** runs the server. **Jarvis** is its workspace assistant; applications can provide
+their own specialists. **Orbit** connects a supported computer and browser. Install
+applications from the public catalog as you need them. The guided server installer prepares
+the database; you supply your AI provider connection.
 
 This repository is the distribution: the installers, the Kubernetes templates, the Terraform
 module and the documentation. The kernel ships only as a published container image,
@@ -13,6 +35,8 @@ module and the documentation. The kernel ships only as a published container ima
 
 | You want to… | Read |
 | --- | --- |
+| See the product and example workflows | [Product guide](docs/product.md) |
+| Find the current distribution and distinguish legacy resources | [Repository and release guide](docs/releases-and-compatibility.md) |
 | Understand the server, Jarvis, applications and Orbit | [Product overview](docs/overview.md) |
 | Set up your first working workspace | [Getting started](docs/getting-started.md) |
 | Choose and install applications | [Application guide](docs/applications/using-applications.md) and [public catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps) |
