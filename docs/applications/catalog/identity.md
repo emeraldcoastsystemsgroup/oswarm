@@ -35,7 +35,7 @@ Declared server capabilities: `test-catalog`, `app-dependencies`, `jarvis-briefi
 
 This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
 
-No migrations are declared at this snapshot; that alone does not establish that the app, a member app or its external provider retains no data. 
+No migrations are declared at this snapshot; that alone does not establish that the app, a member app or its external provider retains no data.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

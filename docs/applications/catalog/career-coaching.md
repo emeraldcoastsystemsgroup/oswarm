@@ -35,7 +35,7 @@ Declared server capabilities: `app-dependencies`, `test-catalog`, `application-a
 
 The authorization catalog declares `coaching-share` (own), `coaching-card` (own), `coaching-summary` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `person`. The package declares 1 migration file; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/career-coaching/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `cc_people`, `cc_coach_codes`, `cc_previews`, `cc_links`, `cc_snapshots`, `cc_link_drops`. 
+Manifest scope: `person`. The package declares 1 migration file; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/career-coaching/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `cc_people`, `cc_coach_codes`, `cc_previews`, `cc_links`, `cc_snapshots`, `cc_link_drops`.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

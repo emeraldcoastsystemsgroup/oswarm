@@ -37,7 +37,7 @@ Declared server capabilities: `application-authorization`, `test-catalog`, `app-
 
 The authorization catalog declares `documents` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `public`. The package declares 6 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/pdf-workbench/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `pdf_blobs`, `pdf_chunks`, `pdf_sources`, `pdf_documents`, `pdf_revisions`, `pdf_revision_sources`, `pdf_requests`, `pdf_jobs` (see migrations for the rest). It also declares lasting file storage. 
+Manifest scope: `public`. The package declares 6 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/pdf-workbench/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `pdf_blobs`, `pdf_chunks`, `pdf_sources`, `pdf_documents`, `pdf_revisions`, `pdf_revision_sources`, `pdf_requests`, `pdf_jobs` (see migrations for the rest). It also declares lasting file storage.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

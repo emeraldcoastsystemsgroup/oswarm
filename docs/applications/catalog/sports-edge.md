@@ -37,7 +37,7 @@ Declared network destinations: `site.api.espn.com`, `sports.core.api.espn.com`. 
 
 This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
 
-The package declares 6 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/sports-edge/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `sports_followed_teams`, `sports_ratings_cache`, `sports_previews`, `sports_settings`, `sports_predictions`, `sports_fantasy_leagues`, `sports_fantasy_projections`, `sports_fantasy_calls` (see migrations for the rest). 
+The package declares 6 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/sports-edge/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `sports_followed_teams`, `sports_ratings_cache`, `sports_previews`, `sports_settings`, `sports_predictions`, `sports_fantasy_leagues`, `sports_fantasy_projections`, `sports_fantasy_calls` (see migrations for the rest).
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

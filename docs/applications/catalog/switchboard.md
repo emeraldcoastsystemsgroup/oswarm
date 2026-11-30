@@ -37,7 +37,7 @@ Declared network destinations: `gmail.googleapis.com`, `www.googleapis.com`, `gr
 
 This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
 
-The package declares 3 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/switchboard/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `oshal_switchboard_reply_outbox`, `oshal_switchboard_stream_posts`, `oshal_switchboard_stream_variants`, `oshal_switchboard_stream_revisions`, `plus`, `oshal_switchboard_scheduled_posts`, `oshal_switchboard_workspaces`, `oshal_switchboard_workspace_accounts`. 
+The package declares 3 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/switchboard/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `oshal_switchboard_reply_outbox`, `oshal_switchboard_stream_posts`, `oshal_switchboard_stream_variants`, `oshal_switchboard_stream_revisions`, `plus`, `oshal_switchboard_scheduled_posts`, `oshal_switchboard_workspaces`, `oshal_switchboard_workspace_accounts`.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

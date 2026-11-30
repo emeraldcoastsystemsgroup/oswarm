@@ -37,7 +37,7 @@ Declared network destinations: `www.sec.gov`, `data.sec.gov`, `finnhub.io`, `mba
 
 This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
 
-The package declares 14 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/trading/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `oshal_trading_watchlist`, `trading_paper_config`, `trading_paper_account`, `trading_paper_positions`, `trading_paper_orders`, `trading_paper_decisions`, `trading_paper_ticks`, `trading_paper_equity_daily` (see migrations for the rest). It also declares lasting file storage. 
+The package declares 14 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/trading/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `oshal_trading_watchlist`, `trading_paper_config`, `trading_paper_account`, `trading_paper_positions`, `trading_paper_orders`, `trading_paper_decisions`, `trading_paper_ticks`, `trading_paper_equity_daily` (see migrations for the rest). It also declares lasting file storage.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

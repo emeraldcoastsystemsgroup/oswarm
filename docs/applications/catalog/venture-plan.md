@@ -37,7 +37,7 @@ Declared server capabilities: `test-catalog`, `deck-generation`, `notifications`
 
 The authorization catalog declares `venture` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `person`. The package declares 8 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/venture-plan/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `venture_ventures`, `venture_assumptions`, `venture_scenarios`, `venture_runs`, `venture_vendors`, `venture_bom_lines`, `venture_quotes`, `venture_schedule_tasks` (see migrations for the rest). 
+Manifest scope: `person`. The package declares 8 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/venture-plan/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `venture_ventures`, `venture_assumptions`, `venture_scenarios`, `venture_runs`, `venture_vendors`, `venture_bom_lines`, `venture_quotes`, `venture_schedule_tasks` (see migrations for the rest).
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

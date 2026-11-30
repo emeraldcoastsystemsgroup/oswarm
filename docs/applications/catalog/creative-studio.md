@@ -37,7 +37,7 @@ Declared server capabilities: `test-catalog`, `app-dependencies`, `application-a
 
 The authorization catalog declares `sources` (own), `legacy` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `public`. The package declares 6 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/creative-studio/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `story_source_projects`, `story_source_revisions`, `story_source_assets`, `story_source_chunks`, `story_source_references`, `story_source_requests`, `story_source_comments`, `story_source_builds` (see migrations for the rest). It also declares lasting file storage. 
+Manifest scope: `public`. The package declares 6 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/creative-studio/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `story_source_projects`, `story_source_revisions`, `story_source_assets`, `story_source_chunks`, `story_source_references`, `story_source_requests`, `story_source_comments`, `story_source_builds` (see migrations for the rest). It also declares lasting file storage.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

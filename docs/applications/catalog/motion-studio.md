@@ -37,7 +37,7 @@ Declared server capabilities: `application-authorization`, `test-catalog`, `app-
 
 The authorization catalog declares `projects` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `public`. The package declares 4 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/motion-studio/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `motion_blob_epochs`, `motion_projects`, `motion_assets`, `motion_revisions`, `motion_revision_assets`, `motion_requests`, `motion_media_assets`, `motion_revision_media_assets`. It also declares lasting file storage. 
+Manifest scope: `public`. The package declares 4 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/motion-studio/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `motion_blob_epochs`, `motion_projects`, `motion_assets`, `motion_revisions`, `motion_revision_assets`, `motion_requests`, `motion_media_assets`, `motion_revision_media_assets`. It also declares lasting file storage.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

@@ -37,7 +37,7 @@ Declared server capabilities: `app-dependencies`, `test-catalog`, `authenticated
 
 The authorization catalog declares `lora` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-The package declares 12 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/lora/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `oshal_lora_characters`, `oshal_lora_models`, `oshal_lora_scores`, `oshal_lora_cell_images`, `oshal_lora_dataset_images`, `oshal_lora_dataset_staging`, `oshal_lora_callback_grants`, `oshal_lora_callback_nonces` (see migrations for the rest). 
+The package declares 12 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/lora/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `oshal_lora_characters`, `oshal_lora_models`, `oshal_lora_scores`, `oshal_lora_cell_images`, `oshal_lora_dataset_images`, `oshal_lora_dataset_staging`, `oshal_lora_callback_grants`, `oshal_lora_callback_nonces` (see migrations for the rest).
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

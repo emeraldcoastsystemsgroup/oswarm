@@ -37,7 +37,7 @@ Declared server capabilities: `test-catalog`, `application-authorization`, `auth
 
 The authorization catalog declares `projects` (own), `brand` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `public`. The package declares 9 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/create/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `create_projects`, `create_project_revisions`, `create_project_assets`, `create_project_revision_assets`, `create_brand_kits`, `create_region_edits`, `create_native_images`, `create_native_image_parts` (see migrations for the rest). 
+Manifest scope: `public`. The package declares 9 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/create/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `create_projects`, `create_project_revisions`, `create_project_assets`, `create_project_revision_assets`, `create_brand_kits`, `create_region_edits`, `create_native_images`, `create_native_image_parts` (see migrations for the rest).
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

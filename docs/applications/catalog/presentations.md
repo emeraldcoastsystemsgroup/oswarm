@@ -39,7 +39,7 @@ Declared network destinations: `gmail.googleapis.com`, `graph.microsoft.com`, `s
 
 The authorization catalog declares `documents` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-The package declares 7 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/presentations/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `oshal_presentations`, `office_editor_originals`, `office_editor_original_parts`, `office_editor_documents`, `office_editor_revisions`, `office_editor_requests`, `office_editor_exports`, `office_editor_shares` (see migrations for the rest). It also declares lasting file storage. 
+The package declares 7 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/presentations/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `oshal_presentations`, `office_editor_originals`, `office_editor_original_parts`, `office_editor_documents`, `office_editor_revisions`, `office_editor_requests`, `office_editor_exports`, `office_editor_shares` (see migrations for the rest). It also declares lasting file storage.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

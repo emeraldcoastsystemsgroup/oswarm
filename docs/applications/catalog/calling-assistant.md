@@ -37,7 +37,7 @@ Declared server capabilities: `voice`, `application-authorization`, `package-too
 
 The authorization catalog declares `calling` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `person`. The package declares 1 migration file; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/calling-assistant/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `calling_settings`, `calling_runs`, `calling_turns`, `calling_events`. 
+Manifest scope: `person`. The package declares 1 migration file; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/calling-assistant/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `calling_settings`, `calling_runs`, `calling_turns`, `calling_events`.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

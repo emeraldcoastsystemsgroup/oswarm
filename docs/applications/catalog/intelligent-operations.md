@@ -37,7 +37,7 @@ Declared server capabilities: `application-authorization`, `experience`, `app-de
 
 The authorization catalog declares `application` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `public`. The package declares 31 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/intelligent-operations/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `operations_deliveries`, `operations_delivery_attempts`, `operations_processing`, `operations_topology_scans`, `operations_topology_decisions`, `operations_policies`, `operations_policy_bindings`, `operations_filter_decisions` (see migrations for the rest). 
+Manifest scope: `public`. The package declares 31 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/intelligent-operations/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `operations_deliveries`, `operations_delivery_attempts`, `operations_processing`, `operations_topology_scans`, `operations_topology_decisions`, `operations_policies`, `operations_policy_bindings`, `operations_filter_decisions` (see migrations for the rest).
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

@@ -35,7 +35,7 @@ Declared server capabilities: `rag`, `app-dependencies`, `test-catalog`, `packag
 
 The authorization catalog declares `workspace` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `operator`. No migrations are declared at this snapshot; that alone does not establish that the app, a member app or its external provider retains no data. Declared knowledge collections: `dev-workspace-*`. 
+Manifest scope: `operator`. No migrations are declared at this snapshot; that alone does not establish that the app, a member app or its external provider retains no data. Declared knowledge collections: `dev-workspace-*`.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 

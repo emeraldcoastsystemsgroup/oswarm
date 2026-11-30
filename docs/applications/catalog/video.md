@@ -37,7 +37,7 @@ Declared server capabilities: `media-generation`, `storage`, `app-dependencies`,
 
 The authorization catalog declares `studio` (own), `editor` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-The package declares 8 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/video/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `video_series`, `video_episodes`, `video_pump_shows`, `video_pump_runs`, `video_edit_projects`, `video_edit_revisions`, `video_edit_assets`, `video_edit_revision_assets` (see migrations for the rest). It also declares lasting file storage. 
+The package declares 8 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/video/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `video_series`, `video_episodes`, `video_pump_shows`, `video_pump_runs`, `video_edit_projects`, `video_edit_revisions`, `video_edit_assets`, `video_edit_revision_assets` (see migrations for the rest). It also declares lasting file storage.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 
