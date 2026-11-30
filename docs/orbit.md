@@ -52,6 +52,13 @@ the [Kubernetes guide](../install/kubernetes/README.md).
 
 ## Verification scope
 
+The [November 30 public-release check](release-validation-2026-11-30.md) exercised
+the checksum-verified Orbit **0.7.40 npm archive** against the default server
+image and catalog: enrollment, private credential storage, profile reading and
+idle polling passed with control disabled. It did not exercise Electron,
+desktop application controls or browser installation. The older, separately
+qualified installer scope below remains specific to its named version.
+
 The 0.7.1 Windows x64 installer passed actual installation, first-run setup,
 Chrome/Edge native-host registration for the assigned store item, native
 messaging, and uninstall on a disposable Windows runner. The Linux x64 and ARM64

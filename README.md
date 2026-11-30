@@ -39,7 +39,7 @@ module and the documentation. The kernel ships only as a published container ima
 | Find the current distribution and distinguish legacy resources | [Repository and release guide](docs/releases-and-compatibility.md) |
 | Understand the server, Jarvis, applications and Orbit | [Product overview](docs/overview.md) |
 | Set up your first working workspace | [Getting started](docs/getting-started.md) |
-| Choose and install applications | [Application guide](docs/applications/using-applications.md) and [public catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps) |
+| Choose and install applications | [Application product pages](docs/applications/catalog/README.md), [using applications](docs/applications/using-applications.md) and [public catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps) |
 | Connect a computer | [Orbit setup](docs/orbit.md) |
 | Build an application using public resources | [Application authoring](docs/applications/authoring.md) |
 | Check status, troubleshoot or report a problem | [Operations](docs/operations/everyday.md), [troubleshooting](docs/troubleshooting.md), [support](docs/support.md) |

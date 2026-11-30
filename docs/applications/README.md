@@ -2,6 +2,9 @@
 
 For people installing and using applications:
 
+- [Application product pages](catalog/README.md): purpose, first workflows,
+  prerequisites, access, data and version boundaries for every reviewed public package.
+
 - [Product workflows](../product.md): what the applications are for and where to start.
 - [Published components and compatibility](../releases-and-compatibility.md): the
   default catalog, newer snapshots and legacy guidance.

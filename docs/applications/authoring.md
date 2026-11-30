@@ -33,7 +33,8 @@ that image. Record both results with the exact package and catalog versions.
 | --- | --- |
 | [Public catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps) | Find existing tools and comparable applications before writing another one. |
 | [hello-oshal](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/main/hello-oshal) | Inspect a small package with a manifest, browser surface, routes and tests. |
-| [BUILDING-EXTENSIONS.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/BUILDING-EXTENSIONS.md) | Detailed manifest fields, package layout and authoring conventions. |
+| [NATIVE-APPLICATIONS.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/NATIVE-APPLICATIONS.md) | Native package contract, route factories, identity/data/network boundaries and a public-only install/reload walkthrough. |
+| [BUILDING-EXTENSIONS.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/BUILDING-EXTENSIONS.md) | Historical source-runtime reference and the maintained engine-container rules, under explicit labels. |
 | [SCHEMAS.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/SCHEMAS.md) | The catalog's schema documentation. |
 | [CONTRIBUTING.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/CONTRIBUTING.md) | Current contribution and validation requirements for that repository. |
 
@@ -85,6 +86,15 @@ code is not a connection declaration. Authenticated routes and caller-owned data
 need explicit coverage in the package's tests.
 
 ## Validate against the server you intend to support
+
+The distribution includes [test-native-package-release.py](../../scripts/test-native-package-release.py),
+a public-only Linux acceptance test requiring Docker Compose, Git and Python 3.
+Run it from a distribution checkout with `python3 scripts/test-native-package-release.py`.
+It creates an isolated server and example catalog, exercises confirmation,
+installation, the actual sandboxed page/API, authentication and reload, then
+removes its own containers and volumes. Its nonsecret JSON receipt records the
+server and catalog identities. Read the [November 30 result](../release-validation-2026-11-30.md)
+for the exact tested scope.
 
 Run the package's documented tests and the catalog's required contribution checks.
 Use a separate test installation and disposable data for installation, upgrade,

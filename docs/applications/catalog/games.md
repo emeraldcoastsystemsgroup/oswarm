@@ -1,0 +1,46 @@
+# Games
+
+A focused cockpit toolbar with direct launchers for the AI Dungeon Master and Game Show.
+
+Package `games`, version **1.1.1**, suite `ai-creative`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/games/oshal-app.yaml).
+
+## First workflow
+
+1. Open Games and choose D&D or Game Show.
+2. Start the game in its owning application; saved sessions and multiplayer rules belong to that game.
+
+Open **D&D** (`/api/dnd/table`), **Game Show** (`/api/game-show/stage`). Paths are relative to your own server and still require its normal access checks.
+
+## Setup and prerequisites
+
+Install through App Loader, review the source and readiness result, and assign access before opening the app.
+
+| Requirement | Declaration at this snapshot |
+| --- | --- |
+| Required applications | None declared |
+| Required connectors | None declared |
+| Required tools | None declared |
+| Optional applications | [Dungeon Master](dnd.md), [Game Show](game-show.md) |
+| Optional connectors | None declared |
+
+An optional connection can be essential to a particular feature even when the package itself installs without it. Configure the connection for the person doing the work; check the [package setup notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/games/README.md) for feature-specific requirements.
+
+The manifest declares **32–128 MiB** of package memory (declared). This is a package estimate, not measured whole-server capacity or engine qualification.
+
+Declared server capabilities: `app-dependencies`. A newer capability declaration does not add that capability to an older server image.
+
+## Access and data
+
+This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
+
+Manifest scope: `public`. This collection delegates work and records to its member applications; removing the collection does not by itself establish removal of member data. No migrations are declared at this snapshot; that alone does not establish that the app, a member app or its external provider retains no data. 
+
+Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
+
+## Version and verification boundary
+
+The default installer catalog contains **1.1.1** of this package. Its version matches this page, but matching version strings alone are not an acceptance result. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
+
+No Test Lab catalog is declared in this snapshot. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/audits/games.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
+
+[Full package notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/games/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/games/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)

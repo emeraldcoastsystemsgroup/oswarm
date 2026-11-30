@@ -1,0 +1,43 @@
+# Public product documentation completion ledger
+
+This ledger tracks the full product/distribution documentation review requested
+November 30, 2026. The work preserves private source, repository visibility,
+licences, existing installer selections and running services.
+
+| Stage | Delivered result | Evidence |
+| --- | --- | --- |
+| 1. Product narrative and repository strategy | Product-first distribution README, practical product guide, repository roles and a recorded distribution decision. Public package exports remain separate from private development history. | [Product](product.md), [strategy review](public-product-strategy.md), [repository/compatibility guide](releases-and-compatibility.md); oswarm PRs [#2](https://github.com/emeraldcoastsystemsgroup/oswarm/pull/2) and [#3](https://github.com/emeraldcoastsystemsgroup/oswarm/pull/3). |
+| 2. Installation, first use and operation | Connected guides for first run, providers, application selection/access, day-two operations, troubleshooting, FAQ and support; download/checksum guidance. | [Documentation index](README.md), [getting started](getting-started.md), [release downloads](https://github.com/emeraldcoastsystemsgroup/oswarm-releases), releases [PR #1](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/pull/1). |
+| 3. Legacy entry points | Prominent current-distribution notice before the legacy README's old installation instructions; repository descriptions/homepages distinguish product, catalog, downloads and legacy source. | Legacy [PR #1141](https://github.com/emeraldcoastsystemsgroup/oshal/pull/1141), merge `5f02694e`; history and AGPL licence preserved. |
+| 4. Release alignment and actual readiness results | Exact image/catalog/companion identities, default-versus-newer application version matrix, isolated installer lifecycle and native example tests, and real protocol checks using the published Orbit artifact. Existing defaults retained. | [Validation report](release-validation-2026-11-30.md) and its nonsecret receipts; reproducible [installer test](../scripts/test-install.sh), [native test](../scripts/test-native-package-release.py) and [Orbit protocol test](../scripts/test-orbit-release.cjs). |
+| 5. Native application authoring from public resources | Current package contract, factories, access/data/network boundaries, accurate source capture, read-only development mount, confirmation/preview/install/reload workflow and public example tests. Historical core-CLI material is explicitly labelled. | [Authoring entry](applications/authoring.md), public [native guide](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/NATIVE-APPLICATIONS.md), [historical reference](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/BUILDING-EXTENSIONS.md). |
+| 6. Application-level product coverage | Individual pages for all 90 packages in reviewed public snapshot `850810a6`: purpose, tailored first workflow, requirements/resources, roles, data/lifecycle, exact version boundary and evidence scope. Groups, experience shells and background services are distinguished. | [Application index and version matrix](applications/catalog/README.md); maintained source copy exported as [PRODUCT-GUIDE.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/PRODUCT-GUIDE.md). |
+| 7. Publication, source preservation and maintenance | Documentation preserved in authoritative application source, exported through the existing sanitizer/publication gates; distribution changes pass its publish gate and land through PRs. Update/evidence rules are recorded. | Source/publication receipts below; [maintenance rules](public-product-strategy.md#keeping-this-accurate). |
+
+## Validation scope
+
+The installer lifecycle passed on Linux x64. The native acceptance run passed
+14 checks including fixture cleanup. The unmodified compiled module from the
+checksum-verified public Orbit 0.7.40 npm archive passed four real protocol
+checks with control disabled. The documented public example's two source-test
+files passed 12 tests with no skips. Product-page completeness and pinned/local
+links were checked separately.
+
+These results establish their named boundaries. They do not certify every
+application, provider or engine workflow, every OS installer, browser add-on
+installation or desktop Blender control. Application pages label that distinction
+explicitly. Live-service usability work has its own versioned evidence.
+
+## Source and publication receipts
+
+The earlier unpushed documentation copy was reconciled into the maintained
+application source; the public catalog receives a sanitized snapshot rather
+than that private development history. Its source `README.md`,
+`GETTING-STARTED.md`, `BUILDING-EXTENSIONS.md`, `NATIVE-APPLICATIONS.md` and
+`PRODUCT-GUIDE.md` preserve the documentation. Existing technical package notes,
+generated catalog sections and engine reference anchors remain available.
+
+The release decision does not change the installer image or catalog pin, deploy
+a server, rewrite the website, change a repository's visibility or change any
+licence. The website's older run-local instructions are identified in the strategy
+review; the current repository installation guide is the documented route.

@@ -1,0 +1,52 @@
+# Intelligent Career
+
+Search employers' public job feeds, score selected recent openings against your private career profile, and save jobs to your board. Move a selected job to your submission queue, choose any other experience to include, generate and review its résumé and cover letter, then approve submission. Prepare for interviews after submitting. Track recorded applications and matching email updates in your private workspace. Your main résumé is one record: edit it as a Word document on the My résumé page or job by job on Work history, and each shows what the other saved. Work history also holds your expanded experience: the client engagements you did under each job, and your client accounts. One concierge on every page, and through Jarvis, reads and changes anything in Career for you: your saved jobs and applications, your résumé and work history, your settings, the companies you want and your recruiters. A change to your résumé, and anything that spends or sends, waits for your approval, with Undo. The Download my data page lists every role, bullet, skill and history record Career keeps for you, with Download and Print.
+
+Package `career-hunter`, version **1.80.15**, suite `ai-knowledge`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/career-hunter/oshal-app.yaml).
+
+## First workflow
+
+1. Complete your career record and job preferences, then search and save a relevant opening to My jobs.
+2. Review the job's prepared documents and submission activity; approve the specific application before a connected device acts.
+
+Open **Home** (`/api/career-hunter/home`), **Career Review** (`/api/career-hunter/review`), **Find jobs** (`/api/career-hunter/search-ui`), **My jobs** (`/api/career-hunter/board-native`), **Submission activity** (`/api/career-hunter/submissions`), **Recruiters** (`/api/career-hunter/recruiters-ui`); see the manifest for all 16 declared destinations. Paths are relative to your own server and still require its normal access checks.
+
+## Setup and prerequisites
+
+Install through App Loader, review the source and readiness result, and assign access before opening the app.
+
+| Requirement | Declaration at this snapshot |
+| --- | --- |
+| Required applications | None declared |
+| Required connectors | None declared |
+| Required tools | None declared |
+| Optional applications | [Portrait Studio](portrait-studio.md), [AI Office](presentations.md), [Social](social.md) |
+| Optional connectors | `anthropic`, `firecrawl`, `google`, `twilio` |
+
+An optional connection can be essential to a particular feature even when the package itself installs without it. Configure the connection for the person doing the work; check the [package setup notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/career-hunter/README.md) for feature-specific requirements.
+
+The manifest declares **64–256 MiB** of package memory (declared). This is a package estimate, not measured whole-server capacity or engine qualification.
+
+AI use is itemized in the manifest's `rating.features`; connect the provider required by the operation before requesting it.
+
+Declared server capabilities: `package-tools`, `specialist-context`, `test-catalog`, `graph`, `notifications`, `app-dependencies`, `application-authorization`, `signed-package-callbacks`, `experience-roles`, `experience`. A newer capability declaration does not add that capability to an older server image.
+
+Declared network destinations: `*.myworkdayjobs.com`, `*.fa.oraclecloud.com`, `*.fa.us2.oraclecloud.com`, `*.fa.us6.oraclecloud.com`, `*.fa.ocs.oraclecloud.com`, `api.smartrecruiters.com`, `gmail.googleapis.com`. Read the manifest and setup notes for the connection attached to each destination.
+
+## Access and data
+
+[Named roles](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/career-hunter/authorization.yaml): `member`, `admin`. These roles have different grants; choose the role that permits the intended operation rather than inferring write access from a visible page.
+
+The authorization catalog declares `career` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
+
+The package declares 22 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/career-hunter/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `career_hunter_tenants`, `career_hunter_applications`, `career_digest_settings`, `career_score_settings`, `career_automation_settings`, `career_user_targets`, `career_companies`, `career_postings` (see migrations for the rest). 
+
+Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
+
+## Version and verification boundary
+
+The default installer catalog contains **1.47.11** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
+
+The package declares [tests/test-lab.yaml](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/career-hunter/tests/test-lab.yaml). Its scenarios and the [tests directory](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/850810a6ea346e57fad8e6b53be8de9c164b53fe/career-hunter/tests/) describe test scope; their presence is not a passed run. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/audits/career-hunter.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
+
+[Full package notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/career-hunter/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/career-hunter/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)

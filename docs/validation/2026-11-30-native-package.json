@@ -1,0 +1,115 @@
+{
+  "scope": "public image and catalog, Linux x64 disposable installation; no model call",
+  "checks": [
+    {
+      "name": "generated test administrator signs in",
+      "passed": true
+    },
+    {
+      "name": "installed public server reports its build",
+      "passed": true
+    },
+    {
+      "name": "captured development source is available",
+      "passed": true,
+      "detail": {
+        "http_status": 200,
+        "source_scopes": [
+          "public",
+          "private"
+        ],
+        "unbound": []
+      }
+    },
+    {
+      "name": "source trust without confirmation is refused",
+      "passed": true
+    },
+    {
+      "name": "explicit source confirmation is admitted",
+      "passed": true,
+      "detail": {
+        "http_status": 200
+      }
+    },
+    {
+      "name": "native preview measures the package artifact",
+      "passed": true,
+      "detail": {
+        "http_status": 200
+      }
+    },
+    {
+      "name": "package installation without confirmation is refused",
+      "passed": true
+    },
+    {
+      "name": "previewed native package installs",
+      "passed": true,
+      "detail": {
+        "http_status": 200
+      }
+    },
+    {
+      "name": "real sandboxed route returns the example identity",
+      "passed": true,
+      "detail": {
+        "http_status": 200
+      }
+    },
+    {
+      "name": "example business route refuses an anonymous request",
+      "passed": true
+    },
+    {
+      "name": "actual example page is served",
+      "passed": true
+    },
+    {
+      "name": "native package reload succeeds",
+      "passed": true,
+      "detail": {
+        "http_status": 200
+      }
+    },
+    {
+      "name": "route still responds after reload",
+      "passed": true
+    },
+    {
+      "name": "owned test containers and volumes are removed",
+      "passed": true
+    }
+  ],
+  "status": "passed",
+  "server": {
+    "commit": "46bbf14d1fcba72bdd30c273810e889948f88d1c",
+    "kernel_version": "0.1.0",
+    "sdk_version": "1.0.0"
+  },
+  "image": "ghcr.io/emeraldcoastsystemsgroup/oswarm:0.7.1@sha256:1731a07d146774cb764a839cabf2dde20136d68c8fb67f292dbc9ecadf4febc4",
+  "catalog_commit": "3a0e0764f143472ac3f181bd0f98127cc23dd90b",
+  "orbit": {
+    "version": "0.7.40",
+    "status": "passed",
+    "scope": "Linux x64 published npm module: enrolment, private credential, profile and idle polling; desktop control disabled; no Electron or application workflow qualification",
+    "checks": [
+      {
+        "name": "published Orbit enrols on the published server",
+        "passed": true
+      },
+      {
+        "name": "fixture credential file is private",
+        "passed": true
+      },
+      {
+        "name": "published Orbit reads its real server profile",
+        "passed": true
+      },
+      {
+        "name": "published Orbit polls the real command queue with control disabled",
+        "passed": true
+      }
+    ]
+  }
+}
