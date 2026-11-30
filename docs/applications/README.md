@@ -2,6 +2,10 @@
 
 For people installing and using applications:
 
+- [Product workflows](../product.md): what the applications are for and where to start.
+- [Published components and compatibility](../releases-and-compatibility.md): the
+  default catalog, newer snapshots and legacy guidance.
+
 - [Choose, install and use applications](using-applications.md): catalog revisions,
   dependencies, access, connections, updates and desktop integration boundaries.
 - [Public application catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps):

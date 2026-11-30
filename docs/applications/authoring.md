@@ -5,6 +5,28 @@ server or authoring a package does not require access to the private kernel sour
 This page points to the public examples and contracts you can use from an installed
 distribution.
 
+## Current runtime and historical examples
+
+Use [the repository and compatibility guide](../releases-and-compatibility.md)
+to distinguish the current native distribution from historical core CLI and
+in-process loader examples. The public catalog includes current application work;
+historical instructions do not define the current server runtime.
+
+The current distribution's server is a native executable. Application JavaScript
+runs through the package bridge in the declared sandbox. A route module in a
+package is not an instruction to mount Express inside the kernel. Declare the
+package's routes, capabilities, dependencies and access in its manifest and use
+the installed loader's admission result. Read [package egress](../architecture/package-egress.md)
+for the network contract and [dependencies](../reference/application-dependencies.md)
+for component and access rules.
+
+A historical `scripts/oshal-app.js` command, a reference to
+`ManifestRouteMounter`, or a build requiring the legacy core's TypeScript source
+belongs to that older development path. Start current work from public package
+files and an identified server image. Run the package's documented tests, then
+exercise installation and a user workflow on a separate test installation of
+that image. Record both results with the exact package and catalog versions.
+
 ## Read the public package resources
 
 | Resource | Use it for |

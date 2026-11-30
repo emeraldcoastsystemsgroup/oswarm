@@ -1,5 +1,9 @@
 # How oswarm fits together
 
+For application examples and the product tour, start with [the product guide](product.md).
+For current distribution and legacy repository roles, read
+[releases and compatibility](releases-and-compatibility.md).
+
 oswarm gives a household, team or company a self-hosted workspace for AI-assisted
 applications. Jarvis is the workspace assistant. Applications add their own tools,
 interfaces and saved records. Orbit connects supported computers to the workspace.
