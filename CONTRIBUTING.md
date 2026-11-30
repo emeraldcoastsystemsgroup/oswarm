@@ -16,6 +16,11 @@ ships here only as a published image.
 
 1. Fork, branch, change, open a pull request. Keep a pull request to one topic.
 2. Every documentation change describes what works today. If something is planned, say so.
+   Keep public guides usable with the published distribution and public application
+   packages. Link new guides from `docs/README.md` and the relevant topic index.
+   Do not require a private source checkout or copy internal paths, credentials or
+   deployment details into public documentation. Distinguish server, catalog and
+   Orbit versions when a feature depends on them.
 3. Run the publish gate before pushing; the hook does it for you once you enable it:
 
    ```bash

@@ -9,6 +9,20 @@ This repository is the distribution: the installers, the Kubernetes templates, t
 module and the documentation. The kernel ships only as a published container image,
 `ghcr.io/emeraldcoastsystemsgroup/oswarm`; its source code is not part of this repository.
 
+## Start here
+
+| You want to… | Read |
+| --- | --- |
+| Understand the server, Jarvis, applications and Orbit | [Product overview](docs/overview.md) |
+| Set up your first working workspace | [Getting started](docs/getting-started.md) |
+| Choose and install applications | [Application guide](docs/applications/using-applications.md) and [public catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps) |
+| Connect a computer | [Orbit setup](docs/orbit.md) |
+| Build an application using public resources | [Application authoring](docs/applications/authoring.md) |
+| Check status, troubleshoot or report a problem | [Operations](docs/operations/everyday.md), [troubleshooting](docs/troubleshooting.md), [support](docs/support.md) |
+
+See [all documentation](docs/README.md), [common questions](docs/faq.md) and
+[release downloads](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases).
+
 **Licensing.** The oswarm server (the container image and the `oshald` and `oshal-node` binaries in it) is
 licensed under [BINARY-LICENSE.md](BINARY-LICENSE.md): free to download and run, including commercially, on
 machines you control; **not** to redistribute, resell, sublicense or offer to others as a hosted service, and

@@ -3,10 +3,27 @@
 Everything here describes what the kernel does today. Technical identifiers keep the kernel's
 `oshal` prefix; the product is oswarm.
 
+## Start with your task
+
+| Task | Guide |
+| --- | --- |
+| Understand how the product fits together | [Overview](overview.md) |
+| Go from installation to a first working app | [Getting started](getting-started.md) |
+| Choose packages, install them and assign access | [Using applications](applications/using-applications.md) |
+| Connect a computer and browser | [Orbit setup](orbit.md) |
+| Start developing a public package | [Application authoring](applications/authoring.md) |
+| Read status/logs and manage a server | [Everyday operations](operations/everyday.md) |
+| Diagnose a failed step | [Troubleshooting](troubleshooting.md) |
+| Check licensing, providers and version questions | [FAQ](faq.md) |
+| Report a reproducible problem | [Support](support.md) |
+
+The server, Orbit and application catalog have separate versions. Check a guide's
+release scope and your installed versions before following a newer package's setup.
+
 ## Install and configure
 
 - [installation.md](installation.md): the one-command install on Linux, macOS and Windows; Compose by hand; Kubernetes;
-  building the image; verification; troubleshooting.
+  published image verification; troubleshooting.
 - [configuration.md](configuration.md): every environment variable the kernel reads.
 - [../install/kubernetes/README.md](../install/kubernetes/README.md): the cluster procedure.
 - [../terraform/README.md](../terraform/README.md): the same installation on an existing cluster with Terraform.

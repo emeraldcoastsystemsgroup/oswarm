@@ -3,6 +3,11 @@
 Swarm runs your server. Orbit connects a computer to that server. Install Orbit
 on every computer you want to control, then open it and complete Computer setup.
 
+For the server setup sequence, read [getting started](getting-started.md). For a
+failed connection or action, read [troubleshooting](troubleshooting.md#orbit-connects-but-a-browser-or-desktop-action-fails).
+The versioned browser-installation and verification notes below describe the
+release named in them; check your downloaded release's notes for newer behavior.
+
 1. Enter your Swarm workspace address. For a server on this computer, use the
    address the Swarm installer printed.
 2. Choose **Open workspace and sign in** and sign in with your own account.
