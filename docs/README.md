@@ -12,6 +12,8 @@ Everything here describes what the kernel does today. Technical identifiers keep
 | Understand how the product fits together | [Overview](overview.md) |
 | Go from installation to a first working app | [Getting started](getting-started.md) |
 | Choose packages, install them and assign access | [Using applications](applications/using-applications.md) |
+| Compare application purposes, requirements and versions | [Application product pages](applications/catalog/README.md) |
+| Read tested public release results | [November 30 validation](release-validation-2026-11-30.md) |
 | Connect a computer and browser | [Orbit setup](orbit.md) |
 | Start developing a public package | [Application authoring](applications/authoring.md) |
 | Read status/logs and manage a server | [Everyday operations](operations/everyday.md) |

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-30",
+  "status": "passed",
+  "scope": "isolated Linux x64 WSL Ubuntu 24.04; public installer at c98debd; Docker 29.1.3; Compose 2.39.4",
+  "anonymous_image_pull": true,
+  "checks": [
+    "installer finished and printed a 24-character generated password",
+    "readyz ready, version reports commit 46bbf14d1fcba72bdd30c273810e889948f88d1c",
+    "the kernel container runs ghcr.io/emeraldcoastsystemsgroup/oswarm:0.7.1@sha256:1731a07d146774cb764a839cabf2dde20136d68c8fb67f292dbc9ecadf4febc4",
+    "POST /sessions 201 for admin",
+    "wrong password refused (401)",
+    "catalog at 3a0e0764f143472ac3f181bd0f98127cc23dd90b with 84 application manifests",
+    "runtime.env, postgres.env and .env are 0600; applications/ is 0755",
+    "status, stop and start",
+    "restart waits for readiness and keeps the existing installation",
+    "second run kept the password and the data",
+    "no containers, volumes or directory remain"
+  ]
+}

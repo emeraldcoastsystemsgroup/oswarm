@@ -2,9 +2,10 @@
 
 oswarm has separate server, application and computer-companion releases. This
 page identifies their roles and the published references observed on
-**November 30, 2026**. It records publication metadata, not a new compatibility
-certification. The linked installer locks and release notes remain the authorities
-for the version you install.
+**November 30, 2026**. Read the [actual release validation](release-validation-2026-11-30.md)
+for the isolated installer, native-example and published Orbit protocol results.
+The linked installer locks and release notes remain the authorities for the
+version you install.
 
 ## Which repository to use
 
@@ -67,10 +68,11 @@ A release description that claims a tested combination should identify:
 - Completed user workflows, evidence and known limitations.
 - Upgrade, retained-data and rollback procedures for that combination.
 
-These are documentation requirements for future release claims. Adding this
-page does not create a release, change the publication pipeline or declare a
-new combination verified. Keep moving snapshots distinguishable from
-release-specific evidence.
+The [November 30 validation](release-validation-2026-11-30.md) applies these
+requirements to the existing default image/catalog and the published Orbit npm
+module. Its scope is explicit: installer lifecycle, real native example and
+basic companion protocol. Keep moving snapshots and complete application
+workflow qualification distinguishable from that result.
 
 Read [the product guide](product.md) to understand the workspace,
 [getting started](getting-started.md) for installation and

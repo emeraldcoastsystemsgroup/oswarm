@@ -1,0 +1,48 @@
+# Developer Workspace Index
+
+Build a bounded, dev-console-only index of the local OSHAL documentation and ask Jarvis for cited developer references.
+
+Package `dev-workspace-index`, version **0.2.5**, suite `ai-engineering`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/dev-workspace-index/oshal-app.yaml).
+
+## First workflow
+
+1. As an admitted developer, build the bounded documentation index in the developer console.
+2. Ask for a developer reference and open the returned citation to verify the answer.
+
+Open **Developer Workspace** (`/api/dev-workspace-index/app`). Paths are relative to your own server and still require its normal access checks.
+
+## Setup and prerequisites
+
+Install through App Loader, review the source and readiness result, and assign access before opening the app.
+
+| Requirement | Declaration at this snapshot |
+| --- | --- |
+| Required applications | None declared |
+| Required connectors | None declared |
+| Required tools | None declared |
+| Optional applications | None declared |
+| Optional connectors | None declared |
+
+An optional connection can be essential to a particular feature even when the package itself installs without it. Configure the connection for the person doing the work; check the [package setup notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/dev-workspace-index/README.md) for feature-specific requirements.
+
+The manifest declares **32–128 MiB** of package memory (declared). This is a package estimate, not measured whole-server capacity or engine qualification.
+
+Declared server capabilities: `rag`, `app-dependencies`, `test-catalog`, `package-tools`, `application-authorization`, `experience-roles`. A newer capability declaration does not add that capability to an older server image.
+
+## Access and data
+
+[Named roles](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/dev-workspace-index/authorization.yaml): `developer`. These roles have different grants; choose the role that permits the intended operation rather than inferring write access from a visible page.
+
+The authorization catalog declares `workspace` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
+
+Manifest scope: `operator`. No migrations are declared at this snapshot; that alone does not establish that the app, a member app or its external provider retains no data. Declared knowledge collections: `dev-workspace-*`.
+
+Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
+
+## Version and verification boundary
+
+The default installer catalog contains **0.2.4** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
+
+The package declares [tests/test-lab.yaml](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/dev-workspace-index/tests/test-lab.yaml). Its scenarios and the [tests directory](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/850810a6ea346e57fad8e6b53be8de9c164b53fe/dev-workspace-index/tests/) describe test scope; their presence is not a passed run. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/audits/dev-workspace-index.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
+
+[Full package notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/dev-workspace-index/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/dev-workspace-index/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)

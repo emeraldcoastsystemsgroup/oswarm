@@ -1,0 +1,50 @@
+# Eats
+
+AI food-delivery concierge: the real restaurants near your delivery address from Google Places, your tastes and allergies remembered, and a one-tap hand-off into Uber Eats at your address with the restaurant you chose. Other swarm bots can ask it to find food.
+
+Package `eats`, version **1.5.8**, suite `ai-home`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/eats/oshal-app.yaml).
+
+## First workflow
+
+1. Set your delivery address and inspect the nearby restaurants.
+2. Choose a restaurant and review the handoff into Uber Eats; finish the order in that service.
+
+Open **Order Food** (`/api/eats/app`). Paths are relative to your own server and still require its normal access checks.
+
+## Setup and prerequisites
+
+Install through App Loader, review the source and readiness result, and assign access before opening the app.
+
+| Requirement | Declaration at this snapshot |
+| --- | --- |
+| Required applications | None declared |
+| Required connectors | None declared |
+| Required tools | None declared |
+| Optional applications | None declared |
+| Optional connectors | None declared |
+
+An optional connection can be essential to a particular feature even when the package itself installs without it. Configure the connection for the person doing the work; check the [package setup notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/eats/README.md) for feature-specific requirements.
+
+The manifest declares **64–256 MiB** of package memory (declared). This is a package estimate, not measured whole-server capacity or engine qualification.
+
+AI use is itemized in the manifest's `rating.features`; connect the provider required by the operation before requesting it.
+
+Declared server capabilities: `app-dependencies`, `test-catalog`. A newer capability declaration does not add that capability to an older server image.
+
+Declared network destinations: `places.googleapis.com`, `maps.googleapis.com`. Read the manifest and setup notes for the connection attached to each destination.
+
+## Access and data
+
+This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
+
+The package declares 2 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/eats/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `eats_profile`, `eats_carts`, `eats_cart_items`, `eats_orders`, `eats_conversations`, `eats_messages`, `eats_feedback`, `eats_place_lookups` (see migrations for the rest).
+
+Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
+
+## Version and verification boundary
+
+The default installer catalog contains **1.5.0** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
+
+The package declares [tests/test-lab.yaml](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/eats/tests/test-lab.yaml). Its scenarios and the [tests directory](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/850810a6ea346e57fad8e6b53be8de9c164b53fe/eats/tests/) describe test scope; their presence is not a passed run. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/audits/eats.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
+
+[Full package notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/eats/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/eats/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)
