@@ -2,6 +2,7 @@
 
 | Document | What it answers |
 | --- | --- |
+| [everyday.md](./everyday.md) | Status, logs, start/stop/restart, configuration, update preparation and retained data. |
 | [authenticated-metrics.md](./authenticated-metrics.md) | How operators read the kernel's authenticated metrics. |
 | [backup-and-restore.md](./backup-and-restore.md) | Administrative endpoints, the backup and restore procedures and schema contract provenance for `oshald`. |
 | [kubernetes-connector.md](./kubernetes-connector.md) | Selected cluster trust, namespace RBAC, original-person connections and bounded exec. |
