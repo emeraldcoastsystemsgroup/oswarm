@@ -7,7 +7,7 @@ source.
 
 ## Two installations
 
-Install **Swarm** once to run the server. Install **OSHAL Orbit** separately on
+Install **Swarm** once to run the server. Install **Open Swarm Orbit** separately on
 each Windows or Linux computer you want to control. Orbit signs into an existing
 Swarm workspace; it does not replace the server. Its browser helper is bundled,
 and Computer setup guides the browser connection. Read [Orbit setup](orbit.md).

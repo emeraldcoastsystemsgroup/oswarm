@@ -127,7 +127,7 @@ can still set `OSWARM_IMAGE` to an image they manage.
 **Terraform.** [terraform/](terraform/README.md) installs the same image on an existing
 Kubernetes cluster with `terraform apply`.
 
-**Connect a computer.** Download OSHAL Orbit separately from the
+**Connect a computer.** Download Open Swarm Orbit separately from the
 [installation page](https://oswarm.ai/run-local/#orbit). Its Computer setup guides
 you through your workspace address, your own sign-in, control permission, and
 browser connection. See [the Orbit guide](docs/orbit.md) for browser consent and
