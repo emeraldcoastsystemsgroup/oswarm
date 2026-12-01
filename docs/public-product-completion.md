@@ -14,7 +14,26 @@ licences, existing installer selections and application services.
 | 6. Application-level product coverage | Individual pages for all 90 packages in reviewed public snapshot `850810a6`: purpose, tailored first workflow, requirements/resources, roles, data/lifecycle, exact version boundary and evidence scope. Groups, experience shells and background services are distinguished. | [Application index and version matrix](applications/catalog/README.md); maintained source copy `PRODUCT-GUIDE.md` travels with the staged native export. |
 | 7. Publication, source preservation and maintenance | Maintained source documentation and the host publisher merged through the required source gate. The separate native catalog is populated privately; its hourly host job is active with Actions disabled. Remote history/content checks and an unchanged-source rerun passed. The legacy publishing timer is retired. | Private maintained-source PR #1213, merge `659ff4a8`; [Git/channel strategy](git-and-catalog-strategy.md) and [publication receipt](validation/2026-11-30-native-catalog.json). Owner publication remains the owner's explicit choice. |
 
-## Validation scope
+## Architecture and visual documentation refresh
+
+The initial delivery did not provide a complete current-kernel manual or visual
+process library. The follow-up review adds [the architecture manual](architecture/README.md),
+[execution](architecture/execution.md), [authority/data](architecture/security-and-data.md),
+[application boundaries](architecture/application-contract.md), [operating model](architecture/operating-model.md)
+and [linked process flows](processes/README.md). [The gallery](../diagrams/README.md)
+contains GitHub-readable vector images, editable Mermaid sources and offline
+interactive viewers. Public [`oshal/docs/kernel`](https://github.com/emeraldcoastsystemsgroup/oshal/tree/main/docs/kernel)
+carries the reviewed manual and graphics itself, with historical source material
+clearly separated at the repository and topic entry points.
+
+The feature map now uses linked product capabilities instead of stale manually
+maintained component totals. The conversation contract is reconciled with
+maintained native named ownership and background-intent behavior. These describe
+current contracts; existing image/catalog/Orbit release acceptance remains scoped
+to its named artifacts. The [documentation standard](maintaining-documentation.md)
+and local checker define related-document and visual/mirror maintenance.
+
+## Product validation scope
 
 The installer lifecycle passed on Linux x64. The native acceptance run passed
 14 checks including fixture cleanup. The unmodified compiled module from the

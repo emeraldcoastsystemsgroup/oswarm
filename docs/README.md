@@ -11,6 +11,8 @@ Everything here describes what the kernel does today. Technical identifiers keep
 | Distinguish repositories, release pins and newer catalog work | [Releases and compatibility](releases-and-compatibility.md) |
 | Understand private source, public application exports and release promotion | [Git and catalog strategy](git-and-catalog-strategy.md) |
 | Understand how the product fits together | [Overview](overview.md) |
+| Understand the native kernel, execution, data and deployment | [Architecture and kernel manual](architecture/README.md) |
+| Follow a request, edit, installation or publication visually | [Process library](processes/README.md), [diagram gallery](../diagrams/README.md) |
 | Go from installation to a first working app | [Getting started](getting-started.md) |
 | Choose packages, install them and assign access | [Using applications](applications/using-applications.md) |
 | Compare application purposes, requirements and versions | [Application product pages](applications/catalog/README.md) |
@@ -34,6 +36,12 @@ release scope and your installed versions before following a newer package's set
 - [../terraform/README.md](../terraform/README.md): the same installation on an existing cluster with Terraform.
 
 ## Architecture
+
+Start with the [native kernel guide](architecture/native-kernel.md), then
+[execution](architecture/execution.md), [authority and data](architecture/security-and-data.md),
+[application boundaries](architecture/application-contract.md) and
+[operations](architecture/operating-model.md). The [visual process library](processes/README.md)
+pairs diagrams with steps, failure paths and related reading.
 
 - [architecture/README.md](architecture/README.md): index.
 - [architecture/connector-http-services.md](architecture/connector-http-services.md): how a
@@ -77,6 +85,9 @@ release scope and your installed versions before following a newer package's set
 
 ## Reference
 
+- [reference/kernel-api.md](reference/kernel-api.md): native public API entry points
+  by product area, with current authority and release boundaries.
+
 - [reference/feature-catalog.md](reference/feature-catalog.md): what the kernel ships, by area.
 - [reference/conformance.md](reference/conformance.md): requirement-to-test matrix.
 - [reference/deviations.md](reference/deviations.md): where the object model deviates and why.
@@ -91,3 +102,10 @@ release scope and your installed versions before following a newer package's set
 - [ux/screen-standard.md](ux/screen-standard.md): the screen design standard.
 - [ux/experience-observations.md](ux/experience-observations.md): the experience endpoint
   contract.
+
+## Maintaining the documentation
+
+Follow the [documentation standard](maintaining-documentation.md) for as-built
+claims, graphics, related-document updates, privacy and verification. Public
+[`oshal/docs/kernel`](https://github.com/emeraldcoastsystemsgroup/oshal/tree/main/docs/kernel)
+also contains the reviewed current kernel manual alongside clearly historical material.

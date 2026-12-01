@@ -15,7 +15,7 @@ architecture or source-development instructions.
 | `oswarm-apps` | Clean native catalog snapshots, staged privately until the owner publishes them. Local publishing job; no GitHub Actions. |
 | `oshal-apps` | Preserve historical catalog history and existing installer references, including native-era snapshots already published there. |
 | `oswarm-releases` | Versioned downloads and checksums, linked back to setup and compatibility guidance. |
-| Legacy `oshal` | Preserve the existing source distribution, history and licence. Put the current-distribution notice before its historical setup instructions. |
+| `oshal` | Publish a clearly separated current kernel manual under `docs/kernel`, while preserving the older source distribution, historical docs and licence. Direct current installation to `oswarm`. |
 | Private kernel and application source | Keep development source/history private; publish reviewed documentation and selected application artifacts through their normal paths. |
 
 The maintained application source being private is consistent with this strategy:
@@ -74,6 +74,12 @@ The account's general company bio remains appropriate to its broader work; the
 product repository descriptions and entry points carry the oswarm narrative.
 
 ## Keeping this accurate
+
+The [architecture manual](architecture/README.md), [visual process library](processes/README.md)
+and [diagram gallery](../diagrams/README.md) explain the product without a source
+checkout. Public `oshal/docs/kernel` carries reviewed kernel chapters and graphics
+alongside its historical source material. Follow the [documentation standard](maintaining-documentation.md)
+to update these related surfaces together when behavior changes.
 
 When application behavior changes, reconcile its source product documentation
 and public product page in the same delivery. Keep generated catalog tables

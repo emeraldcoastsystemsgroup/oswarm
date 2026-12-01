@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workspace architecture</title>
+<script src="./mermaid.min.js"></script>
+<style>
+
+  :root { --bg:#0d1117; --fg:#e6edf3; --muted:#8b949e; --card:#161b22; --line:#30363d; --accent:#58a6ff; }
+  [data-theme="light"] { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --card:#f6f8fa; --line:#d1d9e0; --accent:#0969da; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.5 system-ui, "Segoe UI", sans-serif; }
+  header { display:flex; align-items:center; gap:12px; padding:10px 16px; border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--bg); z-index:2; }
+  header h1 { font-size:15px; margin:0; font-weight:600; flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  header .meta { color:var(--muted); font-size:12px; }
+  button, a.btn { background:var(--card); color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:5px 10px; font-size:12.5px; cursor:pointer; text-decoration:none; }
+  button:hover, a.btn:hover { border-color:var(--accent); }
+
+  #stage { position:fixed; inset:49px 0 0 0; overflow:hidden; cursor:grab; }
+  #stage.dragging { cursor:grabbing; }
+  #canvas { transform-origin: 0 0; padding:32px; width:max-content; }
+  #error { display:none; margin:24px; padding:16px; border:1px solid #f85149; border-radius:8px; background:rgba(248,81,73,.08); white-space:pre-wrap; font-family:ui-monospace,monospace; font-size:12.5px; }
+  #srcpanel { display:none; position:fixed; inset:49px 0 0 0; background:var(--bg); overflow:auto; padding:24px; }
+  #srcpanel pre { font:12.5px/1.6 ui-monospace, monospace; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Workspace architecture</h1>
+  <span class="meta">workspace-architecture &middot; generated 2026-12-01 05:38 UTC</span>
+  <a class="btn" href="./index.html">Gallery</a>
+  <button id="bsrc">Source</button>
+  <button id="bcopy">Copy source</button>
+  <button id="bsvg">Download SVG</button>
+  <button id="bfit">Fit</button>
+  <button id="btheme">Theme</button>
+</header>
+<div id="stage"><div id="canvas"><pre class="mermaid" id="m"></pre></div></div>
+<div id="error"></div>
+<div id="srcpanel"><pre id="srctext"></pre></div>
+<script>
+const SRC = "flowchart LR\n  person[\"Person in a browser\"]\n  subgraph installation[\"Your installation\"]\n    kernel[\"Native kernel<br/>Identity, application admission and orchestration\"]\n    packages[\"Application runtimes<br/>Tools, screens and specialists\"]\n    database[(\"PostgreSQL<br/>Scoped records and workflow state\")]\n    files[(\"Persistent files<br/>Uploads and application data\")]\n    vault[\"Credential vault\"]\n    egress[\"Governed outbound transport\"]\n  end\n  provider[\"Configured AI provider\"]\n  service[\"Connected external service\"]\n  orbit[\"Orbit on a supported computer\"]\n  person -->|signs in| kernel\n  kernel -->|admits calls| packages\n  kernel -->|reads and writes| database\n  packages -->|own data directory| files\n  kernel -->|resolves credentials| vault\n  kernel -->|model requests| provider\n  packages -->|declared requests| egress\n  vault -->|bound credential| egress\n  egress -->|permitted requests| service\n  kernel <-->|authorized commands| orbit\n  classDef external stroke-dasharray: 5 5\n  class person,provider,service,orbit external";
+const SLUG = "workspace-architecture";
+document.getElementById("m").textContent = SRC;
+document.getElementById("srctext").textContent = SRC;
+
+let scale = 1, tx = 0, ty = 0;
+const canvas = document.getElementById("canvas");
+const stage = document.getElementById("stage");
+function apply() { canvas.style.transform = `translate(${tx}px,${ty}px) scale(${scale})`; }
+stage.addEventListener("wheel", (e) => {
+  e.preventDefault();
+  const f = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+  const r = stage.getBoundingClientRect();
+  const px = e.clientX - r.left, py = e.clientY - r.top;
+  tx = px - (px - tx) * f; ty = py - (py - ty) * f;
+  scale *= f; apply();
+}, { passive: false });
+let drag = null;
+stage.addEventListener("pointerdown", (e) => { drag = { x: e.clientX - tx, y: e.clientY - ty }; stage.classList.add("dragging"); stage.setPointerCapture(e.pointerId); });
+stage.addEventListener("pointermove", (e) => { if (drag) { tx = e.clientX - drag.x; ty = e.clientY - drag.y; apply(); } });
+stage.addEventListener("pointerup", () => { drag = null; stage.classList.remove("dragging"); });
+function fit() {
+  const svg = canvas.querySelector("svg");
+  if (!svg) return;
+  const r = stage.getBoundingClientRect();
+  const box = svg.viewBox.baseVal;
+  svg.style.maxWidth = "none";
+  svg.setAttribute("width", box.width);
+  svg.setAttribute("height", box.height);
+  const w = box.width + 64, h = box.height + 64;
+  scale = Math.min(r.width / w, r.height / h, 2) * 0.95;
+  tx = (r.width - w * scale) / 2; ty = (r.height - h * scale) / 2;
+  apply();
+}
+document.getElementById("bfit").onclick = fit;
+document.getElementById("bcopy").onclick = async () => { await navigator.clipboard.writeText(SRC); };
+document.getElementById("bsvg").onclick = async () => {
+  const svg = canvas.querySelector("svg");
+  if (!svg) return;
+  const exported = svg.cloneNode(true);
+  exported.setAttribute("role", "img");
+  exported.setAttribute("aria-label", document.title);
+  const title = document.createElementNS("http://www.w3.org/2000/svg", "title");
+  title.textContent = document.title;
+  exported.prepend(title);
+  const hash = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(SRC.trim()));
+  const digest = Array.from(new Uint8Array(hash), x => x.toString(16).padStart(2, "0")).join("");
+  const content = "<!-- Mermaid source SHA-256: " + digest + " -->\n" + new XMLSerializer().serializeToString(exported);
+  const blob = new Blob([content], { type: "image/svg+xml" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = SLUG + ".svg";
+  a.click();
+};
+document.getElementById("bsrc").onclick = () => {
+  const p = document.getElementById("srcpanel");
+  p.style.display = p.style.display === "block" ? "none" : "block";
+};
+let dark = true;
+async function render() {
+  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict", htmlLabels: false, flowchart: { htmlLabels: false }, htmlLabels: false, flowchart: { htmlLabels: false } });
+  try {
+    const { svg } = await mermaid.render("g" + Math.random().toString(36).slice(2), SRC);
+    canvas.innerHTML = svg;
+    document.getElementById("error").style.display = "none";
+    fit();
+  } catch (err) {
+    document.getElementById("error").style.display = "block";
+    document.getElementById("error").textContent = "Mermaid failed to render this diagram:\n\n" + (err.message || err) + "\n\nSource:\n" + SRC;
+  }
+}
+document.getElementById("btheme").onclick = () => {
+  dark = !dark;
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  render();
+};
+render();
+</script>
+</body>
+</html>

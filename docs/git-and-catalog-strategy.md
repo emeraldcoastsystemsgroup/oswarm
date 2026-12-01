@@ -22,7 +22,7 @@ and existing installer references remain available.
 | Historical public `oshal-apps` | Preserve earlier catalog history and installer references. This channel contains both older and native-era exports. | Its existing immutable commits and their own version boundaries. |
 | Public `oswarm` | Product/installation/operation docs and reviewed installer selections. | Distribution commit, immutable image digest and pinned catalog commit. |
 | Public `oswarm-releases` | Named downloadable companion artifacts and checksums. | Release tag, exact asset and SHA-256. |
-| Legacy public `oshal` | The older source distribution and its historical documentation. | Its own history/licence; the README directs new users to `oswarm`. |
+| Public `oshal` | Current code-free kernel manual under `docs/kernel`, alongside preserved older source and historical docs. | The manual states the native release boundary; old source retains its own history/licence. New installations use `oswarm`. |
 
 The private application source does not need to become public. The current
 native kernel also stays private and ships as a binary image under its existing

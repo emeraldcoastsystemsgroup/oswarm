@@ -5,6 +5,14 @@ separately installed applications together with Jarvis, the workspace assistant,
 and specialist assistants inside applications. Orbit connects supported computers
 and browsers when a task needs their controls.
 
+![Product concept map: applications, Jarvis and Orbit share the native kernel's admitted execution and persistent data.](assets/workspace-at-a-glance.svg)
+
+**Keep the work visible.** Applications hold the editable project or saved record;
+their specialists operate through declared tools. Jarvis provides the workspace
+conversation, and Orbit connects supported local controls with permission.
+Follow [a visual workflow](processes/README.md) or explore
+[the architecture](architecture/native-kernel.md) to see how these responsibilities connect.
+
 Start with something you need to do: organize a job search, study a topic, work
 on a document or inspect an operational alert. Open the application that owns
 that work, keep its records there, and ask its assistant for help with the same
@@ -75,6 +83,10 @@ newer native-runtime work as well as historical references. The older public
 [repository guide](releases-and-compatibility.md#which-repository-to-use) to choose
 the correct entry point and the [authoring guide](applications/authoring.md) to
 start developing with public resources.
+
+That repository also carries a clearly separated [current native kernel manual](https://github.com/emeraldcoastsystemsgroup/oshal/tree/main/docs/kernel):
+product architecture, execution, security/data, package contracts, operations and
+diagrams are documented publicly while the maintained kernel source stays private.
 
 ## Your first working workspace
 

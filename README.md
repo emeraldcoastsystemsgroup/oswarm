@@ -5,6 +5,12 @@ self-hosted workspace. Work with Jarvis across your day, learning, career and cr
 projects, while each application keeps its own records and tools. Choose your AI providers
 and connect supported computers through Orbit with permissions you manage.
 
+![Product map: applications hold the work, Jarvis and specialists assist, and Orbit connects permitted computers over the native kernel.](docs/assets/workspace-at-a-glance.svg)
+
+Explore [the architecture and kernel manual](docs/architecture/README.md),
+[visual process flows](docs/processes/README.md) and [diagram gallery](diagrams/README.md)
+for a guided explanation of how the product works.
+
 ## What you can use it for
 
 | Part of your day | Applications to explore | Work they support |
