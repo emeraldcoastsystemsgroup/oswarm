@@ -12,17 +12,24 @@ architecture or source-development instructions.
 | Surface | Role and decision |
 | --- | --- |
 | `oswarm` | Primary public product, installation, application-selection and operating documentation. Start new users here. |
-| `oshal-apps` | Public packages exported through the maintained source's sanitizer and publication gates. Its own independent history stays public. |
+| `oswarm-apps` | Clean native catalog snapshots, staged privately until the owner publishes them. Local publishing job; no GitHub Actions. |
+| `oshal-apps` | Preserve historical catalog history and existing installer references, including native-era snapshots already published there. |
 | `oswarm-releases` | Versioned downloads and checksums, linked back to setup and compatibility guidance. |
 | Legacy `oshal` | Preserve the existing source distribution, history and licence. Put the current-distribution notice before its historical setup instructions. |
 | Private kernel and application source | Keep development source/history private; publish reviewed documentation and selected application artifacts through their normal paths. |
 
 The maintained application source being private is consistent with this strategy:
-the exported catalog is the public consumption surface. Changing its visibility
-would expose more than the intended packages and is unnecessary. The exported
-catalog is current source work, although some inherited authoring material still
-described the retired source runtime. The native guide now supplies the public
-path and labels the historical guide explicitly.
+the sanitized export is the intended consumption surface. Making the development
+source public would expose more than the intended packages and is unnecessary.
+The earlier catalog mixed native-era exports with inherited source-runtime
+instructions. The new native channel has independent history and a native guide;
+its owner controls when that staged repository becomes public.
+
+The [Git and catalog strategy](git-and-catalog-strategy.md) defines the source
+branch/PR flow, sanitized publication, public contributions and installer-release
+promotion. Native releases use a clean export repository rather than replacing
+historical catalog commits. The maintained private application repository remains
+the single source trunk.
 
 Technical identifiers retain `oshal` where the implementation uses it. Do not
 infer runtime age from an environment variable or manifest filename. Keep the

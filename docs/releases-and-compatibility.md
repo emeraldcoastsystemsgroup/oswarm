@@ -13,6 +13,7 @@ version you install.
 | --- | --- | --- |
 | [oswarm](https://github.com/emeraldcoastsystemsgroup/oswarm) | Current public distribution: installers, templates and documentation. | Understand the product, install a server or operate it. |
 | [oshal-apps](https://github.com/emeraldcoastsystemsgroup/oshal-apps) | Public application packages exported from maintained application source. | Browse applications or inspect package code and manifests. |
+| `oswarm-apps` | Separate native catalog, staged privately for owner review; publication runs as a host job with Actions disabled. | Use the native channel after the owner publishes it. Existing installer pins remain unchanged. |
 | [oswarm-releases](https://github.com/emeraldcoastsystemsgroup/oswarm-releases) | Release downloads and checksum files. | Download the specific companion release and platform asset you need. |
 | [oshal](https://github.com/emeraldcoastsystemsgroup/oshal) | Legacy public source distribution with its own architecture, instructions and licence. | Refer to that older distribution. Begin new installations with `oswarm`. |
 
@@ -20,6 +21,15 @@ The current kernel source and application development source are maintained
 privately. Public application publication exports selected source into its own
 repository history; it does not publish the private kernel or development
 history. A recent catalog snapshot can still contain historical documentation.
+
+The new native channel starts with sanitized snapshot history and stays private
+until its owner publishes it. Historical `oshal-apps` history is preserved. The
+publisher never copies development history, changes visibility or promotes the
+public installer pins automatically.
+
+Read the [Git and catalog strategy](git-and-catalog-strategy.md) for how source
+changes become public snapshots and how a reviewed snapshot becomes an installer
+default. Those are separate publication decisions.
 
 Technical identifiers such as `oshal-app.yaml`, `oshald` and `OSHAL_*` remain in
 use. Their spelling alone does not identify an old runtime. References to the

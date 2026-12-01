@@ -9,6 +9,7 @@ Everything here describes what the kernel does today. Technical identifiers keep
 | --- | --- |
 | See the product and practical example workflows | [Product guide](product.md) |
 | Distinguish repositories, release pins and newer catalog work | [Releases and compatibility](releases-and-compatibility.md) |
+| Understand private source, public application exports and release promotion | [Git and catalog strategy](git-and-catalog-strategy.md) |
 | Understand how the product fits together | [Overview](overview.md) |
 | Go from installation to a first working app | [Getting started](getting-started.md) |
 | Choose packages, install them and assign access | [Using applications](applications/using-applications.md) |
