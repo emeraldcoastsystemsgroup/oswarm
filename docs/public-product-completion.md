@@ -2,17 +2,17 @@
 
 This ledger tracks the full product/distribution documentation review requested
 November 30, 2026. The work preserves private source, existing repository visibility,
-licences, existing installer selections and running services.
+licences, existing installer selections and application services.
 
 | Stage | Delivered result | Evidence |
 | --- | --- | --- |
 | 1. Product narrative and repository strategy | Product-first distribution README, practical product guide, repository roles and a recorded distribution decision. Public package exports remain separate from private development history. | [Product](product.md), [strategy review](public-product-strategy.md), [repository/compatibility guide](releases-and-compatibility.md); oswarm PRs [#2](https://github.com/emeraldcoastsystemsgroup/oswarm/pull/2) and [#3](https://github.com/emeraldcoastsystemsgroup/oswarm/pull/3). |
 | 2. Installation, first use and operation | Connected guides for first run, providers, application selection/access, day-two operations, troubleshooting, FAQ and support; download/checksum guidance. | [Documentation index](README.md), [getting started](getting-started.md), [release downloads](https://github.com/emeraldcoastsystemsgroup/oswarm-releases), releases [PR #1](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/pull/1). |
-| 3. Legacy entry points | Prominent current-distribution notice before the legacy README's old installation instructions; repository descriptions/homepages distinguish product, catalog, downloads and legacy source. | Legacy [PR #1141](https://github.com/emeraldcoastsystemsgroup/oshal/pull/1141), merge `5f02694e`; history and AGPL licence preserved. |
+| 3. Legacy entry points | Prominent current-distribution notice before the legacy README's old installation instructions; repository descriptions/homepages distinguish product, native staging, historical catalog, downloads and legacy source. | Legacy [PR #1141](https://github.com/emeraldcoastsystemsgroup/oshal/pull/1141), merge `5f02694e`; historical catalog [PR #1](https://github.com/emeraldcoastsystemsgroup/oshal-apps/pull/1), merge `2efe8506`. Existing packages, history and licences preserved. |
 | 4. Release alignment and actual readiness results | Exact image/catalog/companion identities, default-versus-newer application version matrix, isolated installer lifecycle and native example tests, and real protocol checks using the published Orbit artifact. Existing defaults retained. | [Validation report](release-validation-2026-11-30.md) and its nonsecret receipts; reproducible [installer test](../scripts/test-install.sh), [native test](../scripts/test-native-package-release.py) and [Orbit protocol test](../scripts/test-orbit-release.cjs). |
 | 5. Native application authoring | Current package contract, factories, access/data/network boundaries, accurate source capture, read-only development mount, confirmation/preview/install/reload workflow and public example tests. Historical core-CLI material is explicitly labelled. | [Public authoring walkthrough](applications/authoring.md) and acceptance script. The full native guide is preserved in the native catalog, staged privately pending owner publication. |
 | 6. Application-level product coverage | Individual pages for all 90 packages in reviewed public snapshot `850810a6`: purpose, tailored first workflow, requirements/resources, roles, data/lifecycle, exact version boundary and evidence scope. Groups, experience shells and background services are distinguished. | [Application index and version matrix](applications/catalog/README.md); maintained source copy `PRODUCT-GUIDE.md` travels with the staged native export. |
-| 7. Publication, source preservation and maintenance — in progress | Distribution documentation is published through its gate and PRs. Native source documentation and the new host publisher are awaiting the required source gate, merge and private-catalog activation. The new repository is private with Actions disabled. | [Git/channel status](git-and-catalog-strategy.md); final source and publication receipts follow activation. |
+| 7. Publication, source preservation and maintenance | Maintained source documentation and the host publisher merged through the required source gate. The separate native catalog is populated privately; its hourly host job is active with Actions disabled. Remote history/content checks and an unchanged-source rerun passed. The legacy publishing timer is retired. | Private maintained-source PR #1213, merge `659ff4a8`; [Git/channel strategy](git-and-catalog-strategy.md) and [publication receipt](validation/2026-11-30-native-catalog.json). Owner publication remains the owner's explicit choice. |
 
 ## Validation scope
 
@@ -28,6 +28,13 @@ application, provider or engine workflow, every OS installer, browser add-on
 installation or desktop Blender control. Application pages label that distinction
 explicitly. Live-service usability work has its own versioned evidence.
 
+The maintained-source branch `e1b10610` completed its 164-check full plan through
+the supported same-tree retries. All 149 required checks are covered; 14 existing
+retired-runtime exclusions and one live-engine exclusion remain untested. Publication regressions include
+deleted-credential history detection, private-data/asset boundaries, destination
+identity and visibility, source-history refusal and preservation of success state.
+The publication receipt records the full run and retry counts separately.
+
 ## Source and publication receipts
 
 The [Git and catalog strategy](git-and-catalog-strategy.md) makes the private
@@ -40,6 +47,14 @@ than that private development history. Its source `README.md`,
 `GETTING-STARTED.md`, `BUILDING-EXTENSIONS.md`, `NATIVE-APPLICATIONS.md` and
 `PRODUCT-GUIDE.md` preserve the documentation. Existing technical package notes,
 generated catalog sections and engine reference anchors remain available.
+
+The first private native snapshot was an independent root commit. Subsequent
+merged application changes produced their own clean catalog snapshots; their
+history contains no private development commits. The November 30 staging
+checkpoint was downloaded from GitHub and checked for complete-history secrets,
+excluded internal files, native package URLs and onboarding links. Repeating the
+job with unchanged source kept the same catalog commit. The private visibility
+fence and disabled Actions were verified; the job never changes repository visibility.
 
 The release decision does not change the installer image or catalog pin, deploy
 a server, rewrite the website, change a repository's visibility or change any
