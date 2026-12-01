@@ -1,7 +1,8 @@
-# OSHAL Orbit computer setup
+# Open Swarm Orbit computer setup
 
-Swarm runs your server. Orbit connects a computer to that server. Install Orbit
-on every computer you want to control, then open it and complete Computer setup.
+Swarm runs your server. **Open Swarm Orbit** connects a computer to that server.
+Its **Orbit Browser** add-on connects Chrome or Edge on that computer. Install
+Orbit on every computer you want to control, then open it and complete Computer setup.
 
 For the server setup sequence, read [getting started](getting-started.md). For a
 failed connection or action, read [troubleshooting](troubleshooting.md#orbit-connects-but-a-browser-or-desktop-action-fails).
@@ -20,7 +21,7 @@ release named in them; check your downloaded release's notes for newer behavior.
    after sign-in, control, and browser checks pass. You can explicitly choose
    **Continue without browser controls** and return to setup later.
 
-Orbit 0.7.1 includes the native helper and add-on. Its Chrome Web Store item
+Open Swarm Orbit 0.7.1 includes the native helper and Orbit Browser. Its Chrome Web Store item
 (`aklbpgcigmeidmaiebpohcmnjioihecb`) is assigned and submitted, and the listing
 is waiting for Google's review. Until that listing is public, Connect browser
 explains that publication is pending; do not describe 0.7.1 as a completed
@@ -29,7 +30,7 @@ production browser installation.
 Browser installation requires the browser’s confirmation because the add-on can
 read requested pages and perform actions in your signed-in browser. Automatic
 pairing uses the bundled local helper; the production flow uses no copied code
-or developer mode. See [Orbit browser privacy](https://oshal.ai/privacy/#orbit-browser).
+or developer mode. See [Orbit Browser privacy](https://oswarm.ai/privacy/#orbit-browser).
 
 With your own computer unlocked and signed in, Orbit can perform supported
 browser clicks, typing, navigation, and ordinary Continue or existing-account
