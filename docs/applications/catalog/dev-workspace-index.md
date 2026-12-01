@@ -1,6 +1,6 @@
 # Developer Workspace Index
 
-Build a bounded, dev-console-only index of the local OSHAL documentation and ask Jarvis for cited developer references.
+Build a bounded, dev-console-only index of the local Open Swarm documentation and ask Jarvis for cited developer references.
 
 Package `dev-workspace-index`, version **0.2.5**, suite `ai-engineering`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/dev-workspace-index/oshal-app.yaml).
 

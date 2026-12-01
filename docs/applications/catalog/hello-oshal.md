@@ -1,15 +1,17 @@
-# Hello OSHAL
+# Hello example
 
 The minimal working example — two route modules (one application route plus the /_smoke readiness route) and one ribbon tile. Copy it to start a new extension.
 
 Package `hello-oshal`, version **1.2.5**, suite `ai-engineering`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/hello-oshal/oshal-app.yaml).
 
+The pinned package's historical tile is labelled `Hello OSHAL`; its package identifier remains `hello-oshal`.
+
 ## First workflow
 
-1. Open Hello OSHAL and read its example page.
+1. Open the hello example and read its example page.
 2. Request /api/hello-oshal/ping on your server and inspect the package identity; use this as the starting point for your own package.
 
-Open **Hello OSHAL** (`/api/hello-oshal/app`). Paths are relative to your own server and still require its normal access checks.
+Open the example application (`/api/hello-oshal/app`). Paths are relative to your own server and still require its normal access checks.
 
 ## Setup and prerequisites
 

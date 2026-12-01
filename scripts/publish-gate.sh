@@ -102,6 +102,34 @@ else
   ok "no tool attribution trailers"
 fi
 
+# 6. Product prose uses the public name. Literal code, URLs and identifiers keep their spelling.
+PYTHON=""
+for candidate in python3 python; do
+  if "$candidate" -c 'import sys; sys.exit(sys.version_info[0] != 3)' >/dev/null 2>&1; then PYTHON="$candidate"; break; fi
+done
+if [ -z "$PYTHON" ]; then
+  bad "Python 3 is required to check public product names"
+else
+  BRAND_REFS=("working-tree")
+  if [ "$PRE_PUSH" = 1 ]; then
+    BRAND_REFS=()
+    while read -r _local_ref local_sha _remote_ref _remote_sha; do
+      case "${local_sha:-}" in ""|0000000000000000000000000000000000000000) continue ;; esac
+      BRAND_REFS+=("$local_sha")
+    done <<< "$PUSH_LINES"
+  fi
+  for brand_ref in "${BRAND_REFS[@]}"; do
+    BRAND_ARGS=(--brand-only)
+    [ "$brand_ref" = "working-tree" ] || BRAND_ARGS+=(--brand-ref "$brand_ref")
+    if BRAND_RESULT="$("$PYTHON" -B scripts/check-documentation.py "${BRAND_ARGS[@]}" 2>&1)"; then
+      ok "public product names in prose ($brand_ref)"
+    else
+      bad "obsolete product name in public prose (or checker failure):"
+      printf '%s\n' "$BRAND_RESULT" >&2
+    fi
+  done
+fi
+
 if [ "$fail" = 1 ]; then
   printf 'publish-gate: refused. Fix the content, never the pattern.\n' >&2
   exit 1
