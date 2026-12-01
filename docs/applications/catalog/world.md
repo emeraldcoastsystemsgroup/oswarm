@@ -1,6 +1,6 @@
 # World Intelligence
 
-Shared world intelligence — multi-source news feeds classified into a bias-aware sentiment graph read through oshal's own observed outlet ratings (each source's lean and reliability against the other sources, with the counts and dates behind it), entity co-mention graph, and historical series. Ask the analyst "what's the press saying about X" and get a structured, bias-contextualized read, not a misleading average.
+Shared world intelligence — multi-source news feeds classified into a bias-aware sentiment graph read through Open Swarm's own observed outlet ratings (each source's lean and reliability against the other sources, with the counts and dates behind it), entity co-mention graph, and historical series. Ask the analyst "what's the press saying about X" and get a structured, bias-contextualized read, not a misleading average.
 
 Package `world`, version **1.4.9**, suite `ai-knowledge`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/world/oshal-app.yaml).
 

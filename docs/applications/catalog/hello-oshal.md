@@ -1,15 +1,17 @@
-# Hello OSHAL
+# Hello Open Swarm
 
 The minimal working example — two route modules (one application route plus the /_smoke readiness route) and one ribbon tile. Copy it to start a new extension.
 
 Package `hello-oshal`, version **1.2.5**, suite `ai-engineering`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/hello-oshal/oshal-app.yaml).
 
+Names in this guide follow current Open Swarm wording; package versions and contract links remain pinned to the snapshot above.
+
 ## First workflow
 
-1. Open Hello OSHAL and read its example page.
+1. Open **Hello Open Swarm** and read its example page.
 2. Request /api/hello-oshal/ping on your server and inspect the package identity; use this as the starting point for your own package.
 
-Open **Hello OSHAL** (`/api/hello-oshal/app`). Paths are relative to your own server and still require its normal access checks.
+Open **Hello Open Swarm** (`/api/hello-oshal/app`). Paths are relative to your own server and still require its normal access checks.
 
 ## Setup and prerequisites
 

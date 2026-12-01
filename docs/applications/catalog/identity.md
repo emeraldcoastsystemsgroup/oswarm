@@ -1,6 +1,6 @@
 # Identity Hub
 
-Every account you've connected, in one place — click to jump straight into Gmail, LinkedIn, your smart-home app, and more, reconnect a login that's expired, or connect a new one. Plus an optional access review that flags what needs attention. OSHAL never shows or hands back a password — this launches accounts you've already authorized.
+Every account you've connected, in one place — click to jump straight into Gmail, LinkedIn, your smart-home app, and more, reconnect a login that's expired, or connect a new one. Plus an optional access review that flags what needs attention. Open Swarm never shows or hands back a password — this launches accounts you've already authorized.
 
 Package `identity`, version **1.2.8**, suite `ai-productivity`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/identity/oshal-app.yaml).
 

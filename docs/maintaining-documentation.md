@@ -77,7 +77,28 @@ python scripts/check-documentation.py --kernel-mirror ../oshal
 
 It checks relative targets and heading anchors, source/viewer/embedded diagram
 parity, safe source-bound SVGs and, when supplied, the explicit public mirror
-mapping. SVG exports retain a hash of their Mermaid source. The browser's offline
+mapping. It also checks tracked public Markdown, HTML and SVG pages for obsolete
+product names in prose. Use **Open Swarm** for the product, **Open Swarm Orbit**
+for the desktop companion and **Orbit Browser** for the add-on. Literal technical
+identifiers retain their spelling in code spans/blocks, URLs, file names,
+environment variables, commands, labels and annotations. Format an otherwise
+ambiguous literal name as code. The publication gate runs this same prose check
+with `--brand-only`; a missing Python 3 or checker failure refuses the push.
+During a push it checks each pushed Git tree with `--brand-ref`, so an edited
+working file cannot hide obsolete prose in a committed page. A manual run checks
+the working pages. No network request or Actions runner is needed.
+Run its negative controls with `python -B scripts/test-documentation-brand.py`.
+
+Catalog pages began as a reviewed manifest inventory combined with authored
+workflows; they are maintained snapshots, with no automatic regeneration job.
+When refreshing one, take its display name, description and visible launcher
+labels from the same reviewed package manifest, and reconcile its index row.
+Preserve package identifiers, contract links, version numbers and qualification
+notes until a separate release review updates them. A naming refresh does not
+claim a new version is installed. Review generated copies with the same prose
+check before committing; an old name copied back from a source fails the push.
+
+SVG exports retain a hash of their Mermaid source. The browser's offline
 viewer can export a portable SVG after changing its source; inspect that result
 and verify both themes before committing it. The command does not execute product
 workflows or replace the publication gate.
