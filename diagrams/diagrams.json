@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "workspace-architecture",
+    "title": "Workspace architecture",
+    "updated": "2026-12-01 05:38 UTC"
+  },
+  {
+    "slug": "deployment-boundaries",
+    "title": "Deployment and persistence",
+    "updated": "2026-12-01 05:39 UTC"
+  },
+  {
+    "slug": "first-working-application",
+    "title": "From installation to a useful result",
+    "updated": "2026-12-01 05:39 UTC"
+  },
+  {
+    "slug": "orbit-control",
+    "title": "Connected computer permissions",
+    "updated": "2026-12-01 05:39 UTC"
+  },
+  {
+    "slug": "catalog-publication",
+    "title": "Private source to reviewed application catalog",
+    "updated": "2026-12-01 05:39 UTC"
+  },
+  {
+    "slug": "workflow-execution",
+    "title": "A durable workflow run",
+    "updated": "2026-12-01 05:39 UTC"
+  },
+  {
+    "slug": "document-round-trip",
+    "title": "Manual work and assistant editing",
+    "updated": "2026-12-01 05:43 UTC"
+  },
+  {
+    "slug": "governed-service-action",
+    "title": "A connected service action",
+    "updated": "2026-12-01 05:44 UTC"
+  },
+  {
+    "slug": "package-lifecycle",
+    "title": "Application installation and reload",
+    "updated": "2026-12-01 05:44 UTC"
+  },
+  {
+    "slug": "conversation-routing",
+    "title": "Conversation and background work",
+    "updated": "2026-12-01 05:47 UTC"
+  }
+]

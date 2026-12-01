@@ -21,6 +21,9 @@ ships here only as a published image.
    Do not require a private source checkout or copy internal paths, credentials or
    deployment details into public documentation. Distinguish server, catalog and
    Orbit versions when a feature depends on them.
+   Follow the [documentation standard](docs/maintaining-documentation.md), including
+   related-document reconciliation, readable vector graphics, source/render parity
+   and the reviewed public kernel-documentation mirror.
 3. Run the publish gate before pushing; the hook does it for you once you enable it:
 
    ```bash

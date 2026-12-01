@@ -1,5 +1,10 @@
 # Operations
 
+Start with the [operating model](../architecture/operating-model.md) for readiness,
+persistence, recovery and version boundaries. The [first-application flow](../processes/first-working-application.md)
+connects setup to a useful result; [publication](../processes/catalog-publication.md)
+explains the separate catalog lifecycle.
+
 | Document | What it answers |
 | --- | --- |
 | [everyday.md](./everyday.md) | Status, logs, start/stop/restart, configuration, update preparation and retained data. |

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>oswarm architecture and process library</title>
+<style>
+
+  :root { --bg:#0d1117; --fg:#e6edf3; --muted:#8b949e; --card:#161b22; --line:#30363d; --accent:#58a6ff; }
+  [data-theme="light"] { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --card:#f6f8fa; --line:#d1d9e0; --accent:#0969da; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.5 system-ui, "Segoe UI", sans-serif; }
+  header { display:flex; align-items:center; gap:12px; padding:10px 16px; border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--bg); z-index:2; }
+  header h1 { font-size:15px; margin:0; font-weight:600; flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  header .meta { color:var(--muted); font-size:12px; }
+  button, a.btn { background:var(--card); color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:5px 10px; font-size:12.5px; cursor:pointer; text-decoration:none; }
+  button:hover, a.btn:hover { border-color:var(--accent); }
+
+  main { max-width:1400px; margin:0 auto; padding:32px 24px; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+  .intro { grid-column:1/-1; padding:24px 0; max-width:900px; }
+  .intro h2 { font-size:34px; line-height:1.2; margin:8px 0 16px; }
+  .intro p { font-size:17px; color:var(--muted); }
+  .card img { display:block; width:100%; height:220px; object-fit:contain; background:#fff; border-radius:6px; margin-bottom:16px; }
+  .description { color:var(--muted); margin-top:10px; font-size:14px; }
+  .card { display:block; border:1px solid var(--line); background:var(--card); border-radius:8px; padding:14px 16px; margin-bottom:10px; color:var(--fg); text-decoration:none; }
+  .card:hover { border-color:var(--accent); }
+  .title { font-weight:600; }
+  .sub { color:var(--muted); font-size:12px; margin-top:2px; }
+</style>
+</head>
+<body>
+<header><h1>oswarm / architecture and processes</h1><a class="btn" href="../docs/README.md">Documentation</a></header>
+<main>
+  <section class="intro"><span class="meta">THE PRODUCT, EXPLAINED VISUALLY</span><h2>Follow the work from request to result.</h2><p>Explore the native kernel, application lifecycles, approvals, connected computers and publication. Open a graphic to pan, zoom, change theme or export SVG. Everything needed to render these diagrams is included in this folder.</p><p>Read the linked guides in the documentation for responsibilities, failure paths, release scope and operating procedures.</p></section>
+  <a class="card" href="./conversation-routing.html">
+    <img src="./conversation-routing.svg" alt="The person's intent, admitted application ownership and available execution determine the next step."/>
+    <div class="title">Conversation and background work</div>
+    <p class="description">The person's intent, admitted application ownership and available execution determine the next step.</p>
+    <div class="sub">conversation-routing.html &middot; updated 2026-12-01 05:47 UTC</div>
+  </a>
+  <a class="card" href="./governed-service-action.html">
+    <img src="./governed-service-action.svg" alt="The kernel admits an exact operation, consumes its required confirmation and resolves the person's connection outside model-visible work."/>
+    <div class="title">A connected service action</div>
+    <p class="description">The kernel admits an exact operation, consumes its required confirmation and resolves the person's connection outside model-visible work.</p>
+    <div class="sub">governed-service-action.html &middot; updated 2026-12-01 05:44 UTC</div>
+  </a>
+  <a class="card" href="./package-lifecycle.html">
+    <img src="./package-lifecycle.svg" alt="Manifest review, dependencies, lifecycle admission and access remain distinct; a refused replacement preserves the prior version."/>
+    <div class="title">Application installation and reload</div>
+    <p class="description">Manifest review, dependencies, lifecycle admission and access remain distinct; a refused replacement preserves the prior version.</p>
+    <div class="sub">package-lifecycle.html &middot; updated 2026-12-01 05:44 UTC</div>
+  </a>
+  <a class="card" href="./document-round-trip.html">
+    <img src="./document-round-trip.svg" alt="A participating editor saves before assistant reads, then refreshes the same document while protecting concurrent drafts."/>
+    <div class="title">Manual work and assistant editing</div>
+    <p class="description">A participating editor saves before assistant reads, then refreshes the same document while protecting concurrent drafts.</p>
+    <div class="sub">document-round-trip.html &middot; updated 2026-12-01 05:43 UTC</div>
+  </a>
+  <a class="card" href="./deployment-boundaries.html">
+    <img src="./deployment-boundaries.svg" alt="The published Compose installation separates the kernel, its application sandboxes and PostgreSQL."/>
+    <div class="title">Deployment and persistence</div>
+    <p class="description">The published Compose installation separates the kernel, its application sandboxes and PostgreSQL.</p>
+    <div class="sub">deployment-boundaries.html &middot; updated 2026-12-01 05:39 UTC</div>
+  </a>
+  <a class="card" href="./first-working-application.html">
+    <img src="./first-working-application.svg" alt="Install, sign in, configure inference, review a package, assign access and verify a saved result."/>
+    <div class="title">From installation to a useful result</div>
+    <p class="description">Install, sign in, configure inference, review a package, assign access and verify a saved result.</p>
+    <div class="sub">first-working-application.html &middot; updated 2026-12-01 05:39 UTC</div>
+  </a>
+  <a class="card" href="./orbit-control.html">
+    <img src="./orbit-control.svg" alt="Enrollment and connection precede control permission, a supported bridge, command execution and inspection of the result."/>
+    <div class="title">Connected computer permissions</div>
+    <p class="description">Enrollment and connection precede control permission, a supported bridge, command execution and inspection of the result.</p>
+    <div class="sub">orbit-control.html &middot; updated 2026-12-01 05:39 UTC</div>
+  </a>
+  <a class="card" href="./catalog-publication.html">
+    <img src="./catalog-publication.svg" alt="A host job exports approved content through privacy gates into an independent catalog; owner publication and installer promotion are separate decisions."/>
+    <div class="title">Private source to reviewed application catalog</div>
+    <p class="description">A host job exports approved content through privacy gates into an independent catalog; owner publication and installer promotion are separate decisions.</p>
+    <div class="sub">catalog-publication.html &middot; updated 2026-12-01 05:39 UTC</div>
+  </a>
+  <a class="card" href="./workflow-execution.html">
+    <img src="./workflow-execution.svg" alt="A ticket resolves a registered definition, dispatches admitted phases, pauses for required approval and records actual outcomes."/>
+    <div class="title">A durable workflow run</div>
+    <p class="description">A ticket resolves a registered definition, dispatches admitted phases, pauses for required approval and records actual outcomes.</p>
+    <div class="sub">workflow-execution.html &middot; updated 2026-12-01 05:39 UTC</div>
+  </a>
+  <a class="card" href="./workspace-architecture.html">
+    <img src="./workspace-architecture.svg" alt="A map of the person, native kernel, application runtimes, persistent state and optional external connections."/>
+    <div class="title">Workspace architecture</div>
+    <p class="description">A map of the person, native kernel, application runtimes, persistent state and optional external connections.</p>
+    <div class="sub">workspace-architecture.html &middot; updated 2026-12-01 05:38 UTC</div>
+  </a>
+</main>
+</body>
+</html>

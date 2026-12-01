@@ -1,7 +1,13 @@
 # Jarvis conversation policy: work happens in the conversation, tickets on request
 
-**Audience:** engineers and agents changing the assistant turn (`crates/api/src/jarvis_*.rs`), an
-application's concierge declaration, or the native shell's assistant affordances.
+**Audience:** people understanding Jarvis, application authors and maintainers of
+conversation routing. Start with [the visual flow](../processes/conversation-routing.md)
+or [execution guide](execution.md); implementation references below are maintenance
+pointers, not prerequisites for reading this contract.
+
+**Scope:** maintained native behavior reviewed November 30, 2026. Check
+[published release boundaries](../releases-and-compatibility.md) before assuming
+the installed default image contains every later routing change.
 
 **Why this exists:** the assistant persona files every build, create or multi-step request as a
 "complex" hand-off, and the kernel used to turn each one into a background `task` ticket. A person
@@ -11,16 +17,19 @@ where it is enforced, so the rule is not re-derived from the persona text.
 
 ## The rule
 
-1. **A hand-off stays in the conversation unless background work was asked for.** A `create`
-   directive is queued as a ticket only when the directive carries `"background": true`, the
-   person's own words ask for it (`asks_for_background` in `jarvis_api.rs`: "in the background",
-   "queue it", "file a ticket", ...), or the directive names an explicit queue (`kind`) or the
-   platform lane (`platform`).
-2. **An owned hand-off is answered now by the owning application's bot**, whatever its complexity.
-   Ownership is scored from declared vocabularies (`jarvis_routing.rs`): the persona file's
-   `routing_keywords`, the manifest bot entry's `routingKeywords` (ADR-083), bot `capabilities`
-   and tool `routingTags`. Owners are the applications that run a workflow for the request and the
-   applications that only converse through a declared bot (`chatBot`, else the first bot). The
+1. **Interactive work stays in the conversation.** A `create` handoff leaves when
+   the person requests background work, when a model's background flag accompanies
+   the person's relevant current or immediately preceding background intent, or
+   when the directive names an explicit queue (`kind`). A model's flag alone does
+   not establish that intent. A platform change without those conditions stays
+   with Jarvis for discussion.
+2. **An eligible owning application's specialist answers its interactive handoff.**
+   The handoff names the application's catalog key, or uses the open document's
+   kernel-bound owner. The current person must be allowed to open that application
+   and invoke its declared answering bot. Handoff prose does not select a different
+   owner by a keyword match. A declared conversational bot takes precedence over a
+   non-conversational workflow worker; a named specialist must belong to the
+   application's own or explicitly imported bot declarations. The
    specialist sees the conversation so far (`history`), runs with its own tools under the caller's
    authority. The reply's `bot` stays the assistant (the outer conversation is still Jarvis's);
    the specialist is named in a `continueWith` block (`app`, `name`, `bot`, `botId`, `selector`,
@@ -50,7 +59,7 @@ only when the resolved target is the assistant itself.
 | --- | --- |
 | Directive shape and the person's explicit request | `crates/api/src/jarvis_api.rs` (`HandoffDirective.background`, `asks_for_background`) |
 | Inline, kept or queued | `crates/api/src/jarvis_app_lane.rs` (`stays_in_conversation`, `Lane { answers, remaining, kept }`) |
-| Owner scoring and conversational owners | `crates/api/src/jarvis_routing.rs`, `crates/packages/src/persona_routing.rs` |
+| Exact named ownership and eligible answering bots | `crates/api/src/jarvis_routing.rs`, `crates/api/src/jarvis_app_lane.rs` |
 | Continuation and the reply contract | `crates/api/src/jarvis_turn.rs` (`act`, `continue_in_conversation`, `respond`) |
 | Queue routing of background work | `crates/api/src/jarvis_handoffs.rs` |
 | Prompt task slot | `crates/oshald/src/turn_runner.rs` (`prompt`) |

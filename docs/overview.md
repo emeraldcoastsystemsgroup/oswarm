@@ -1,5 +1,12 @@
 # How oswarm fits together
 
+![The browser reaches the native kernel, which admits application work, retains scoped state and connects configured providers, services and Orbit.](../diagrams/workspace-architecture.svg)
+
+For the complete explanation, open the [kernel manual](architecture/README.md)
+or follow the [visual process library](processes/README.md). The image maps logical
+responsibilities; the [deployment view](architecture/native-kernel.md#deployment-without-a-source-checkout)
+shows how the published Compose installation groups them.
+
 For application examples and the product tour, start with [the product guide](product.md).
 For current distribution and legacy repository roles, read
 [releases and compatibility](releases-and-compatibility.md).

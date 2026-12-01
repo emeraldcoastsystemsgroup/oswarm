@@ -1,0 +1,147 @@
+{
+  "review": "Public product and native kernel documentation",
+  "reviewed_at_utc": "2026-12-01T05:56:25Z",
+  "scope": "Documentation, public architecture contracts and rendered visual assets; not a new installed product acceptance run.",
+  "documentation": {
+    "pages": 174,
+    "resolved_links": 1529,
+    "diagrams": 10,
+    "mirrored_files": 37,
+    "errors": []
+  },
+  "pinned_catalog_and_product_links": {
+    "pages": 100,
+    "links": 1557,
+    "errors": []
+  },
+  "browser": {
+    "diagrams": [
+      {
+        "diagram": "catalog-publication.html",
+        "light": true,
+        "dark": true,
+        "offline": true,
+        "sourceControl": true,
+        "svgExport": true,
+        "portableSvg": true,
+        "viewBox": "0 0 836 1678.5999755859375",
+        "text": 3811
+      },
+      {
+        "diagram": "conversation-routing.html",
+        "light": true,
+        "dark": true,
+        "offline": true,
+        "sourceControl": true,
+        "svgExport": true,
+        "portableSvg": true,
+        "viewBox": "0 0 1011.9500122070312 1533.7999267578125",
+        "text": 3593
+      },
+      {
+        "diagram": "deployment-boundaries.html",
+        "light": true,
+        "dark": true,
+        "offline": true,
+        "sourceControl": true,
+        "svgExport": true,
+        "portableSvg": true,
+        "viewBox": "0 0 1648 463.2877197265625",
+        "text": 3804
+      },
+      {
+        "diagram": "document-round-trip.html",
+        "light": true,
+        "dark": true,
+        "offline": true,
+        "sourceControl": true,
+        "svgExport": true,
+        "portableSvg": true,
+        "viewBox": "-50 -10 1874.5 1098",
+        "text": 3245
+      },
+      {
+        "diagram": "first-working-application.html",
+        "light": true,
+        "dark": true,
+        "offline": true,
+        "sourceControl": true,
+        "svgExport": true,
+        "portableSvg": true,
+        "viewBox": "0 0 655.5 1758.199951171875",
+        "text": 3706
+      },
+      {
+        "diagram": "governed-service-action.html",
+        "light": true,
+        "dark": true,
+        "offline": true,
+        "sourceControl": true,
+        "svgExport": true,
+        "portableSvg": true,
+        "viewBox": "-50 -10 1424 929",
+        "text": 3183
+      },
+      {
+        "diagram": "orbit-control.html",
+        "light": true,
+        "dark": true,
+        "offline": true,
+        "sourceControl": true,
+        "svgExport": true,
+        "portableSvg": true,
+        "viewBox": "0 0 705.9000244140625 1296.5999755859375",
+        "text": 3504
+      },
+      {
+        "diagram": "package-lifecycle.html",
+        "light": true,
+        "dark": true,
+        "offline": true,
+        "sourceControl": true,
+        "svgExport": true,
+        "portableSvg": true,
+        "viewBox": "0 0 639.4000244140625 1804.5999755859375",
+        "text": 3625
+      },
+      {
+        "diagram": "workflow-execution.html",
+        "light": true,
+        "dark": true,
+        "offline": true,
+        "sourceControl": true,
+        "svgExport": true,
+        "portableSvg": true,
+        "viewBox": "0 0 607.9000244140625 2203.60009765625",
+        "text": 3620
+      },
+      {
+        "diagram": "workspace-architecture.html",
+        "light": true,
+        "dark": true,
+        "offline": true,
+        "sourceControl": true,
+        "svgExport": true,
+        "portableSvg": true,
+        "viewBox": "0 0 1936 728.08837890625",
+        "text": 3992
+      }
+    ],
+    "galleryDesktop": true,
+    "galleryMobile": true,
+    "productMap": true,
+    "networkRequests": 0,
+    "errors": []
+  },
+  "grounding": [
+    "Published Compose topology and persistent volumes",
+    "Native conversation and document-handoff contracts",
+    "Manifest dependency, application-access and reload contracts",
+    "Confirmed HTTP service Actions and declared package egress",
+    "Published Orbit setup and artifact-specific acceptance boundaries",
+    "Native workflow, shared-service and public API contracts",
+    "Merged-source host publication and separate release-promotion strategy"
+  ],
+  "source_boundary": "Only reviewed public descriptions, vector assets and diagram sources are mirrored into public oshal/docs/kernel. Private kernel implementation and development history are not included.",
+  "release_scope": "Existing server, catalog and Orbit selections and prior acceptance identities remain authoritative."
+}

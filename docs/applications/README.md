@@ -1,5 +1,10 @@
 # Applications
 
+See the [kernel/application boundary](../architecture/application-contract.md),
+[installation and reload flow](../processes/package-lifecycle.md) and
+[manual/assistant document round trip](../processes/document-round-trip.md)
+for the architecture behind the application experience.
+
 For people installing and using applications:
 
 - [Application product pages](catalog/README.md): purpose, first workflows,

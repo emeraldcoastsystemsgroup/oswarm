@@ -15,7 +15,7 @@ version you install.
 | [oshal-apps](https://github.com/emeraldcoastsystemsgroup/oshal-apps) | Public application packages exported from maintained application source. | Browse applications or inspect package code and manifests. |
 | `oswarm-apps` | Separate native catalog, staged privately for owner review; publication runs as a host job with Actions disabled. | Use the native channel after the owner publishes it. Existing installer pins remain unchanged. |
 | [oswarm-releases](https://github.com/emeraldcoastsystemsgroup/oswarm-releases) | Release downloads and checksum files. | Download the specific companion release and platform asset you need. |
-| [oshal](https://github.com/emeraldcoastsystemsgroup/oshal) | Legacy public source distribution with its own architecture, instructions and licence. | Refer to that older distribution. Begin new installations with `oswarm`. |
+| [oshal](https://github.com/emeraldcoastsystemsgroup/oshal) | Current [native kernel documentation](https://github.com/emeraldcoastsystemsgroup/oshal/tree/main/docs/kernel), plus the preserved legacy source and its licence. | Understand the native kernel without its source, or refer to the explicitly historical distribution. New installations use `oswarm`. |
 
 The current kernel source and application development source are maintained
 privately. Public application publication exports selected source into its own
