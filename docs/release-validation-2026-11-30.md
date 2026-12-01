@@ -17,7 +17,7 @@ application workflows and desktop control have separate qualification scopes.
 | Installer catalog | `3a0e0764f143472ac3f181bd0f98127cc23dd90b` |
 | Companion artifact | [Orbit 0.7.40 npm archive](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.7.40) |
 | Companion archive SHA-256 | `08fa2834068160c8fd3e1370e3d053bf7fa3c878ae4c33b9dbad412a1bf1f32e`, matched to the release's `SHA256SUMS.txt` |
-| Example | Installer-staged `hello-oshal`, copied to a distinct fixture identity with authentication required |
+| Example | Installer-staged `hello-oshal` **1.2.4**, copied to a distinct fixture identity with authentication required |
 
 ## Results
 

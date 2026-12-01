@@ -33,7 +33,7 @@ that image. Record both results with the exact package and catalog versions.
 | --- | --- |
 | [Public catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps) | Find existing tools and comparable applications before writing another one. |
 | [hello-oshal](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/main/hello-oshal) | Inspect a small package with a manifest, browser surface, routes and tests. |
-| [NATIVE-APPLICATIONS.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/NATIVE-APPLICATIONS.md) | Native package contract, route factories, identity/data/network boundaries and a public-only install/reload walkthrough. |
+| Native catalog `NATIVE-APPLICATIONS.md` | Full native package guide, staged in the initially private `oswarm-apps` repository until its owner publishes it. The public walkthrough and executable acceptance test below are available now. |
 | [BUILDING-EXTENSIONS.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/BUILDING-EXTENSIONS.md) | Historical source-runtime reference and the maintained engine-container rules, under explicit labels. |
 | [SCHEMAS.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/SCHEMAS.md) | The catalog's schema documentation. |
 | [CONTRIBUTING.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/CONTRIBUTING.md) | Current contribution and validation requirements for that repository. |
@@ -72,6 +72,40 @@ my-application/
 Add persona, storage migration or engine files only when the package needs them.
 Keep declared resources inside the package. Follow the example's dependency
 declarations rather than importing private platform code into your package.
+
+## Mount your catalog in the disposable installation
+
+After giving the copied package its own identity, commit it in your nonsecret
+HTTPS-origin checkout and prepare the source capture described in the native
+guide. In your separate test installation directory, create
+`compose.author.yaml` using the absolute path to that checkout:
+
+```yaml
+services:
+  kernel:
+    volumes:
+      - type: bind
+        source: /absolute/path/to/your-catalog
+        target: /opt/oshal/private-applications
+        read_only: true
+        bind:
+          create_host_path: false
+```
+
+Make the catalog directories traversable and its nonsecret files readable by
+container uid 10001. Then recreate the kernel in that test installation:
+
+```sh
+docker compose -f compose.yaml -f compose.author.yaml up -d kernel
+```
+
+Keep the same override in subsequent commands for this test project. In App
+Loader, inspect and confirm its available source, preview your unique package's
+artifact and permission radius, then confirm installation. Grant its current
+roles and open the declared page. For a committed update, refresh the capture,
+review a new preview and use the loader's reload/update workflow. The default
+public catalog remains staged separately; a unique package name avoids its
+same-name precedence. The reproducible test below performs this full sequence.
 
 ## Define the contract before adding features
 

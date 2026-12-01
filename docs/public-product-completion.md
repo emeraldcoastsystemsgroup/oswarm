@@ -1,7 +1,7 @@
 # Public product documentation completion ledger
 
 This ledger tracks the full product/distribution documentation review requested
-November 30, 2026. The work preserves private source, repository visibility,
+November 30, 2026. The work preserves private source, existing repository visibility,
 licences, existing installer selections and running services.
 
 | Stage | Delivered result | Evidence |
@@ -10,9 +10,9 @@ licences, existing installer selections and running services.
 | 2. Installation, first use and operation | Connected guides for first run, providers, application selection/access, day-two operations, troubleshooting, FAQ and support; download/checksum guidance. | [Documentation index](README.md), [getting started](getting-started.md), [release downloads](https://github.com/emeraldcoastsystemsgroup/oswarm-releases), releases [PR #1](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/pull/1). |
 | 3. Legacy entry points | Prominent current-distribution notice before the legacy README's old installation instructions; repository descriptions/homepages distinguish product, catalog, downloads and legacy source. | Legacy [PR #1141](https://github.com/emeraldcoastsystemsgroup/oshal/pull/1141), merge `5f02694e`; history and AGPL licence preserved. |
 | 4. Release alignment and actual readiness results | Exact image/catalog/companion identities, default-versus-newer application version matrix, isolated installer lifecycle and native example tests, and real protocol checks using the published Orbit artifact. Existing defaults retained. | [Validation report](release-validation-2026-11-30.md) and its nonsecret receipts; reproducible [installer test](../scripts/test-install.sh), [native test](../scripts/test-native-package-release.py) and [Orbit protocol test](../scripts/test-orbit-release.cjs). |
-| 5. Native application authoring from public resources | Current package contract, factories, access/data/network boundaries, accurate source capture, read-only development mount, confirmation/preview/install/reload workflow and public example tests. Historical core-CLI material is explicitly labelled. | [Authoring entry](applications/authoring.md), public [native guide](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/NATIVE-APPLICATIONS.md), [historical reference](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/BUILDING-EXTENSIONS.md). |
-| 6. Application-level product coverage | Individual pages for all 90 packages in reviewed public snapshot `850810a6`: purpose, tailored first workflow, requirements/resources, roles, data/lifecycle, exact version boundary and evidence scope. Groups, experience shells and background services are distinguished. | [Application index and version matrix](applications/catalog/README.md); maintained source copy exported as [PRODUCT-GUIDE.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/PRODUCT-GUIDE.md). |
-| 7. Publication, source preservation and maintenance | Documentation preserved in authoritative application source, exported through the existing sanitizer/publication gates; distribution changes pass its publish gate and land through PRs. Update/evidence rules are recorded. | Source/publication receipts below; [maintenance rules](public-product-strategy.md#keeping-this-accurate). |
+| 5. Native application authoring | Current package contract, factories, access/data/network boundaries, accurate source capture, read-only development mount, confirmation/preview/install/reload workflow and public example tests. Historical core-CLI material is explicitly labelled. | [Public authoring walkthrough](applications/authoring.md) and acceptance script. The full native guide is preserved in the native catalog, staged privately pending owner publication. |
+| 6. Application-level product coverage | Individual pages for all 90 packages in reviewed public snapshot `850810a6`: purpose, tailored first workflow, requirements/resources, roles, data/lifecycle, exact version boundary and evidence scope. Groups, experience shells and background services are distinguished. | [Application index and version matrix](applications/catalog/README.md); maintained source copy `PRODUCT-GUIDE.md` travels with the staged native export. |
+| 7. Publication, source preservation and maintenance — in progress | Distribution documentation is published through its gate and PRs. Native source documentation and the new host publisher are awaiting the required source gate, merge and private-catalog activation. The new repository is private with Actions disabled. | [Git/channel status](git-and-catalog-strategy.md); final source and publication receipts follow activation. |
 
 ## Validation scope
 
@@ -29,6 +29,10 @@ installation or desktop Blender control. Application pages label that distinctio
 explicitly. Live-service usability work has its own versioned evidence.
 
 ## Source and publication receipts
+
+The [Git and catalog strategy](git-and-catalog-strategy.md) makes the private
+source/public export/release boundary explicit, including how public fixes are
+reconciled into source so the next snapshot preserves them.
 
 The earlier unpushed documentation copy was reconciled into the maintained
 application source; the public catalog receives a sanitized snapshot rather
