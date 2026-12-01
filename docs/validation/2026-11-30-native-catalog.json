@@ -1,0 +1,122 @@
+{
+  "at": "2026-12-01T03:15:22.739116+00:00",
+  "status": "passed",
+  "scope": "Private native catalog publication; no installer promotion or installed-application workflow certification.",
+  "source": {
+    "repository": "private maintained application source",
+    "pr": 1213,
+    "merge_commit": "659ff4a83ab11c1c29a06617314b5ca620dfb2bf"
+  },
+  "required_source_gate": {
+    "mode": "full",
+    "head": "e1b10610cec2b13d9c5236ec86d5ac92db8ed5c1",
+    "verdict": "passed",
+    "checks": {
+      "total": 164,
+      "run": 164,
+      "ran": 7,
+      "passed": 7,
+      "failed": 0,
+      "partial": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "initial_full_run_checks": {
+      "total": 164,
+      "run": 164,
+      "ran": 164,
+      "passed": 147,
+      "failed": 2,
+      "partial": 6,
+      "skipped": 9,
+      "blocked": 0
+    },
+    "same_tree_retry": true,
+    "same_tree_attempts": [
+      {
+        "verdict": "failed",
+        "checks": {
+          "total": 164,
+          "run": 164,
+          "ran": 164,
+          "passed": 147,
+          "failed": 2,
+          "partial": 6,
+          "skipped": 9,
+          "blocked": 0
+        }
+      },
+      {
+        "verdict": "failed",
+        "checks": {
+          "total": 164,
+          "run": 164,
+          "ran": 12,
+          "passed": 11,
+          "failed": 1,
+          "partial": 0,
+          "skipped": 0,
+          "blocked": 0
+        }
+      },
+      {
+        "verdict": "passed",
+        "checks": {
+          "total": 164,
+          "run": 164,
+          "ran": 7,
+          "passed": 7,
+          "failed": 0,
+          "partial": 0,
+          "skipped": 0,
+          "blocked": 0
+        }
+      }
+    ],
+    "required_checks_covered": 149,
+    "retired_runtime_exclusions": 14,
+    "live_engine_exclusions": 1,
+    "required_checks_unrun": 0
+  },
+  "publication": {
+    "status": "passed",
+    "repository": "emeraldcoastsystemsgroup/oswarm-apps",
+    "repository_id": 1478574078,
+    "visibility": "private",
+    "github_actions": false,
+    "source_commit": "a9d79a56050f0d8bf2c6eee152436944779041ee",
+    "catalog_commit": "c358318d74b6d8d896c1a399df77bf06286d65a6",
+    "packages": 90,
+    "tracked_files": 7393,
+    "history_commits": 3,
+    "private_source_history_present": false,
+    "excluded_internal_paths_present": false,
+    "complete_history_secret_scan": "passed",
+    "entry_point_relative_links": 111,
+    "broken_entry_point_links": 0,
+    "receipt_permissions": {
+      "latest.json": "0o600",
+      "last-success.json": "0o600"
+    },
+    "timer_enabled": "enabled",
+    "timer_active": "active"
+  },
+  "job": {
+    "name": "oswarm-apps-publish",
+    "kind": "systemd user job",
+    "schedule": "hourly with up to ten minutes jitter",
+    "timer_enabled": true,
+    "timer_active": true,
+    "legacy_timer_enabled": false,
+    "legacy_timer_active": false,
+    "linger": true,
+    "service_result": "success",
+    "service_exit_status": 0
+  },
+  "idempotence": {
+    "status": "unchanged",
+    "catalog_commit": "c358318d74b6d8d896c1a399df77bf06286d65a6",
+    "source_commit": "a9d79a56050f0d8bf2c6eee152436944779041ee"
+  },
+  "owner_controls_public_visibility": true
+}

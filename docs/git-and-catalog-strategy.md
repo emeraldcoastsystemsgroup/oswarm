@@ -1,9 +1,11 @@
 # Git repositories, application publication and releases
 
-**Staging status:** the native repository has been created privately, with Actions
-disabled. The publisher/job implementation is going through its required source
-gate before activation; no native snapshot is available yet. The owner controls
-public visibility. Existing public catalog and installer references remain usable.
+**Staging status:** the [native catalog](https://github.com/emeraldcoastsystemsgroup/oswarm-apps)
+is populated **privately** and its hourly host publishing job is active. GitHub
+Actions is disabled. Source gates, remote read-back, complete-history scanning and
+an unchanged-source rerun are recorded in the [publication receipt](validation/2026-11-30-native-catalog.json).
+The owner controls public visibility. Existing public catalog and installer
+references remain usable.
 
 The maintained application source stays private. Native catalog snapshots have a
 clean, separate home: **`oswarm-apps`**, initially private for owner review.
@@ -38,7 +40,7 @@ existing terms. No repository is renamed, relicensed or made public by this work
 4. Run the native publishing job from merged source. It cuts from `origin/main`,
    applies the explicit export policy, refuses excluded packages/identifiers/secrets,
    and adds one independent snapshot to the native catalog's own history.
-5. Verify the resulting public commit and important entry points. Link docs to
+5. Verify the resulting catalog commit and important entry points. Link docs to
    a fixed catalog commit when describing a particular version. An audit exported
    as pending remains pending.
 
