@@ -2,6 +2,8 @@
 
 This guide covers **90 public packages** in catalog snapshot [850810a6](https://github.com/emeraldcoastsystemsgroup/oshal-apps/commit/850810a6ea346e57fad8e6b53be8de9c164b53fe), reviewed November 30, 2026. It explains purpose, a first workflow, setup, access, data and the limits of available release evidence. Collections, experience shells, background services and standalone editors are distinguished in their pages.
 
+Names and descriptive wording follow current Open Swarm naming. Version numbers and contract links remain pinned to the named snapshot; a wording change does not mean a new package version is installed.
+
 The default installer selects catalog `3a0e0764f143472ac3f181bd0f98127cc23dd90b`. The version column identifies what it contains; **Absent** means a newer catalog is needed before that package can be considered. Neither presence here nor a manifest's active/ready label certifies that a workflow passed on a particular server. Read [release validation](../../release-validation-2026-11-30.md) before choosing a combination.
 
 Install and review updates through App Loader. Begin with [using applications](../using-applications.md), and use each page's package notes for deeper configuration.
@@ -47,7 +49,7 @@ Install and review updates through App Loader. Begin with [using applications](.
 | [Game Show](game-show.md) | AI game night that plays like the real TV show. | 0.13.3 | 0.12.8 |
 | [Games](games.md) | A focused cockpit toolbar with direct launchers for the AI Dungeon Master and Game Show. | 1.1.1 | 1.1.1 |
 | [Get a Ride](rides.md) | AI Uber Rides concierge on a real map — set pickup and destination by pin or address, see the measured distance, compare ride types with labelled fare estimates, and hand off a ready deep link you confirm and pay in your own Uber app. | 1.5.9 | 1.5.5 |
-| [Hello example](hello-oshal.md) | The minimal working example — two route modules (one application route plus the /_smoke readiness route) and one ribbon tile. | 1.2.5 | 1.2.4 |
+| [Hello Open Swarm](hello-oshal.md) | The minimal working example — two route modules (one application route plus the /_smoke readiness route) and one ribbon tile. | 1.2.5 | 1.2.4 |
 | [Home](home-experience.md) | Your schedule, shopping list, household updates and explicitly connected applications in the established Home layout. | 1.0.7 | 1.0.6 |
 | [Home Workspace](workspace.md) | One home ribbon for Smart Home, Switchboard, Social, Intelligent Career, Storage and Video Studio. | 1.0.1 | 1.0.0 |
 | [Identity Hub](identity.md) | Every account you've connected, in one place — click to jump straight into Gmail, LinkedIn, your smart-home app, and more, reconnect a login that's expired, or connect a new one. | 1.2.8 | 1.2.5 |
@@ -74,7 +76,7 @@ Install and review updates through App Loader. Begin with [using applications](.
 | [Payments](payments.md) | Take payments through your own Stripe, Square or PayPal account. | 1.1.5 | 1.1.4 |
 | [Payroll](payroll.md) | Run payroll for your team, ADP-style, then pay, file and RECONCILE from the same place. | 2.4.0 | 2.3.6 |
 | [PDF Workbench](pdf-workbench.md) | Select and edit actual PDF text, images and shapes in a shared document workspace. | 0.4.4 | 0.2.4 |
-| [Phone & Device Control](phone-control.md) | Unified live-image console for computers (pointer in touch or mouse mode, keyboard, special keys, monitors, file transfer, clipboard, lock on end), RDP host setup with a port check, Android phones and Fire TV / Android TV over Wi-Fi, and iPhone AirPlay screen mirroring (UxPlay) with calibrated Bluetooth pointer & keyboard (OSHAL-KB), dedicated Phone/TV and Connection Concierge, screenshots, session recordings, quality presets, chat and whiteboard overlays. | 1.20.4 | 1.1.2 |
+| [Phone & Device Control](phone-control.md) | Unified live-image console for computers (pointer in touch or mouse mode, keyboard, special keys, monitors, file transfer, clipboard, lock on end), RDP host setup with a port check, Android phones and Fire TV / Android TV over Wi-Fi, and iPhone AirPlay screen mirroring (UxPlay) with calibrated Bluetooth pointer & keyboard (Open Swarm KB), dedicated Phone/TV and Connection Concierge, screenshots, session recordings, quality presets, chat and whiteboard overlays. | 1.20.4 | 1.1.2 |
 | [Portrait Studio](portrait-studio.md) | Turn your own photo of a person or a pet into a portrait worth framing: a professional headshot, a character portrait with the face in a themed costume and scene, or one group scene with every face from a single photo. | 1.17.10 | 1.16.4 |
 | [Print Ingest](print-ingest.md) | An inbound virtual printer for the swarm: a document printed to the Open Swarm virtual printer, or sent to its inbox, is filed into the swarm's knowledge, never printed on paper. | 0.5.0 | 0.3.8 |
 | [Program Instructions](program-instructions.md) | Writes the instruction text Jarvis reads before it works inside a program on a person's computer, one program version at a time. | 0.1.8 | Absent |

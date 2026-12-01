@@ -89,6 +89,15 @@ working file cannot hide obsolete prose in a committed page. A manual run checks
 the working pages. No network request or Actions runner is needed.
 Run its negative controls with `python -B scripts/test-documentation-brand.py`.
 
+Catalog pages began as a reviewed manifest inventory combined with authored
+workflows; they are maintained snapshots, with no automatic regeneration job.
+When refreshing one, take its display name, description and visible launcher
+labels from the same reviewed package manifest, and reconcile its index row.
+Preserve package identifiers, contract links, version numbers and qualification
+notes until a separate release review updates them. A naming refresh does not
+claim a new version is installed. Review generated copies with the same prose
+check before committing; an old name copied back from a source fails the push.
+
 SVG exports retain a hash of their Mermaid source. The browser's offline
 viewer can export a portable SVG after changing its source; inspect that result
 and verify both themes before committing it. The command does not execute product
