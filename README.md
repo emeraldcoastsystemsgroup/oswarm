@@ -53,11 +53,14 @@ module and the documentation. The kernel ships only as a published container ima
 See [all documentation](docs/README.md), [common questions](docs/faq.md) and
 [release downloads](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases).
 
-**Licensing.** The oswarm server (the container image and the `oshald` and `oshal-node` binaries in it) is
-licensed under [BINARY-LICENSE.md](BINARY-LICENSE.md): free to download and run, including commercially, on
-machines you control; **not** to redistribute, resell, sublicense or offer to others as a hosted service, and
-not to modify or reverse engineer. Only the files in this repository (installers, templates, Terraform and
-documentation) are under the Apache License 2.0 in [LICENSE](LICENSE). Commercial terms: oss@oswarm.ai.
+**Licensing.** The oswarm server and Orbit releases offered under
+[BINARY-LICENSE.md](BINARY-LICENSE.md) are free to download and run for personal, non-commercial use on machines you control; business use needs a commercial licence.
+The binary licence also restricts redistribution, resale, sublicensing, hosting for others,
+modification and reverse engineering. Only the files in this repository (installers,
+templates, Terraform and documentation) are under the Apache License 2.0 in [LICENSE](LICENSE).
+Previously published releases retain their original licences; check the licence supplied
+with your exact release. Orbit's Blender add-on keeps the licence named in its own manifest.
+Commercial terms: oss@oswarm.ai.
 
 ## Quick start
 
@@ -189,7 +192,8 @@ renamed, so documentation uses them as they are.
 
 ## Licence
 
-The contents of this repository are licensed under the [Apache License 2.0](LICENSE). The
-published image and the binaries inside it are licensed under the terms in
-[BINARY-LICENSE.md](BINARY-LICENSE.md). Security reports: [SECURITY.md](SECURITY.md).
+The contents of this repository are licensed under the [Apache License 2.0](LICENSE). Server
+and Orbit releases offered under [BINARY-LICENSE.md](BINARY-LICENSE.md) use those separate
+binary terms; previously published releases retain their original licences.
+Security reports: [SECURITY.md](SECURITY.md).
 Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
