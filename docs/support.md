@@ -3,7 +3,7 @@
 For installation, server-distribution and documentation problems, use
 [oswarm issues](https://github.com/emeraldcoastsystemsgroup/oswarm/issues).
 For an individual public application, use
-[application catalog issues](https://github.com/emeraldcoastsystemsgroup/oshal-apps/issues)
+[application catalog issues](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/issues)
 and name the package folder. The [support website](https://oswarm.ai/support/)
 is another entry point.
 

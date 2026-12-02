@@ -45,7 +45,7 @@ module and the documentation. The kernel ships only as a published container ima
 | Find the current distribution and distinguish legacy resources | [Repository and release guide](docs/releases-and-compatibility.md) |
 | Understand the server, Jarvis, applications and Orbit | [Product overview](docs/overview.md) |
 | Set up your first working workspace | [Getting started](docs/getting-started.md) |
-| Choose and install applications | [Application product pages](docs/applications/catalog/README.md), [using applications](docs/applications/using-applications.md) and [public catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps) |
+| Choose and install applications | [Application product pages](docs/applications/catalog/README.md), [using applications](docs/applications/using-applications.md) and [native application catalog](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) |
 | Connect a computer | [Orbit setup](docs/orbit.md) |
 | Build an application using public resources | [Application authoring](docs/applications/authoring.md) |
 | Check status, troubleshoot or report a problem | [Operations](docs/operations/everyday.md), [troubleshooting](docs/troubleshooting.md), [support](docs/support.md) |
@@ -135,8 +135,9 @@ local or SSH server controls.
 
 ## What you get
 
-- **Applications** from the public catalog (https://github.com/emeraldcoastsystemsgroup/oshal-apps),
-  staged at a reviewed commit and activated per person in the App Loader. Each runs in its own
+- **Applications** staged at the installer’s reviewed catalog commit and activated per
+  person in App Loader. Browse the [native application catalog](https://github.com/emeraldcoastsystemsgroup/oswarm-apps)
+  for current package docs. Each runs in its own
   Bubblewrap sandbox with private namespaces; a call ends at 60 seconds.
 - **Jarvis**, the assistant: conversation, briefings, package tools it proposes and you
   confirm, voice and vision routes.

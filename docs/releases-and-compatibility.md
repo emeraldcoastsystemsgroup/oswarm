@@ -12,8 +12,8 @@ version you install.
 | Repository | Purpose | Start here when you want to |
 | --- | --- | --- |
 | [oswarm](https://github.com/emeraldcoastsystemsgroup/oswarm) | Current public distribution: installers, templates and documentation. | Understand the product, install a server or operate it. |
-| [oshal-apps](https://github.com/emeraldcoastsystemsgroup/oshal-apps) | Public application packages exported from maintained application source. | Browse applications or inspect package code and manifests. |
-| `oswarm-apps` | Separate native catalog, staged privately for owner review; publication runs as a host job with Actions disabled. | Use the native channel after the owner publishes it. Existing installer pins remain unchanged. |
+| [oswarm-apps](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) | Public native catalog with reviewed package snapshots and an hourly host publisher. | Browse applications, read native authoring docs or inspect package code. |
+| [oshal-apps](https://github.com/emeraldcoastsystemsgroup/oshal-apps) | Historical public application catalog, including the installer’s pinned snapshots. | Find the older catalog revision named by an installation or release record. |
 | [oswarm-releases](https://github.com/emeraldcoastsystemsgroup/oswarm-releases) | Release downloads and checksum files. | Download the specific companion release and platform asset you need. |
 | [oshal](https://github.com/emeraldcoastsystemsgroup/oshal) | Current [native kernel documentation](https://github.com/emeraldcoastsystemsgroup/oshal/tree/main/docs/kernel), plus the preserved legacy source and its licence. | Understand the native kernel without its source, or refer to the explicitly historical distribution. New installations use `oswarm`. |
 
@@ -22,10 +22,8 @@ privately. Public application publication exports selected source into its own
 repository history; it does not publish the private kernel or development
 history. A recent catalog snapshot can still contain historical documentation.
 
-The new native channel starts with sanitized snapshot history and stays private
-until its owner publishes it. Historical `oshal-apps` history is preserved. The
-publisher never copies development history, changes visibility or promotes the
-public installer pins automatically.
+The public native catalog carries its own sanitized snapshot history. For
+installation, use the catalog and commit in the installer’s release record.
 
 Read the [Git and catalog strategy](git-and-catalog-strategy.md) for how source
 changes become public snapshots and how a reviewed snapshot becomes an installer

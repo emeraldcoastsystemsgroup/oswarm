@@ -63,7 +63,7 @@ an image download alone cannot restore your workspace.
 | Repository | What you will find |
 | --- | --- |
 | [oswarm](https://github.com/emeraldcoastsystemsgroup/oswarm) | Installers, deployment templates, Terraform and public documentation. |
-| [oshal-apps](https://github.com/emeraldcoastsystemsgroup/oshal-apps) | Public application packages, manifests, package READMEs and authoring resources. |
+| [oswarm-apps](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) | Public native packages, manifests, package READMEs and authoring resources. |
 | [oswarm-releases](https://github.com/emeraldcoastsystemsgroup/oswarm-releases) | Downloadable release assets and their checksum files. |
 
 The server is distributed as a published image. Its source is maintained separately

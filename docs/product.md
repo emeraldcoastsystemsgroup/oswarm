@@ -30,14 +30,14 @@ and the loader's readiness result on your server before using it.
 
 | You want to | Start in | A small first workflow |
 | --- | --- | --- |
-| Organize a job search | [Intelligent Career](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/main/career-hunter) | Save an opening, maintain your career profile and review a tailored resume. Preparing a document and submitting an application are separate steps. |
-| Understand household money | [Finance](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/main/finance) | Import a supported statement, review transactions and use the planning tools. Connected-account features need their own setup. |
-| Learn and practice | [Little Monsters](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/main/little-monsters) | Open a lesson, practice a skill and work with the tutor using the materials available to the class or learner. |
-| Make an editable visual | [Create](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/main/create) | Change a layer or shape, save and reopen the project, then try assistant-driven edits. |
-| Work with 3D | [Scene Studio](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/main/scene-studio) | Open a scene and inspect its preview and exports. Its server engine and a desktop Blender connected through Orbit are separate integrations. |
-| Follow an operational problem | [Intelligent Operations](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/main/intelligent-operations) | Connect a monitoring source, inspect an observed alert and follow the investigation workflow. |
+| Organize a job search | [Intelligent Career](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/career-hunter) | Save an opening, maintain your career profile and review a tailored resume. Preparing a document and submitting an application are separate steps. |
+| Understand household money | [Finance](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/finance) | Import a supported statement, review transactions and use the planning tools. Connected-account features need their own setup. |
+| Learn and practice | [Little Monsters](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/little-monsters) | Open a lesson, practice a skill and work with the tutor using the materials available to the class or learner. |
+| Make an editable visual | [Create](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/create) | Change a layer or shape, save and reopen the project, then try assistant-driven edits. |
+| Work with 3D | [Scene Studio](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/scene-studio) | Open a scene and inspect its preview and exports. Its server engine and a desktop Blender connected through Orbit are separate integrations. |
+| Follow an operational problem | [Intelligent Operations](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/intelligent-operations) | Connect a monitoring source, inspect an observed alert and follow the investigation workflow. |
 
-The [catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps) groups further
+The [native catalog](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) groups further
 applications by purpose. The [application guide](applications/using-applications.md)
 explains installation, access, dependencies, connections and updates.
 
@@ -74,7 +74,7 @@ The server is distributed as a container image with separate
 [binary terms](../BINARY-LICENSE.md). Its current kernel source is maintained
 privately. Public installers, templates and documentation live in
 [oswarm](https://github.com/emeraldcoastsystemsgroup/oswarm); public application
-packages live in [oshal-apps](https://github.com/emeraldcoastsystemsgroup/oshal-apps).
+packages live in [oswarm-apps](https://github.com/emeraldcoastsystemsgroup/oswarm-apps).
 Review each application's own licence and requirements separately.
 
 The public catalog is an export of maintained application source. It includes
