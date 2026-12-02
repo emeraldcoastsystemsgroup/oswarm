@@ -1,6 +1,6 @@
 # Public product and distribution strategy
 
-Review date: November 30, 2026.
+Review date: November 30, 2026. Catalog status updated December 1, 2026.
 
 oswarm is presented as a self-hosted workspace for applications, their specialist
 assistants, Jarvis and supported computers connected through Orbit. People
@@ -12,7 +12,7 @@ architecture or source-development instructions.
 | Surface | Role and decision |
 | --- | --- |
 | `oswarm` | Primary public product, installation, application-selection and operating documentation. Start new users here. |
-| `oswarm-apps` | Clean native catalog snapshots, staged privately until the owner publishes them. Local publishing job; no GitHub Actions. |
+| [oswarm-apps](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) | Public native catalog snapshots from the hourly host job. GitHub Actions is disabled. |
 | `oshal-apps` | Preserve historical catalog history and existing installer references, including native-era snapshots already published there. |
 | `oswarm-releases` | Versioned downloads and checksums, linked back to setup and compatibility guidance. |
 | `oshal` | Publish a clearly separated current kernel manual under `docs/kernel`, while preserving the older source distribution, historical docs and licence. Direct current installation to `oswarm`. |
@@ -22,8 +22,7 @@ The maintained application source being private is consistent with this strategy
 the sanitized export is the intended consumption surface. Making the development
 source public would expose more than the intended packages and is unnecessary.
 The earlier catalog mixed native-era exports with inherited source-runtime
-instructions. The new native channel has independent history and a native guide;
-its owner controls when that staged repository becomes public.
+instructions. The public native channel has independent history and its own authoring guide.
 
 The [Git and catalog strategy](git-and-catalog-strategy.md) defines the source
 branch/PR flow, sanitized publication, public contributions and installer-release

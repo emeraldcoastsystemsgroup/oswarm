@@ -31,12 +31,12 @@ that image. Record both results with the exact package and catalog versions.
 
 | Resource | Use it for |
 | --- | --- |
-| [Public catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps) | Find existing tools and comparable applications before writing another one. |
-| [hello-oshal](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/main/hello-oshal) | Inspect a small package with a manifest, browser surface, routes and tests. |
-| Native catalog `NATIVE-APPLICATIONS.md` | Full native package guide, staged in the initially private `oswarm-apps` repository until its owner publishes it. The public walkthrough and executable acceptance test below are available now. |
-| [BUILDING-EXTENSIONS.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/BUILDING-EXTENSIONS.md) | Historical source-runtime reference and the maintained engine-container rules, under explicit labels. |
-| [SCHEMAS.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/SCHEMAS.md) | The catalog's schema documentation. |
-| [CONTRIBUTING.md](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/main/CONTRIBUTING.md) | Current contribution and validation requirements for that repository. |
+| [Public native catalog](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) | Find existing tools and comparable applications before writing another one. |
+| [`hello-oshal`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/hello-oshal) | Inspect a small package with a manifest, browser surface, routes and tests. |
+| [Native application authoring guide](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/main/NATIVE-APPLICATIONS.md) | Read the full native package guide and follow its working example. |
+| [BUILDING-EXTENSIONS.md](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/main/BUILDING-EXTENSIONS.md) | Historical source-runtime reference and the maintained engine-container rules, under explicit labels. |
+| [SCHEMAS.md](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/main/SCHEMAS.md) | The catalog's schema documentation. |
+| [CONTRIBUTING.md](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/main/CONTRIBUTING.md) | Current contribution and validation requirements for that repository. |
 
 Some historical examples refer to a core checkout or a core CLI. Those commands
 are not prerequisites supplied by this distribution. Start with the public package

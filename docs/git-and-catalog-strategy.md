@@ -1,24 +1,20 @@
 # Git repositories, application publication and releases
 
-**Staging status:** the [native catalog](https://github.com/emeraldcoastsystemsgroup/oswarm-apps)
-is populated **privately** and its hourly host publishing job is active. GitHub
-Actions is disabled. Source gates, remote read-back, complete-history scanning and
-an unchanged-source rerun are recorded in the [publication receipt](validation/2026-11-30-native-catalog.json).
-The owner controls public visibility. Existing public catalog and installer
-references remain usable.
+The [native application catalog](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) is public and accepts anonymous read access.
+The hourly host job runs in public mode with GitHub Actions disabled. The
+[initial private validation](validation/2026-11-30-native-catalog.json) records
+the staging checks before the owner made the catalog public.
 
-The maintained application source stays private. Native catalog snapshots have a
-clean, separate home: **`oswarm-apps`**, initially private for owner review.
-Only the owner makes that repository public. The publishing job does not change
-visibility and uses no GitHub Actions. Historical public `oshal-apps` snapshots
-and existing installer references remain available.
+The maintained application source is private. Reviewed native catalog
+snapshots use the public `oswarm-apps` repository. Historical `oshal-apps`
+snapshots remain available for installers that select them.
 
 ## Source, catalog and supported installation are separate
 
 | Layer | What changes there | How users identify it |
 | --- | --- | --- |
 | Private application source | Maintained package implementation, tests and documentation; source branches and PRs. | Maintainers' source commit and review record. |
-| Staged `oswarm-apps` | Sanitized native snapshots with fresh independent history; private until the owner publishes it. | Catalog commit, manifests, pending audits and publication receipt. |
+| Public `oswarm-apps` | Sanitized native snapshots with independent history. | Catalog commit, manifests, pending audits and publication receipt. |
 | Historical public `oshal-apps` | Preserve earlier catalog history and installer references. This channel contains both older and native-era exports. | Its existing immutable commits and their own version boundaries. |
 | Public `oswarm` | Product/installation/operation docs and reviewed installer selections. | Distribution commit, immutable image digest and pinned catalog commit. |
 | Public `oswarm-releases` | Named downloadable companion artifacts and checksums. | Release tag, exact asset and SHA-256. |
@@ -27,7 +23,7 @@ and existing installer references remain available.
 The private application source does not need to become public. The current
 native kernel also stays private and ships as a binary image under its existing
 terms. Public application code, legacy source and dependencies keep their own
-existing terms. No repository is renamed, relicensed or made public by this work.
+existing terms.
 
 ## Maintainer delivery flow
 
@@ -60,22 +56,20 @@ an explicitly reviewed hash; new applications also require publication approval.
 Editing the marketplace alone cannot export a customer project. Changed assets cannot pass solely because a
 text scanner cannot read them. Source-bound audits become truthful pending records.
 
-The job verifies the exact destination repository and its expected private
-visibility, keeps Actions disabled, scans the final tree and complete catalog
+The job verifies the destination repository and its expected public visibility,
+checks that Actions is disabled, scans the final tree and complete catalog
 history with a pinned scanner, and proves the scanner read nonempty input. It
 uses the host's existing Git credential helper; tokens never enter remote URLs,
 source files, export contents or job configuration. Runs are serialized and leave
 private nonsecret receipts. A failed gate stops the push.
 
-The owner reviews the private staged repository before publication. After the
-owner changes visibility in GitHub, its private job configuration must explicitly
-select `public`; until then the job refuses a visibility mismatch. The pipeline
-never makes that change itself.
+The owner controls the repository’s visibility. The host configuration
+explicitly expects `public`, and a mismatch stops the job before it pushes.
 
 ## Public contributions and durable documentation
 
-Once the owner publishes the native catalog, users can inspect packages, open an issue or propose a patch without
-private kernel access. Maintainers reconcile accepted public changes into the
+Users can browse the native catalog, open an issue or propose a patch using the public
+repository. Maintainers reconcile accepted public changes into the
 authoritative source before the next export. Apply reviewed content; do not
 merge an entire private history into the public repository or treat the public
 export as a second independent application trunk.

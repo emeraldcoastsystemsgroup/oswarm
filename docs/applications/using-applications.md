@@ -1,9 +1,9 @@
 # Choose, install and use applications
 
 Start with a working server and AI connection using [the first-run guide](../getting-started.md).
-The public catalog is [oshal-apps](https://github.com/emeraldcoastsystemsgroup/oshal-apps).
-Its root README groups applications by suite; each package folder contains its
-manifest and, where provided, a README with its own setup and usage details.
+Browse the [public native application catalog](https://github.com/emeraldcoastsystemsgroup/oswarm-apps).
+It groups packages by suite and links to their manifests and setup guides.
+Check the catalog commit in App Loader for the version your workspace can install.
 
 ## Choose an application for a task
 

@@ -16,7 +16,7 @@ For people installing and using applications:
 
 - [Choose, install and use applications](using-applications.md): catalog revisions,
   dependencies, access, connections, updates and desktop integration boundaries.
-- [Public application catalog](https://github.com/emeraldcoastsystemsgroup/oshal-apps):
+- [Public native application catalog](https://github.com/emeraldcoastsystemsgroup/oswarm-apps):
   browse packages by suite and read each package's README and manifest.
 - [Start authoring an application](authoring.md): public examples, contracts,
   validation and what a package README should explain.

@@ -9,8 +9,8 @@ applications through App Loader. [Start here](getting-started.md).
 ## Do I need the kernel source or a developer checkout?
 
 No. The server is distributed as a container image; installers and deployment
-templates prepare it. Public application packages are maintained separately in
-[oshal-apps](https://github.com/emeraldcoastsystemsgroup/oshal-apps). The
+templates prepare it. Public application packages are available in
+[oswarm-apps](https://github.com/emeraldcoastsystemsgroup/oswarm-apps). The
 [authoring entry point](applications/authoring.md) uses public resources.
 
 ## Is the server open source?
