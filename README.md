@@ -5,11 +5,22 @@ self-hosted workspace. Work with Jarvis across your day, learning, career and cr
 projects, while each application keeps its own records and tools. Choose your AI providers
 and connect supported computers through Orbit with permissions you manage.
 
-![Product map: applications hold the work, Jarvis and specialists assist, and Orbit connects permitted computers over the native kernel.](docs/assets/workspace-at-a-glance.svg)
+[![A 34-second tour: a household's day, study games, a job search, a machine part gaining a hole in CAD Studio, and an Arduino circuit being solved.](docs/assets/tour.webp)](https://oswarm.ai/watch/launch-in-30-seconds/)
 
-Explore [the architecture and kernel manual](docs/architecture/README.md),
-[visual process flows](docs/processes/README.md) and [diagram gallery](diagrams/README.md)
-for a guided explanation of how the product works.
+The tour shows the running product with sample data. With sound:
+[the 37-second introduction](https://oswarm.ai/watch/launch-in-30-seconds/) or
+[the five-minute film](https://oswarm.ai/watch/your-world-working/).
+
+## See it
+
+| | |
+| --- | --- |
+| [![Home: a week's schedule, the shopping list and recent work for a sample household.](docs/assets/screens/home.webp)](docs/assets/screens/home.webp) **Home** keeps the day, the lists and recent work together. | [![Little Monsters: three study games behind a warm-up question.](docs/assets/screens/little-monsters.webp)](docs/assets/screens/little-monsters.webp) **Little Monsters** has lessons, flashcards, games and a tutor. |
+| [![Intelligent Career: new job matches and the state of every application.](docs/assets/screens/career.webp)](docs/assets/screens/career.webp) **Intelligent Career** scores openings against your own profile. | [![Intelligent Operations: the health of a server, its cluster and its databases, with two alerts.](docs/assets/screens/operations.webp)](docs/assets/screens/operations.webp) **Intelligent Operations** follows an alert down to its cause. |
+| [![CAD Studio: a mounting plate with five holes, its feature tree and its revisions.](docs/assets/screens/cad-studio.webp)](docs/assets/screens/cad-studio.webp) **CAD Studio** rebuilds solid geometry (Open CASCADE) with each feature. | [![Circuit Lab: the current through an LED over time, and the solver's readings.](docs/assets/screens/circuit-lab.webp)](docs/assets/screens/circuit-lab.webp) **Circuit Lab** compiles the sketch and solves the circuit with ngspice. |
+
+All people and records in these pictures are samples. CAD Studio and Circuit Lab use engine
+containers of their own; see [engineering applications](#engineering-applications-on-a-fresh-install).
 
 ## What you can use it for
 
@@ -24,7 +35,15 @@ These are examples from the application catalog. Availability depends on the ser
 selected catalog, application access and required connections. Read the
 [product guide](docs/product.md) for example workflows and the
 [published-component guide](docs/releases-and-compatibility.md) for version boundaries.
-See the [product tour and screenshots](https://oswarm.ai/) for the workspace in use.
+See the [films](https://oswarm.ai/watch/) for more of the workspace in use.
+
+## How it fits together
+
+![Product map: applications hold the work, Jarvis and specialists assist, and Orbit connects permitted computers over the native kernel.](docs/assets/workspace-at-a-glance.svg)
+
+Explore [the architecture and kernel manual](docs/architecture/README.md),
+[visual process flows](docs/processes/README.md) and [diagram gallery](diagrams/README.md)
+for a guided explanation of how the product works.
 
 ## The workspace and this repository
 
@@ -68,7 +87,7 @@ There are two installations: **Swarm** runs your server; **Orbit** connects a
 computer you want to control to that server. Install Swarm once, then install
 Orbit on each computer you want to connect.
 
-Release 0.7.1 adds two npm entry points for the server:
+Two npm commands install the server:
 
 ```sh
 npx oswarm@0.7.2 docker
