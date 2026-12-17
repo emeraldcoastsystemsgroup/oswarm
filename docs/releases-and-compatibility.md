@@ -13,9 +13,7 @@ version you install.
 | --- | --- | --- |
 | [oswarm](https://github.com/emeraldcoastsystemsgroup/oswarm) | Current public distribution: installers, templates and documentation. | Understand the product, install a server or operate it. |
 | [oswarm-apps](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) | Public native catalog with reviewed package snapshots and an hourly host publisher. | Browse applications, read native authoring docs or inspect package code. |
-| [oshal-apps](https://github.com/emeraldcoastsystemsgroup/oshal-apps) | Historical public application catalog, including the installer’s pinned snapshots. | Find the older catalog revision named by an installation or release record. |
 | [oswarm-releases](https://github.com/emeraldcoastsystemsgroup/oswarm-releases) | Release downloads and checksum files. | Download the specific companion release and platform asset you need. |
-| [oshal](https://github.com/emeraldcoastsystemsgroup/oshal) | Current [native kernel documentation](https://github.com/emeraldcoastsystemsgroup/oshal/tree/main/docs/kernel), plus the preserved legacy source and its licence. | Understand the native kernel without its source, or refer to the explicitly historical distribution. New installations use `oswarm`. |
 
 The current kernel source and application development source are maintained
 privately. Public application publication exports selected source into its own
@@ -39,12 +37,12 @@ native runtime's application contracts.
 | Component | Recorded reference | Meaning |
 | --- | --- | --- |
 | Default server image | `0.7.1`, pinned by digest in [image-release.env](../install/docker/image-release.env) | The image selected by the default installer. |
-| Default catalog | `3a0e0764f143472ac3f181bd0f98127cc23dd90b`, a November 6 snapshot | The catalog selected by [install.sh](../install/install.sh) and [install.ps1](../install/install.ps1). |
-| Public catalog main | [November 30 snapshot `850810a6`](https://github.com/emeraldcoastsystemsgroup/oshal-apps/commit/850810a6ea346e57fad8e6b53be8de9c164b53fe) | A newer source snapshot. It does not replace the installer's selected catalog. |
+| Default catalog | [`ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec), the applications as of November 12 | The catalog selected by [install.sh](../install/install.sh) and [install.ps1](../install/install.ps1). |
+| Public catalog main | [December 17 snapshot `38f5f025`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/38f5f0251180da1bc98f5ece3fa12043e931c40e) | A newer source snapshot. It does not replace the installer's selected catalog. |
 | Public Orbit download | [Orbit 0.7.40](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.7.40) | A companion release published November 17. This does not certify it with every server/catalog combination. |
 
-For example, the pinned November 6 catalog contains Scene Studio **0.3.3**;
-the November 30 snapshot contains **0.4.5**. Read the manifest at the selected
+For example, the installer's catalog contains Scene Studio **0.4.4**;
+the December 17 snapshot contains **0.4.13**. Read the manifest at the selected
 commit when identifying a package. A README on main may describe features absent
 from the installer-selected version.
 
@@ -57,7 +55,7 @@ image, catalog or companion selection and does not ask installations to upgrade.
 Publishing a snapshot, installing a package, connecting a provider and completing
 a workflow establish different things. Public package audits may be pending;
 inspect the record for the package and version in question. For example, the
-November 30 snapshot's [Scene Studio audit](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/audits/scene-studio.json)
+December 17 snapshot's [Scene Studio audit](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/audits/scene-studio.json)
 is pending. A catalog description is not a passed workflow result.
 
 The [installation guide](installation.md#one-command) records qualification for

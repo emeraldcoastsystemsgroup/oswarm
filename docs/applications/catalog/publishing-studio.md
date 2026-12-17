@@ -2,7 +2,7 @@
 
 Original-owned bounded English print and animated layouts, starter templates, linked stories, styles, masters, subject cutouts, comments, social scheduling and native Typst PDF/PNG/MP4 output.
 
-Package `publishing-studio`, version **0.5.7**, suite `ai-creative`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/publishing-studio/oshal-app.yaml).
+Package `publishing-studio`, version **0.5.18**, suite `ai-creative`. This page describes the [December 17 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/publishing-studio/oshal-app.yaml).
 
 ## First workflow
 
@@ -23,7 +23,7 @@ Install through App Loader, review the source and readiness result, and assign a
 | Optional applications | [Create](create.md) |
 | Optional connectors | `twitter`, `linkedin` |
 
-An optional connection can be essential to a particular feature even when the package itself installs without it. Configure the connection for the person doing the work; check the [package setup notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/publishing-studio/README.md) for feature-specific requirements.
+An optional connection can be essential to a particular feature even when the package itself installs without it. Configure the connection for the person doing the work; check the [package setup notes](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/publishing-studio/README.md) for feature-specific requirements.
 
 The manifest declares **384–1536 MiB** of package memory (declared). This is a package estimate, not measured whole-server capacity or engine qualification.
 
@@ -35,18 +35,18 @@ Declared network destinations: `api.twitter.com`, `api.linkedin.com`. Read the m
 
 ## Access and data
 
-[Named roles](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/publishing-studio/authorization.yaml): `viewer`, `reader`, `creator`, `editor`, `exporter`, `administrator`. These roles have different grants; choose the role that permits the intended operation rather than inferring write access from a visible page.
+[Named roles](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/publishing-studio/authorization.yaml): `viewer`, `reader`, `creator`, `editor`, `exporter`, `administrator`. These roles have different grants; choose the role that permits the intended operation rather than inferring write access from a visible page.
 
 The authorization catalog declares `documents` (own), `assets` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `public`. The package declares 4 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/publishing-studio/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `publishing_documents`, `publishing_revisions`, `publishing_blobs`, `publishing_chunks`, `publishing_assets`, `publishing_references`, `publishing_requests`, `publishing_jobs` (see migrations for the rest). It also declares lasting file storage.
+Manifest scope: `public`. The package declares 4 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/publishing-studio/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `publishing_documents`, `publishing_revisions`, `publishing_blobs`, `publishing_chunks`, `publishing_assets`, `publishing_references`, `publishing_requests`, `publishing_jobs` (see migrations for the rest). It also declares lasting file storage.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 
 ## Version and verification boundary
 
-The default installer catalog contains **0.3.7** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
+The default installer catalog contains **0.5.3** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
 
-The package declares [tests/test-lab.yaml](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/publishing-studio/tests/test-lab.yaml). Its scenarios and the [tests directory](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/850810a6ea346e57fad8e6b53be8de9c164b53fe/publishing-studio/tests/) describe test scope; their presence is not a passed run. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/audits/publishing-studio.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
+The package declares [tests/test-lab.yaml](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/publishing-studio/tests/test-lab.yaml). Its scenarios and the [tests directory](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/38f5f0251180da1bc98f5ece3fa12043e931c40e/publishing-studio/tests/) describe test scope; their presence is not a passed run. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/audits/publishing-studio.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
 
-[Full package notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/publishing-studio/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/publishing-studio/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)
+[Full package notes](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/publishing-studio/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/publishing-studio/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)

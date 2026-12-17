@@ -77,15 +77,12 @@ privately. Public installers, templates and documentation live in
 packages live in [oswarm-apps](https://github.com/emeraldcoastsystemsgroup/oswarm-apps).
 Review each application's own licence and requirements separately.
 
-The public catalog is an export of maintained application source. It includes
-newer native-runtime work as well as historical references. The older public
-`oshal` source repository describes a previous distribution. Use the
+The public catalog is an export of maintained application source. Use the
 [repository guide](releases-and-compatibility.md#which-repository-to-use) to choose
 the correct entry point and the [authoring guide](applications/authoring.md) to
 start developing with public resources.
 
-That repository also carries a clearly separated [current native kernel manual](https://github.com/emeraldcoastsystemsgroup/oshal/tree/main/docs/kernel):
-product architecture, execution, security/data, package contracts, operations and
+The [kernel manual](architecture/README.md) is in this repository: product architecture, execution, security/data, package contracts, operations and
 diagrams are documented publicly while the maintained kernel source stays private.
 
 ## Your first working workspace

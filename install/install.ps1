@@ -53,8 +53,8 @@ $ErrorActionPreference = 'Stop'
 
 $Version = '0.7.1'
 $ImageDefault = "ghcr.io/emeraldcoastsystemsgroup/oswarm:$Version@sha256:1731a07d146774cb764a839cabf2dde20136d68c8fb67f292dbc9ecadf4febc4"
-$CatalogRepo = 'https://github.com/emeraldcoastsystemsgroup/oshal-apps'
-$CatalogCommit = if ($env:OSWARM_CATALOG_COMMIT) { $env:OSWARM_CATALOG_COMMIT } else { '3a0e0764f143472ac3f181bd0f98127cc23dd90b' }
+$CatalogRepo = 'https://github.com/emeraldcoastsystemsgroup/oswarm-apps'
+$CatalogCommit = if ($env:OSWARM_CATALOG_COMMIT) { $env:OSWARM_CATALOG_COMMIT } else { 'ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec' }
 $BundleUrl = if ($env:OSWARM_BUNDLE_URL) { $env:OSWARM_BUNDLE_URL } else { 'https://oswarm.ai/install' }
 $InstallerUrl = if ($env:OSWARM_INSTALLER_URL) { $env:OSWARM_INSTALLER_URL } else { 'https://oswarm.ai/install.ps1' }
 $InstallingToken = 'oswarm-incomplete-install-v1'
@@ -421,7 +421,7 @@ function Add-Catalog {
     New-Item -ItemType Directory $stage | Out-Null
     try {
         $archive = Join-Path $stage 'catalog.tar.gz'
-        $catalogUrl = if ($env:OSWARM_CATALOG_URL) { $env:OSWARM_CATALOG_URL } else { "https://codeload.github.com/emeraldcoastsystemsgroup/oshal-apps/tar.gz/$CatalogCommit" }
+        $catalogUrl = if ($env:OSWARM_CATALOG_URL) { $env:OSWARM_CATALOG_URL } else { "https://codeload.github.com/emeraldcoastsystemsgroup/oswarm-apps/tar.gz/$CatalogCommit" }
         try { Invoke-WebRequest -UseBasicParsing -Uri $catalogUrl -OutFile $archive }
         catch { Fail "could not download the catalog at $CatalogCommit" }
         $listing = & tar -tzvf $archive

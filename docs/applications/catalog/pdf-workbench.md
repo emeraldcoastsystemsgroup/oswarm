@@ -2,7 +2,7 @@
 
 Select and edit actual PDF text, images and shapes in a shared document workspace. Owned source assets, page organization, forms, annotations, history and native PDF exports.
 
-Package `pdf-workbench`, version **0.4.4**, suite `ai-creative`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/pdf-workbench/oshal-app.yaml).
+Package `pdf-workbench`, version **0.4.8**, suite `ai-creative`. This page describes the [December 17 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/pdf-workbench/oshal-app.yaml).
 
 ## First workflow
 
@@ -23,7 +23,7 @@ Install through App Loader, review the source and readiness result, and assign a
 | Optional applications | None declared |
 | Optional connectors | None declared |
 
-An optional connection can be essential to a particular feature even when the package itself installs without it. Configure the connection for the person doing the work; check the [package setup notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/pdf-workbench/README.md) for feature-specific requirements.
+An optional connection can be essential to a particular feature even when the package itself installs without it. Configure the connection for the person doing the work; check the [package setup notes](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/pdf-workbench/README.md) for feature-specific requirements.
 
 The manifest declares **32–768 MiB** of package memory (declared). This is a package estimate, not measured whole-server capacity or engine qualification.
 
@@ -33,18 +33,18 @@ Declared server capabilities: `application-authorization`, `test-catalog`, `app-
 
 ## Access and data
 
-[Named roles](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/pdf-workbench/authorization.yaml): `viewer`, `reader`, `creator`, `editor`, `exporter`, `ocr`, `administrator`. These roles have different grants; choose the role that permits the intended operation rather than inferring write access from a visible page.
+[Named roles](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/pdf-workbench/authorization.yaml): `viewer`, `reader`, `creator`, `editor`, `exporter`, `ocr`, `administrator`. These roles have different grants; choose the role that permits the intended operation rather than inferring write access from a visible page.
 
 The authorization catalog declares `documents` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
-Manifest scope: `public`. The package declares 6 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/pdf-workbench/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `pdf_blobs`, `pdf_chunks`, `pdf_sources`, `pdf_documents`, `pdf_revisions`, `pdf_revision_sources`, `pdf_requests`, `pdf_jobs` (see migrations for the rest). It also declares lasting file storage.
+Manifest scope: `public`. The package declares 6 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/pdf-workbench/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `pdf_blobs`, `pdf_chunks`, `pdf_sources`, `pdf_documents`, `pdf_revisions`, `pdf_revision_sources`, `pdf_requests`, `pdf_jobs` (see migrations for the rest). It also declares lasting file storage.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
 
 ## Version and verification boundary
 
-The default installer catalog contains **0.2.4** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
+The default installer catalog contains **0.4.1** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
 
-The package declares [tests/test-lab.yaml](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/pdf-workbench/tests/test-lab.yaml). Its scenarios and the [tests directory](https://github.com/emeraldcoastsystemsgroup/oshal-apps/tree/850810a6ea346e57fad8e6b53be8de9c164b53fe/pdf-workbench/tests/) describe test scope; their presence is not a passed run. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/audits/pdf-workbench.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
+The package declares [tests/test-lab.yaml](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/pdf-workbench/tests/test-lab.yaml). Its scenarios and the [tests directory](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/38f5f0251180da1bc98f5ece3fa12043e931c40e/pdf-workbench/tests/) describe test scope; their presence is not a passed run. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/audits/pdf-workbench.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
 
-[Full package notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/pdf-workbench/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/pdf-workbench/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)
+[Full package notes](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/pdf-workbench/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/pdf-workbench/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)

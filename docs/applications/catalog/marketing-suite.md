@@ -2,7 +2,7 @@
 
 One front door for taking a product to market. Marketing is a group with no work of its own: one toolbar that opens its member applications' screens, and a setup page that shows what is armed and what still needs you. Each member does its own work: Marketing Engine the campaign board with its consent gates and weekly scorecard, Switchboard the compose desk and scheduled calendar, Social your social presence and the signals you follow, and Brand Graphics, AI Office and Video Studio the graphics, decks and clips a launch needs.
 
-Package `marketing-suite`, version **1.1.4**, suite `ai-productivity`. This page describes the [November 30 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/marketing-suite/oshal-app.yaml).
+Package `marketing-suite`, version **1.1.5**, suite `ai-productivity`. This page describes the [December 17 catalog snapshot](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/marketing-suite/oshal-app.yaml).
 
 ## First workflow
 
@@ -23,7 +23,7 @@ Install through App Loader, review the source and readiness result, and assign a
 | Optional applications | None declared |
 | Optional connectors | `linkedin`, `mastodon`, `bluesky`, `resend`, `google`, `google-search-console`, `posthog`, `twitter`, `meta-business`, `outlook`, `twilio`, `facebook`, `slack`, `dropbox`, `github`, `google-drive`, `microsoft` |
 
-An optional connection can be essential to a particular feature even when the package itself installs without it. Configure the connection for the person doing the work; check the [package setup notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/marketing-suite/README.md) for feature-specific requirements.
+An optional connection can be essential to a particular feature even when the package itself installs without it. Configure the connection for the person doing the work; check the [package setup notes](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/marketing-suite/README.md) for feature-specific requirements.
 
 The manifest declares **32–128 MiB** of package memory (declared). This is a package estimate, not measured whole-server capacity or engine qualification.
 
@@ -37,8 +37,8 @@ Use the app's supported export/delete controls for your records. Before uninstal
 
 ## Version and verification boundary
 
-The default installer catalog contains **1.1.2** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
+The default installer catalog contains **1.1.3** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
 
-No Test Lab catalog is declared in this snapshot. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/audits/marketing-suite.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
+No Test Lab catalog is declared in this snapshot. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/audits/marketing-suite.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
 
-[Full package notes](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/marketing-suite/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oshal-apps/blob/850810a6ea346e57fad8e6b53be8de9c164b53fe/marketing-suite/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)
+[Full package notes](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/marketing-suite/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/marketing-suite/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)

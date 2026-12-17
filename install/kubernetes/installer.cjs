@@ -9,7 +9,7 @@ const {spawnSync, spawn} = require('node:child_process');
 const lock = require('./tools.lock.json');
 const imageRelease = require('../image-release.cjs');
 const POSTGRES = 'postgres:16-alpine@sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea';
-const CATALOG = '3a0e0764f143472ac3f181bd0f98127cc23dd90b';
+const CATALOG = 'ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec';
 const NS = 'oshal-swarm';
 const LABEL = 'oshal.ai/installation';
 const WIN = process.platform === 'win32';
@@ -274,7 +274,7 @@ async function main(argv=process.argv.slice(2)) {
       const pod={apiVersion:'v1',kind:'Pod',metadata:{name:'oshal-catalog-setup',namespace:NS},spec:{automountServiceAccountToken:false,restartPolicy:'Never',securityContext:{runAsUser:10001,runAsGroup:10001,fsGroup:10001},
         containers:[{name:'catalog',image:POSTGRES,command:['sleep','600'],securityContext:{allowPrivilegeEscalation:false,capabilities:{drop:['ALL']},seccompProfile:{type:'RuntimeDefault'}},resources:{requests:{cpu:'20m',memory:'32Mi'},limits:{cpu:'250m',memory:'256Mi'}},volumeMounts:[{name:'catalog',mountPath:'/catalog'}]}],volumes:[{name:'catalog',persistentVolumeClaim:{claimName:'oshal-kernel-applications'}}]}};
       apply([pod]);kube('-n',NS,'wait','--for=condition=Ready','pod/oshal-catalog-setup','--timeout=180s');
-      const archive=await download(`https://codeload.github.com/emeraldcoastsystemsgroup/oshal-apps/tar.gz/${CATALOG}`,lock.catalogArchiveSha256);
+      const archive=await download(`https://codeload.github.com/emeraldcoastsystemsgroup/oswarm-apps/tar.gz/${CATALOG}`,lock.catalogArchiveSha256);
       const names=input(archive,'-n',NS,'exec','-i','oshal-catalog-setup','--','tar','-tzf','-').split('\n');
       if(names.some(name=>name.startsWith('/')||name.split('/').includes('..')))throw new Error('Catalog archive contains an unsafe path.');
       const listing=input(archive,'-n',NS,'exec','-i','oshal-catalog-setup','--','tar','-tzvf','-');
@@ -282,7 +282,7 @@ async function main(argv=process.argv.slice(2)) {
       kube('-n',NS,'exec','oshal-catalog-setup','--','mkdir','-p','/catalog/applications');
       input(archive,'-n',NS,'exec','-i','oshal-catalog-setup','--','tar','-xz','--strip-components=1','-C','/catalog/applications');
       kube('-n',NS,'exec','oshal-catalog-setup','--','chmod','-R','a+rX','/catalog/applications');
-      input(JSON.stringify({version:1,origin:'https://github.com/emeraldcoastsystemsgroup/oshal-apps',reference:CATALOG,commit:CATALOG,provenance:'reconstructed-from-origin',archiveSha256:sha(archive)}),'-n',NS,'exec','-i','oshal-catalog-setup','--','sh','-c','cat > /catalog/applications/native-source-origin.json');
+      input(JSON.stringify({version:1,origin:'https://github.com/emeraldcoastsystemsgroup/oswarm-apps',reference:CATALOG,commit:CATALOG,provenance:'reconstructed-from-origin',archiveSha256:sha(archive)}),'-n',NS,'exec','-i','oshal-catalog-setup','--','sh','-c','cat > /catalog/applications/native-source-origin.json');
       kube('-n',NS,'delete','pod','oshal-catalog-setup','--wait=true');state.catalogRevision=CATALOG;state.catalogArchiveSha256=sha(archive);state.phase='catalog-ready';save();
     }
     if(state.phase==='catalog-ready' || state.phase==='ready') {

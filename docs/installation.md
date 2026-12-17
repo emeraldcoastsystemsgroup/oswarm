@@ -19,7 +19,7 @@ image for AMD64 and ARM64, built from kernel source revision
 `46bbf14d1fcba72bdd30c273810e889948f88d1c`. The installer pulls it by its digest and checks its
 architecture and source revision before starting it
 ([install/docker/image-release.env](../install/docker/image-release.env)). A new installation
-stages the public catalog at commit `3a0e0764` (the 2026-11-06 snapshot).
+stages the public catalog at commit `ecfc2d83`, the applications as of 2026-11-12, every one of which the 0.7.1 server accepts.
 
 | You have | Paste | Status |
 |---|---|---|
@@ -27,7 +27,7 @@ stages the public catalog at commit `3a0e0764` (the 2026-11-06 snapshot).
 | macOS 12 or later | the same command | Not exercised on macOS yet. The Homebrew and disk-image branches follow Docker's documented install. |
 | Windows 10 or 11 with virtualization enabled | `irm https://oswarm.ai/install.ps1 \| iex` in PowerShell | The product steps are exercised with PowerShell on Linux; the Windows-only steps (WSL, winget, Docker Desktop) still need a hardware run. |
 | An existing Kubernetes cluster, with Terraform | `terraform apply` in [terraform/](../terraform/README.md) | Exercised on Linux (arm64) against a fresh kind cluster: apply, sign-in, catalog, destroy. Managed clouds are not exercised. |
-| Dedicated local Kubernetes on Windows or Linux | `npx --yes oswarm@0.7.1 kubernetes` | The package, packed from this repository by `scripts/test-kubernetes-install.py`, exercised a Linux fresh install, normal owner sign-in, App Loader, lifecycle, retained data, and owned removal with the 0.7.1 installer candidate. Windows Docker Desktop remains separate acceptance. |
+| Dedicated local Kubernetes on Windows or Linux | `npx --yes oswarm@0.7.2 kubernetes` | The package, packed from this repository by `scripts/test-kubernetes-install.py`, exercised a Linux fresh install, normal owner sign-in, App Loader, lifecycle, retained data, and owned removal with the 0.7.1 installer candidate. Windows Docker Desktop remains separate acceptance. |
 
 The scripts are [install/install.sh](../install/install.sh) and
 [install/install.ps1](../install/install.ps1). Run from a checkout, `install/install.sh` uses
@@ -51,7 +51,7 @@ The scripts are [install/install.sh](../install/install.sh) and
    kernel image and PostgreSQL, starts the database and waits for it, sets the administrator's
    first password with `oshald init-password`, starts the kernel and waits for `/readyz`.
 4. **The catalog.** Downloads the public application catalog
-   (https://github.com/emeraldcoastsystemsgroup/oshal-apps) as a tarball of one reviewed commit,
+   (https://github.com/emeraldcoastsystemsgroup/oswarm-apps) as a tarball of one reviewed commit,
    refuses an archive containing links, stages it in `applications/` with its origin recorded,
    and restarts the kernel. Nothing is activated.
 5. **Hands over.** Prints the sign-in URL, the administrator name and the generated password

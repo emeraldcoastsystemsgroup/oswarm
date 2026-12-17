@@ -71,8 +71,8 @@ Orbit on each computer you want to connect.
 Release 0.7.1 adds two npm entry points for the server:
 
 ```sh
-npx oswarm@0.7.1 docker
-npx oswarm@0.7.1 kubernetes
+npx oswarm@0.7.2 docker
+npx oswarm@0.7.2 kubernetes
 ```
 
 Use the first for Docker Compose or the second for a dedicated local Kubernetes

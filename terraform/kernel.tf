@@ -31,14 +31,14 @@ locals {
     set -eu
     cd /tmp
     if [ -n "$(ls -A /catalog/applications 2>/dev/null)" ]; then echo "catalog already staged; left unchanged"; exit 0; fi
-    curl --fail --silent --show-error --location --retry 3 "https://codeload.github.com/emeraldcoastsystemsgroup/oshal-apps/tar.gz/$CATALOG_COMMIT" -o catalog.tar.gz
+    curl --fail --silent --show-error --location --retry 3 "https://codeload.github.com/emeraldcoastsystemsgroup/oswarm-apps/tar.gz/$CATALOG_COMMIT" -o catalog.tar.gz
     echo "$CATALOG_SHA256  catalog.tar.gz" | sha256sum -c -
     if tar -tzvf catalog.tar.gz | grep -v '^[-d]' | grep -q .; then echo "the catalog archive holds a link or special file; refusing" >&2; exit 1; fi
     if tar -tzf catalog.tar.gz | grep -E '^/|(^|/)\.\.(/|$)' | grep -q .; then echo "the catalog archive holds an unsafe path; refusing" >&2; exit 1; fi
     rm -rf /catalog/.stage
     mkdir -p /catalog/.stage /catalog/applications
     tar -xzf catalog.tar.gz --strip-components=1 -C /catalog/.stage
-    printf '{"version":1,"origin":"https://github.com/emeraldcoastsystemsgroup/oshal-apps","reference":"%s","commit":"%s","provenance":"reconstructed-from-origin","archiveSha256":"%s"}\n' "$CATALOG_COMMIT" "$CATALOG_COMMIT" "$CATALOG_SHA256" > /catalog/.stage/native-source-origin.json
+    printf '{"version":1,"origin":"https://github.com/emeraldcoastsystemsgroup/oswarm-apps","reference":"%s","commit":"%s","provenance":"reconstructed-from-origin","archiveSha256":"%s"}\n' "$CATALOG_COMMIT" "$CATALOG_COMMIT" "$CATALOG_SHA256" > /catalog/.stage/native-source-origin.json
     chmod -R a+rX /catalog/.stage
     cp -R /catalog/.stage/. /catalog/applications/
     rm -rf /catalog/.stage catalog.tar.gz

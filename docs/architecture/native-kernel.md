@@ -61,10 +61,7 @@ own [installation procedure and templates](../../install/kubernetes/README.md).
 
 The kernel ships as a published image under the [binary licence](../../BINARY-LICENSE.md).
 Its source is maintained privately. Public documentation describes the product's
-contracts and operation without requiring or distributing that source. The public
-[`oshal` kernel manual](https://github.com/emeraldcoastsystemsgroup/oshal/tree/main/docs/kernel)
-also carries these reviewed guides; older source documentation in that repository
-retains its historical context and licence.
+contracts and operation without requiring or distributing that source.
 
 ## Reading and release scope
 

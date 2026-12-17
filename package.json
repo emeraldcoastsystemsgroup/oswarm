@@ -1,6 +1,6 @@
 {
   "name": "oswarm",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "description": "Install and manage your Open Swarm server with Docker or a dedicated local Kubernetes cluster.",
   "license": "SEE LICENSE IN LICENSE",
   "bin": {

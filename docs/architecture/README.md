@@ -19,10 +19,7 @@ requiring access to private implementation source.
 | [API navigator](../reference/kernel-api.md) | Public entry points and links to each area's authority and operating contract. |
 | [Visual process library](../processes/README.md) | User journeys with success, refusal and recovery paths. |
 
-The public [`oshal` kernel documentation](https://github.com/emeraldcoastsystemsgroup/oshal/tree/main/docs/kernel)
-also contains these reviewed guides and graphics. Older source and architecture
-material there retains its historical context. Kernel documentation is public;
-maintained native kernel source remains private.
+Kernel documentation is public; maintained native kernel source remains private.
 
 ## Detailed public contracts
 
