@@ -49,11 +49,14 @@ in the same delivery. Identify unaffected items during review. Dated evidence
 retains original artifact identities and coverage. Internal plans and operational
 evidence remain outside public exports.
 
-This distribution maintains the public master kernel chapters. Public
-`oshal/docs/kernel` carries their reviewed mirror and vector graphics, with links
-rewritten for that repository. Update both in the same delivery. Its
-`MAINTENANCE.md` records mappings and the historical/current boundary. Never
-bulk-copy private kernel documentation.
+This distribution holds the public kernel chapters. The earlier `oshal` repository,
+which once mirrored them, is deprecated and no longer updated. Never bulk-copy private
+kernel documentation.
+
+The tour and the screens on the front page (`docs/assets/tour.webp`,
+`docs/assets/screens/`) are captures of the running product with sample people and
+records. Take them again when a screen they show changes, and never capture an
+account that holds real records.
 
 ## Verify before delivery
 
@@ -71,13 +74,10 @@ Run the dependency-free documentation check locally with Python 3:
 
 ```sh
 python scripts/check-documentation.py
-# With a sibling checkout of the public oshal documentation:
-python scripts/check-documentation.py --kernel-mirror ../oshal
 ```
 
 It checks relative targets and heading anchors, source/viewer/embedded diagram
-parity, safe source-bound SVGs and, when supplied, the explicit public mirror
-mapping. It also checks tracked public Markdown, HTML and SVG pages for obsolete
+parity and safe source-bound SVGs. It also checks tracked public Markdown, HTML and SVG pages for obsolete
 product names in prose. Use **Open Swarm** for the product, **Open Swarm Orbit**
 for the desktop companion and **Orbit Browser** for the add-on. Literal technical
 identifiers retain their spelling in code spans/blocks, URLs, file names,
