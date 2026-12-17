@@ -106,6 +106,4 @@ pairs diagrams with steps, failure paths and related reading.
 ## Maintaining the documentation
 
 Follow the [documentation standard](maintaining-documentation.md) for as-built
-claims, graphics, related-document updates, privacy and verification. Public
-[`oshal/docs/kernel`](https://github.com/emeraldcoastsystemsgroup/oshal/tree/main/docs/kernel)
-also contains the reviewed current kernel manual alongside clearly historical material.
+claims, graphics, related-document updates, privacy and verification.

@@ -48,8 +48,8 @@ using those public resources through [support](../support.md).
 Clone the public catalog:
 
 ```sh
-git clone https://github.com/emeraldcoastsystemsgroup/oshal-apps.git
-cd oshal-apps
+git clone https://github.com/emeraldcoastsystemsgroup/oswarm-apps.git
+cd oswarm-apps
 ```
 
 Read `hello-oshal/oshal-app.yaml`, its route modules, its README and tests before

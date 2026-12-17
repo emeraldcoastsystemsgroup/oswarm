@@ -3,7 +3,7 @@ param([string[]]$InstallerArguments = @())
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $NodeVersion = '24.21.0'
-$SwarmVersion = '0.7.1'
+$SwarmVersion = '0.7.2'
 if ($env:OS -ne 'Windows_NT') { throw 'Use the Linux Kubernetes installation command on Linux.' }
 if ((Get-Command node -ErrorAction SilentlyContinue) -and (Get-Command npx.cmd -ErrorAction SilentlyContinue)) {
     & node -e 'const [a,b]=process.versions.node.split(".").map(Number);process.exit(a>22||(a===22&&b>=12)?0:1)'

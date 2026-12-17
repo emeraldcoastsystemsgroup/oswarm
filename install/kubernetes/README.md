@@ -10,7 +10,7 @@ your current kubectl context and existing clusters are left in place.
 From release 0.7.1 the entry point is the npm package:
 
 ```sh
-npx oswarm@0.7.1 kubernetes
+npx oswarm@0.7.2 kubernetes
 ```
 
 oswarm.ai also serves one-command bootstrap scripts:
@@ -39,11 +39,11 @@ in the App Loader. The separate **Orbit** installer connects a computer you want
 to control to this Swarm.
 
 ```sh
-npx oswarm@0.7.1 kubernetes status
-npx oswarm@0.7.1 kubernetes stop
-npx oswarm@0.7.1 kubernetes start
-npx oswarm@0.7.1 kubernetes restart
-npx oswarm@0.7.1 kubernetes open
+npx oswarm@0.7.2 kubernetes status
+npx oswarm@0.7.2 kubernetes stop
+npx oswarm@0.7.2 kubernetes start
+npx oswarm@0.7.2 kubernetes restart
+npx oswarm@0.7.2 kubernetes open
 ```
 
 Setup leaves a persistent management launcher in the installation folder,
@@ -151,7 +151,7 @@ applies the same workload with `terraform apply` and is exercised against a fres
 
 8. **Load applications.** The applications claim is mounted read-only at `/opt/oshal`. Populate
    `applications/` on it with a reviewed checkout of the public catalog
-   (https://github.com/emeraldcoastsystemsgroup/oshal-apps) at one commit, the same layout
+   (https://github.com/emeraldcoastsystemsgroup/oswarm-apps) at one commit, the same layout
    the installer's catalog staging ([install/install.sh](../install.sh), `stage_catalog`) produces, then restart the Deployment. Record
    the bundle digest in the Deployment's `oshal.io/application-bundle-sha256` annotation.
    Activation stays in the App Loader after signing in.

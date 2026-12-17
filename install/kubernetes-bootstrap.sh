@@ -2,7 +2,7 @@
 # One-command local Kubernetes setup. Its Node runtime stays in this user's cache.
 set -euo pipefail
 NODE_VERSION=24.21.0
-SWARM_VERSION=0.7.1
+SWARM_VERSION=0.7.2
 fail() { printf 'Swarm setup: %s\n' "$*" >&2; exit 1; }
 usable_node() {
   command -v node >/dev/null 2>&1 && command -v npx >/dev/null 2>&1 &&

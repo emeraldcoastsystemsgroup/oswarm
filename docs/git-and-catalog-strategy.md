@@ -6,8 +6,9 @@ The hourly host job runs in public mode with GitHub Actions disabled. The
 the staging checks before the owner made the catalog public.
 
 The maintained application source is private. Reviewed native catalog
-snapshots use the public `oswarm-apps` repository. Historical `oshal-apps`
-snapshots remain available for installers that select them.
+snapshots use the public `oswarm-apps` repository. The earlier catalog repository, `oshal-apps`, was withdrawn on December 17, 2026.
+Installers published before that date name it and can no longer download a catalog; use the current
+installer, which selects a commit of `oswarm-apps`.
 
 ## Source, catalog and supported installation are separate
 
@@ -15,10 +16,8 @@ snapshots remain available for installers that select them.
 | --- | --- | --- |
 | Private application source | Maintained package implementation, tests and documentation; source branches and PRs. | Maintainers' source commit and review record. |
 | Public `oswarm-apps` | Sanitized native snapshots with independent history. | Catalog commit, manifests, pending audits and publication receipt. |
-| Historical public `oshal-apps` | Preserve earlier catalog history and installer references. This channel contains both older and native-era exports. | Its existing immutable commits and their own version boundaries. |
 | Public `oswarm` | Product/installation/operation docs and reviewed installer selections. | Distribution commit, immutable image digest and pinned catalog commit. |
 | Public `oswarm-releases` | Named downloadable companion artifacts and checksums. | Release tag, exact asset and SHA-256. |
-| Public `oshal` | Current code-free kernel manual under `docs/kernel`, alongside preserved older source and historical docs. | The manual states the native release boundary; old source retains its own history/licence. New installations use `oswarm`. |
 
 The private application source does not need to become public. The current
 native kernel also stays private and ships as a binary image under its existing

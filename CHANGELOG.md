@@ -3,6 +3,15 @@
 All notable changes to the oswarm distribution. Kernel releases are listed by the image tag;
 each tag's `/version` endpoint reports the exact source commit it was built from.
 
+## 0.7.2 (2026-12-17)
+
+- Installer release; the server image stays `0.7.1`. A new installation stages the catalog at
+  `ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec` of `oswarm-apps`: the applications as of 2026-11-12,
+  every one of which the 0.7.1 server accepts. The previous selection left five experience packages
+  inactive because they named applications the public catalog does not carry.
+- The earlier catalog repository was withdrawn, so installers up to 0.7.1 can no longer download a
+  catalog. Use this release; an existing installation keeps the catalog it has.
+
 ## 0.7.1 (2026-11-06)
 
 - Server image `ghcr.io/emeraldcoastsystemsgroup/oswarm:0.7.1` on GitHub Container Registry, one multi-architecture image for

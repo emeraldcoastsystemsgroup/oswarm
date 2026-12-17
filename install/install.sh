@@ -42,8 +42,8 @@ trap 'installation_error "$LINENO" "$BASH_COMMAND"' ERR
 
 VERSION="0.7.1"
 IMAGE_DEFAULT="ghcr.io/emeraldcoastsystemsgroup/oswarm:${VERSION}@sha256:1731a07d146774cb764a839cabf2dde20136d68c8fb67f292dbc9ecadf4febc4"
-CATALOG_REPO="https://github.com/emeraldcoastsystemsgroup/oshal-apps"
-CATALOG_COMMIT_DEFAULT="3a0e0764f143472ac3f181bd0f98127cc23dd90b"
+CATALOG_REPO="https://github.com/emeraldcoastsystemsgroup/oswarm-apps"
+CATALOG_COMMIT_DEFAULT="ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec"
 BUNDLE_URL_DEFAULT="https://oswarm.ai/install"
 INSTALLER_URL_DEFAULT="https://oswarm.ai/install.sh"
 BUNDLE_FILES="compose.yaml seccomp-bwrap.json env.example image-release.env image-loader.sh"
@@ -484,7 +484,7 @@ stage_catalog() {
   fi
   say "staging the application catalog ($CATALOG_REPO at ${CATALOG_COMMIT:0:12})"
   local stage; stage="$(mktemp -d "$DIR/.catalog-stage.XXXXXX")"
-  curl -fsSL "${OSWARM_CATALOG_URL:-https://codeload.github.com/emeraldcoastsystemsgroup/oshal-apps/tar.gz/$CATALOG_COMMIT}" -o "$stage/catalog.tar.gz" \
+  curl -fsSL "${OSWARM_CATALOG_URL:-https://codeload.github.com/emeraldcoastsystemsgroup/oswarm-apps/tar.gz/$CATALOG_COMMIT}" -o "$stage/catalog.tar.gz" \
     || { rm -rf "$stage"; die "could not download the catalog at $CATALOG_COMMIT"; }
   if tar -tzvf "$stage/catalog.tar.gz" | awk '{print substr($1,1,1)}' | grep -qE '^[lh]'; then rm -rf "$stage"; die "that catalog revision contains links; refusing"; fi
   mkdir "$stage/source"
