@@ -45,6 +45,8 @@ Use the app's supported export/delete controls for your records. Before uninstal
 
 This package is **absent from the default installer catalog** and was admitted after the December 17 `38f5f025` snapshot cut. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination and [repositories and compatibility](../../releases-and-compatibility.md) for snapshot cutover status.
 
+**Newer server shipments queued for the next public catalog cut (through `1.0.1`):** Owner-scoped traction summary (`GET /summary`), filter-synced formula-safe CSV and JSON exports (`GET`/`HEAD /exports/campaigns`, `/exports/citations`, `/exports/outreach`) and responsive filter toolbars (`1.0.1`). This release is not yet in the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 The package declares `local-growth/tests/test-lab.yaml` and a pending audit record (`audits/local-growth.json`). Test declarations describe scope rather than a passed run, and the public audit record must be read for its actual status once published; publication is not workflow certification.
 
 [Public catalog repository](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) · [Application product guide](README.md) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)

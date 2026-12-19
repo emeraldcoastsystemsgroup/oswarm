@@ -10,18 +10,21 @@
   :root { --bg:#0d1117; --fg:#e6edf3; --muted:#8b949e; --card:#161b22; --line:#30363d; --accent:#58a6ff; }
   [data-theme="light"] { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --card:#f6f8fa; --line:#d1d9e0; --accent:#0969da; }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.5 system-ui, "Segoe UI", sans-serif; }
-  header { display:flex; align-items:center; gap:12px; padding:10px 16px; border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--bg); z-index:2; }
-  header h1 { font-size:15px; margin:0; font-weight:600; flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  header .meta { color:var(--muted); font-size:12px; }
-  button, a.btn { background:var(--card); color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:5px 10px; font-size:12.5px; cursor:pointer; text-decoration:none; }
+  html, body { height:100%; }
+  body { margin:0; display:flex; flex-direction:column; min-height:100dvh; background:var(--bg); color:var(--fg); font:14px/1.5 system-ui, "Segoe UI", sans-serif; overflow-x:hidden; }
+  header { flex:0 0 auto; display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding:8px 12px; border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--bg); z-index:2; }
+  header h1 { font-size:15px; margin:0; font-weight:600; flex:1 1 200px; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  header .meta { color:var(--muted); font-size:12px; max-width:100%; }
+  button, a.btn { display:inline-flex; align-items:center; justify-content:center; min-height:44px; min-width:44px; background:var(--card); color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:0 12px; font-size:13px; cursor:pointer; text-decoration:none; white-space:nowrap; }
   button:hover, a.btn:hover { border-color:var(--accent); }
+  button:focus-visible, a.btn:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 
-  #stage { position:fixed; inset:49px 0 0 0; overflow:hidden; cursor:grab; }
+  #stage { position:relative; flex:1 1 auto; min-height:0; overflow:hidden; cursor:grab; touch-action:none; }
   #stage.dragging { cursor:grabbing; }
   #canvas { transform-origin: 0 0; padding:32px; width:max-content; }
   #error { display:none; margin:24px; padding:16px; border:1px solid #f85149; border-radius:8px; background:rgba(248,81,73,.08); white-space:pre-wrap; font-family:ui-monospace,monospace; font-size:12.5px; }
-  #srcpanel { display:none; position:fixed; inset:49px 0 0 0; background:var(--bg); overflow:auto; padding:24px; }
+  #srcpanel { display:none; position:fixed; inset:64px 0 0 0; background:var(--bg); overflow:auto; padding:24px; z-index:3; }
+  @media (max-width:640px) { header h1, header .meta { flex:1 1 100%; } }
   #srcpanel pre { font:12.5px/1.6 ui-monospace, monospace; white-space:pre-wrap; }
 </style>
 </head>
@@ -75,6 +78,7 @@ function fit() {
   apply();
 }
 document.getElementById("bfit").onclick = fit;
+window.addEventListener("resize", fit);
 document.getElementById("bcopy").onclick = async () => { await navigator.clipboard.writeText(SRC); };
 document.getElementById("bsvg").onclick = async () => {
   const svg = canvas.querySelector("svg");
@@ -96,11 +100,13 @@ document.getElementById("bsvg").onclick = async () => {
 };
 document.getElementById("bsrc").onclick = () => {
   const p = document.getElementById("srcpanel");
+  const hdr = document.querySelector("header");
+  if (hdr) p.style.top = Math.round(hdr.getBoundingClientRect().bottom) + "px";
   p.style.display = p.style.display === "block" ? "none" : "block";
 };
 let dark = true;
 async function render() {
-  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict", htmlLabels: false, flowchart: { htmlLabels: false }, htmlLabels: false, flowchart: { htmlLabels: false } });
+  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict", htmlLabels: false, flowchart: { htmlLabels: false } });
   try {
     const { svg } = await mermaid.render("g" + Math.random().toString(36).slice(2), SRC);
     canvas.innerHTML = svg;

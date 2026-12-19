@@ -39,6 +39,8 @@ Use the app's supported export/delete controls for your records. Before uninstal
 
 The default installer catalog contains **1.1.3** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
 
+**Newer server shipments queued for the next public catalog cut (through `1.1.6`):** Declares explicit `ribbon.defaultView` (`marketing-engine`), resolves standalone toolchain checks in toolbar contract tests and registers `toolbar-contract` plus desktop/phone Chromium ribbon E2E in Test Lab (`1.1.6`). This release is not yet in the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 No Test Lab catalog is declared in this snapshot. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/audits/marketing-suite.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
 
 [Full package notes](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/marketing-suite/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/marketing-suite/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)
