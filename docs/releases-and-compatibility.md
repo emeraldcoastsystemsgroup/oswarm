@@ -85,9 +85,10 @@ export), **Home Workspace (`workspace`) 1.0.3** (Switchboard Calendar in My Day
 and Career stories setup step), **Vids Studio 1.6.14** (Saved jobs summary and
 CSV export toolbar), **Calling Assistant 0.1.17** (Call reports summary and CSV
 export toolbar), **Payments 1.1.8** (Recent payments ledger summary, filters and
-CSV export), **Sat Ops 1.3.0** (SGP4 pass schedule CSV and `.ics`
-exports), **Ocean Lab 1.4.0** (RFC 4180 formula-safe Harvest Console and Blade
-Studio BEMT CSV exports), **Scan to Print 0.10.15**, **Shopping (`purchasing`)
+CSV export), **Sat Ops 1.3.2** (SGP4 pass schedule CSV/`.ics` and orbit
+catalog summary/CSV exports), **Ocean Lab 1.4.3** (Harvest Console, Blade
+Studio BEMT, measured-mass displacement check and vehicle/run portfolio CSV
+exports), **Scan to Print 0.10.15**, **Shopping (`purchasing`)
 1.6.1** (price watches and mobile layout), **Embodied Swarm 0.20.9**, **Social
 1.7.8** (multi-platform scheduling queue), **Animatronics 0.2.10**, **Engineering
 shelf 1.0.1**, **Design Studio 0.4.18**, **Intelligent Trades 1.63.0** (AI Quant
@@ -105,7 +106,25 @@ desktop skin, model version summary and CSV export), **Dungeon Master (`dnd`)
 export), **Print Ingest 0.5.6** (Print Inbox summary, search/source filter and
 CSV audit export), **Career Coaching 0.2.0** (coach triage/seeker share filters
 and read-only CSV exports), **Job Apply 1.3.0** (readiness badges, missing-device
-recovery banner and `diagnostics.json` export), five newly admitted packages queued for the next `oswarm-apps`
+recovery banner and `diagnostics.json` export), **Futures Research 1.2.1**
+(overview filters and native CSV/JSON audit exports), **Kalshi 1.10.8**
+(category edge breakdown and markets/alerts CSV/JSON exports), **Spaces
+0.11.0** (scan library filters and CSV/JSON exports), **Venture Plan 1.6.0**
+(Assumption Ledger triage filters and CSV/JSON exports), **Pumpkin 1.4.7**
+(saved-lines summary, filter and CSV export), **AI Bake-Off 1.1.11** (portfolio
+metrics summary, job filters and report CSV/JSON exports), **Developer
+Workspace Index 0.2.9** (operator catalog filter and CSV/JSON exports),
+**Identity Hub 1.2.13** (account filters and redacted connection inventory
+CSV/JSON exports), **Person Model 1.2.10** (business-card relationship filters
+and redacted profile-card CSV/JSON exports), **Switchboard 0.7.10** (Streams
+pipeline summary and posts CSV/JSON exports), **Intelligent Communication
+(`email-summarizer`) 1.9.1** (Inbox Mailbox Watches and Social desk summary
+with CSV/JSON exports), **Sports Edge 0.12.10** (watchlist/slate filters, Brier
+calibration and CSV/JSON ledger exports), **Fantasy Football 0.5.1** (realised
+win rate grading, week ledger filters and CSV/JSON exports), **Capability
+Ideation 1.0.3** (owner-scoped discovery summary, filters and CSV/JSON
+exports), **Capability Ideator 1.1.13** (operator/`@app-admin` status filters
+and CSV/JSON exports), five newly admitted packages queued for the next `oswarm-apps`
 snapshot cut (**Business Advocate 1.0.0**, **Business Ledger 1.2.0** — advancing
 through `1.4.0` with Schedule C and Form 1099-NEC, **Service Ops 1.0.0**, **Service
 Ops Public Links 1.0.0**, and **Local Growth Engine 1.0.0**), and kernel **Stream
