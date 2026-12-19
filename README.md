@@ -28,8 +28,8 @@ containers of their own; see [engineering applications](#engineering-application
 | --- | --- | --- |
 | Home and everyday life | Calendar, Smart Home and Marquee | Organize your day, find connected devices and plan what to watch. |
 | Learning | Little Monsters | Lessons, practice, flashcards and a tutor working with class materials. |
-| Work and opportunity | Intelligent Career, Finance and Intelligent Operations | Organize a job search, understand household money and investigate operational alerts. |
-| Create and make | Create, Presentations, Scene Studio and CAD Studio | Work on images, decks, 3D scenes and engineering documents in the applications that own them. |
+| Work and opportunity | Intelligent Career, Intelligent Trades, Finance, Business Ledger and Intelligent Operations | Organize a job search, test quant strategies in a paper book, manage household money and double-entry books, and investigate operational alerts. |
+| Create and make | Create, Presentations, Scene Studio and CAD Studio | Work on images, decks, 3D scenes (including desktop Blender over Orbit) and engineering documents in the applications that own them. |
 
 These are examples from the application catalog. Availability depends on the server version,
 selected catalog, application access and required connections. Read the
@@ -147,9 +147,12 @@ can still set `OSWARM_IMAGE` to an image they manage.
 Kubernetes cluster with `terraform apply`.
 
 **Connect a computer.** Download Open Swarm Orbit separately from the
-[installation page](https://oswarm.ai/run-local/#orbit). Its Computer setup guides
-you through your workspace address, your own sign-in, control permission, and
-browser connection. See [the Orbit guide](docs/orbit.md) for browser consent and
+[installation page](https://oswarm.ai/run-local/#orbit) or directly from
+[release downloads](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases)
+(**Orbit 0.9.4** for Windows x64 with the Windows Blender add-on bridge, and
+**Orbit 0.7.40** for Linux). Its Computer setup guides you through your workspace
+address, your own sign-in, control permission, and browser connection. See
+[the Orbit guide](docs/orbit.md) for Windows Blender setup, browser consent and
 local or SSH server controls.
 
 ## What you get
@@ -159,7 +162,7 @@ local or SSH server controls.
   for current package docs. Each runs in its own
   Bubblewrap sandbox with private namespaces; a call ends at 60 seconds.
 - **Jarvis**, the assistant: conversation, briefings, package tools it proposes and you
-  confirm, voice and vision routes.
+  confirm, voice, vision, and Stream Master ambient transcripts and review routes.
 - **People and access**: local accounts, invitations, roles and per-application assignment;
   sign-in with Google or Microsoft when you configure an identity provider.
 - **Connections** to AI providers and services. Credentials are sealed in the kernel's vault

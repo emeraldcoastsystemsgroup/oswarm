@@ -31,10 +31,12 @@ and the loader's readiness result on your server before using it.
 | You want to | Start in | A small first workflow |
 | --- | --- | --- |
 | Organize a job search | [Intelligent Career](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/career-hunter) | Save an opening, maintain your career profile and review a tailored resume. Preparing a document and submitting an application are separate steps. |
-| Understand household money | [Finance](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/finance) | Import a supported statement, review transactions and use the planning tools. Connected-account features need their own setup. |
+| Understand household money | [Finance](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/finance) | Connect accounts (including Plaid link and Update Mode) or import statements (CSV, OFX, QFX), reconcile transactions, track net worth and monitor bills coming due. |
+| Run double-entry books | Business Ledger | Record balanced journal entries with immutable reversing entries, period locks, accounts receivable aging and CSV export (shipped in `business-ledger 1.1.0`; see [releases and compatibility](releases-and-compatibility.md)). |
+| Research and paper-trade strategies | [Intelligent Trades](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/trading) | Use the AI Quant Desk to run walk-forward out-of-sample tuning, multi-agent thesis vetting, SEC XBRL and macro-regime checks across equity and futures sessions in a separate paper book, with order approvals bound to the code digest. |
 | Learn and practice | [Little Monsters](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/little-monsters) | Open a lesson, practice a skill and work with the tutor using the materials available to the class or learner. |
 | Make an editable visual | [Create](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/create) | Change a layer or shape, save and reopen the project, then try assistant-driven edits. |
-| Work with 3D | [Scene Studio](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/scene-studio) | Open a scene and inspect its preview and exports. Its server engine and a desktop Blender connected through Orbit are separate integrations. |
+| Work with 3D | [Scene Studio](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/scene-studio) | Open a scene and inspect its preview and exports. Its server engine and a desktop Blender connected through Orbit (Windows x64 in Orbit 0.9.4, or Linux) are separate integrations. |
 | Follow an operational problem | [Intelligent Operations](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/main/intelligent-operations) | Connect a monitoring source, inspect an observed alert and follow the investigation workflow. |
 
 The [native catalog](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) groups further
@@ -43,7 +45,8 @@ explains installation, access, dependencies, connections and updates.
 
 ## How the assistance fits your work
 
-**Jarvis** is the workspace conversation. It can answer a request or hand work to
+**Jarvis** is the workspace conversation. It can answer a request, review
+ambient speech transcripts captured via Stream Master, or hand work to
 an available application's specialist. The specialist's tools and data belong to
 that application and remain subject to the person's access.
 

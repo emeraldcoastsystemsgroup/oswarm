@@ -38,6 +38,27 @@ sign-in actions requested through your workspace. Local and cloud models use
 the same computer permissions. Disable computer control in Orbit to refuse
 further commands.
 
+## Open Swarm Orbit 0.9.4 (Windows x64)
+
+[Open Swarm Orbit 0.9.4](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.9.4)
+is the current Windows x64 companion release (`Open-Swarm-Orbit-0.9.4-win-x64-setup.exe`,
+portable `Open-Swarm-Orbit-0.9.4-win-x64.zip`, and `SHA256SUMS.txt`). Linux
+packages remain published in
+[Orbit 0.7.40](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.7.40).
+
+Highlights in **0.9.4**:
+
+- **Windows Blender bridge:** wires Orbit's Blender add-on bridge on Windows,
+  locates `blender.exe` from saved bindings, open windows, `PATH`, and standard
+  install folders, waits for Blender to close before installing the bundled
+  add-on, and surfaces `blender` in Bound Apps for Scene Studio workflows.
+- **Terminal line visibility:** ensures typed shell lines containing marks, and
+  the text cursor following them, remain visible in terminal output views.
+
+The Windows installer is not code-signed; if SmartScreen prompts, choose
+**More info** and **Run anyway**, then verify your download against
+`SHA256SUMS.txt`.
+
 ## Server controls
 
 Open **Server controls** in Orbit’s menu. Under **Run on**, choose **This
@@ -52,6 +73,13 @@ server is stopped. Kubernetes management currently uses the npm commands in
 the [Kubernetes guide](../install/kubernetes/README.md).
 
 ## Verification scope
+
+The **0.9.4 Windows x64** release artifacts were built locally from the merged
+release commit with all five native Windows Rust helpers (`orbit-windows.exe`,
+`orbit-input.exe`, `orbit-uia.exe`, `orbit-credential.exe`, `orbit-wake.exe`),
+the Windows Blender bridge (`windows-blender.js`) and bundled Blender add-on
+archive verified inside the packaged app and checksummed in `SHA256SUMS.txt`,
+alongside unit and contract tests for Windows Blender discovery and setup.
 
 The [November 30 public-release check](release-validation-2026-11-30.md) exercised
 the checksum-verified Orbit **0.7.40 npm archive** against the default server
