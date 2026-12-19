@@ -1,11 +1,13 @@
 # Repositories, published components and compatibility
 
 oswarm has separate server, application and computer-companion releases. This
-page identifies their roles and the published references observed on
-**November 30, 2026**. Read the [actual release validation](release-validation-2026-11-30.md)
-for the isolated installer, native-example and published Orbit protocol results.
-The linked installer locks and release notes remain the authorities for the
-version you install.
+page identifies their roles, the published installer defaults observed on
+**November 30, 2026**, and newer published companion and shipped application
+milestones as of **December 19, 2026**. Read the
+[actual release validation](release-validation-2026-11-30.md) for the isolated
+installer, native-example and published Orbit protocol results. The linked
+installer locks and release notes remain the authorities for the version you
+install.
 
 ## Which repository to use
 
@@ -39,12 +41,18 @@ native runtime's application contracts.
 | Default server image | `0.7.1`, pinned by digest in [image-release.env](../install/docker/image-release.env) | The image selected by the default installer. |
 | Default catalog | [`ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec), the applications as of November 12 | The catalog selected by [install.sh](../install/install.sh) and [install.ps1](../install/install.ps1). |
 | Public catalog main | [December 17 snapshot `38f5f025`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/38f5f0251180da1bc98f5ece3fa12043e931c40e) | A newer source snapshot. It does not replace the installer's selected catalog. |
-| Public Orbit download | [Orbit 0.7.40](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.7.40) | A companion release published November 17. This does not certify it with every server/catalog combination. |
+| Public Orbit download (Windows x64) | [Orbit 0.9.4](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.9.4) | Current Windows x64 companion release (NSIS installer, portable ZIP, `SHA256SUMS.txt`) adding the Windows Blender add-on bridge and shell-line cursor/marks visibility fix. |
+| Public Orbit download (Linux / npm) | [Orbit 0.7.40](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.7.40) | Linux companion packages and npm archive published November 17. This does not certify it with every server/catalog combination. |
 
 For example, the installer's catalog contains Scene Studio **0.4.4**;
-the December 17 snapshot contains **0.4.13**. Read the manifest at the selected
-commit when identifying a package. A README on main may describe features absent
-from the installer-selected version.
+the December 17 snapshot contains **0.4.13**. Shipped application versions on
+active servers also move ahead of the public catalog snapshot between snapshot
+cuts—including **Intelligent Trades 1.63.0** (AI Quant Desk), **Finance 1.9.0**
+(Plaid link & Update Mode, reconciliation), **Business Ledger 1.1.0**
+(double-entry books), and kernel **Stream Master** ambient transcripts and
+review in Jarvis. Read the manifest at the selected commit when identifying a
+package. A README or product overview may describe features newer than the
+installer-selected version.
 
 Ordinary installer reruns retain an existing staged catalog and password. Use
 App Loader's update workflow to review package changes. This page changes no

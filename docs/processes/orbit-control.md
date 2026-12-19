@@ -22,7 +22,7 @@ Disabling control refuses further commands. An online computer can still lack a 
 
 ## Scope and related reading
 
-The Orbit guide separates named artifact checks from Electron, browser-store installation and desktop-control acceptance. This is a permission and setup flow, not a claim that all desktop programs or Blender operations have passed.
+The Orbit guide separates named artifact checks from Electron, browser-store installation and desktop-control acceptance. Orbit 0.9.4 adds automatic Windows `blender.exe` discovery, safe wait-for-close add-on installation and Bound Apps integration for desktop Blender on Windows; this page describes the permission and setup flow rather than claiming every desktop program or Blender operation has passed live acceptance.
 
 - [Orbit release and setup guide](../orbit.md)
 - [Computer troubleshooting](../troubleshooting.md#orbit-connects-but-a-browser-or-desktop-action-fails)
