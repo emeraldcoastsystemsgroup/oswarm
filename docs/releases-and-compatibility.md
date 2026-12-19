@@ -53,8 +53,10 @@ cuts—including **Create 1.20.13**, **Scan to Print 0.10.15**, **Shopping
 scheduling queue), **Animatronics 0.2.10**, **Engineering shelf 1.0.1**,
 **Design Studio 0.4.18**, **Intelligent Trades 1.63.0** (AI Quant Desk),
 **Finance 1.9.0** & **Finance experience 1.1.0** (Plaid link, Update Mode and
-reconciliation), **Business Ledger 1.1.0** (double-entry books, pending public
-catalog admission review), and kernel **Stream Master** ambient transcripts and
+reconciliation), **Business Ledger 1.2.0** (double-entry books, General Ledger
+account register drill-down and accountant CSV exports — admitted to the public
+catalog alongside **Business Advocate 1.0.0** for the next `oswarm-apps`
+snapshot cut), and kernel **Stream Master** ambient transcripts and
 review in Jarvis. These server shipments are tracked ahead of the next
 `oswarm-apps` catalog cutover; the pinned per-package pages under
 [Application product pages](applications/catalog/README.md) stay anchored to
