@@ -47,29 +47,44 @@ native runtime's application contracts.
 For example, the installer's catalog contains Scene Studio **0.4.4**;
 the December 17 snapshot contains **0.4.13**. Shipped application versions on
 active servers also move ahead of the public catalog snapshot between snapshot
-cuts—including **Payroll 2.4.22** (all 50 US states + DC, 30 local/SDI/PFML tax
-jurisdictions, top-11 state quarterly return worksheets, and isolated read-only
-Employee Self-Service), **Create 1.20.31** (Spot Heal/Clone Stamp retouching,
-Skew/Perspective/Warp transforms, one-action background removal, selections as a
-tool, PDF 1.4/PSD/WebP exports and custom fonts), **Intelligent Career 1.87.0**
-(assisted-run and mail-check reliability), **Sat Ops 1.3.0** (SGP4 pass schedule
-CSV and `.ics` exports), **Ocean Lab 1.4.0** (RFC 4180 formula-safe Harvest
-Console and Blade Studio BEMT CSV exports), **Scan to Print 0.10.15**,
-**Shopping (`purchasing`) 1.6.1** (price watches and mobile layout), **Embodied
-Swarm 0.20.9**, **Social 1.7.8** (multi-platform scheduling queue),
-**Animatronics 0.2.10**, **Engineering shelf 1.0.1**, **Design Studio 0.4.18**,
-**Intelligent Trades 1.63.0** (AI Quant Desk), **Finance 1.9.0** & **Finance
-experience 1.1.0** (Plaid link, Update Mode and reconciliation), five newly
-admitted packages queued for the next `oswarm-apps` snapshot cut (**Business
-Advocate 1.0.0**, **Business Ledger 1.2.0**, **Service Ops 1.0.0**, **Service
-Ops Public Links 1.0.0**, and **Local Growth Engine 1.0.0**), and kernel
-**Stream Master** ambient transcripts and review in Jarvis. These server
-shipments are tracked ahead of the next `oswarm-apps` catalog cutover; the
-pinned per-package pages under
-[Application product pages](applications/catalog/README.md) stay anchored to
-their reviewed snapshot until the next public catalog snapshot publishes. Read
-the manifest at the selected commit when identifying a package. A README or
-product overview may describe features newer than the installer-selected
+cuts—including **Create 1.20.36** (`29/29 = 100%` Create tool parity: Spot Heal/Clone
+Stamp retouching, Skew/Perspective/Warp transforms, one-action background removal,
+selections as a tool, PDF 1.4/PSD/WebP exports, custom fonts, touch pinch-zoom/pan,
+approval-held generative region editing and canvas expansion, curated CC0 1.0 stock
+images with attribution, and consent-gated visual readability inspection),
+**Payroll 2.4.27** (`51/51` all 50 US states + DC withholding and quarterly returns,
+35 local/SDI/PFML rules, statutory garnishment waterfall preview, isolated read-only
+Employee Self-Service, and Annual Employer Tax Reconciliation with Form 941/W-3 CAWR
+tie-out, Form 940 FUTA + Schedule A and native CSV export), **AI Office
+(`presentations`) 2.20.26** (full-screen Slide Presenter Mode with speaker notes,
+next-slide preview, timer and `office-present-deck` tool), **PDF Workbench 0.4.10**
+(drag-and-drop and touch Page Organization, CCW/CW 90° rotation and positional
+source-page insertion), **Calendar Preparation 1.7.0** (RFC 5545 `.ics` and
+formula-safe `.csv` exports, conflict detection and free/busy open-slot finder),
+**Smart Home 1.9.7** (category/room filters and inventory CSV/diagnostics JSON
+exports), **Feeds 1.3.0** (interactive channel/mood/keyword triage and CSV/JSON
+exports), **Life 1.1.0** (Life Desk Overview launcher and CSV directory export),
+**Spotify 1.2.0** (live playlist filter, taste profile editor and CSV/JSON exports),
+**Get a Ride (`rides`) 1.6.0** (Trips history search/filter, fare-estimate summary
+and CSV/JSON exports), **Intelligent Career 1.90.0** (assisted-run and mail-check
+reliability, pre-refusal zero-write guards, legacy Mobile retirement and complete
+`kernelWriteRule` audit), **Sat Ops 1.3.0** (SGP4 pass schedule CSV and `.ics`
+exports), **Ocean Lab 1.4.0** (RFC 4180 formula-safe Harvest Console and Blade
+Studio BEMT CSV exports), **Scan to Print 0.10.15**, **Shopping (`purchasing`)
+1.6.1** (price watches and mobile layout), **Embodied Swarm 0.20.9**, **Social
+1.7.8** (multi-platform scheduling queue), **Animatronics 0.2.10**, **Engineering
+shelf 1.0.1**, **Design Studio 0.4.18**, **Intelligent Trades 1.63.0** (AI Quant
+Desk), **Finance 1.9.0** & **Finance experience 1.1.0** (Plaid link, Update Mode
+and reconciliation), five newly admitted packages queued for the next `oswarm-apps`
+snapshot cut (**Business Advocate 1.0.0**, **Business Ledger 1.2.0** — advancing
+through `1.4.0` with Schedule C and Form 1099-NEC, **Service Ops 1.0.0**, **Service
+Ops Public Links 1.0.0**, and **Local Growth Engine 1.0.0**), and kernel **Stream
+Master** ambient transcripts and review in Jarvis. These server shipments are
+tracked ahead of the next `oswarm-apps` catalog cutover; the pinned per-package
+pages under [Application product pages](applications/catalog/README.md) stay
+anchored to their reviewed snapshot until the next public catalog snapshot
+publishes. Read the manifest at the selected commit when identifying a package. A
+README or product overview may describe features newer than the installer-selected
 version.
 
 Ordinary installer reruns retain an existing staged catalog and password. Use
