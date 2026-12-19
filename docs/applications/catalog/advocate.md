@@ -45,6 +45,8 @@ Use the app's supported export/delete controls for your records. Before uninstal
 
 This package is **absent from the default installer catalog** and was admitted after the December 17 `38f5f025` snapshot cut. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination and [repositories and compatibility](../../releases-and-compatibility.md) for snapshot cutover status.
 
+**Newer server shipments queued for the next public catalog cut (through `1.1.1`):** Owner-scoped portfolio summary (`GET /summary`), workspace search/kind/status filter toolbar, filter-synced formula-safe CSV/JSON exports (`GET`/`HEAD /exports/charters` and `/charters/:id/exports/workspace`) and `HEAD`/`no-store` hardening (`1.1.1`), building on custom charter creation with `$0` autonomous spend invariant, pending brief queue and owner approval decisions (`1.1.0`). These releases are not yet in the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 The package declares `advocate/tests/test-lab.yaml` and a pending audit record (`audits/advocate.json`). Test declarations describe scope rather than a passed run, and the public audit record must be read for its actual status once published; publication is not workflow certification.
 
 [Public catalog repository](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) · [Application product guide](README.md) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)

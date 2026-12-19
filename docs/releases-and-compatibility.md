@@ -66,10 +66,11 @@ exports), **Feeds 1.3.0** (interactive channel/mood/keyword triage and CSV/JSON
 exports), **Life 1.1.0** (Life Desk Overview launcher and CSV directory export),
 **Spotify 1.2.0** (live playlist filter, taste profile editor and CSV/JSON exports),
 **Get a Ride (`rides`) 1.6.0** (Trips history search/filter, fare-estimate summary
-and CSV/JSON exports), **Intelligent Career 1.91.0** (assisted-run and mail-check
-reliability, pre-refusal zero-write guards, legacy Mobile retirement, complete
-`kernelWriteRule` audit and bounded zero-PII unknown-page `seen` context on live
-runs and receipts), **Video Studio 1.14.21** (in-place title/caption text styling
+and CSV/JSON exports), **Intelligent Career (`career-hunter`) 1.91.1**
+(assisted-run and mail-check reliability, pre-refusal zero-write guards, legacy
+Mobile retirement, complete `kernelWriteRule` audit, bounded zero-PII
+unknown-page `seen` context and `CareerPendingWrites` mid-retry coalescing
+protection), **Video Studio 1.14.21** (in-place title/caption text styling
 with font, color and background box in live preview and FFmpeg export), **Motion
 Studio 0.4.23** (six dedicated EffectCraft on-screen control areas for blend mode,
 track matte, text animation presets, markers, layer styles and null layers),
@@ -88,10 +89,13 @@ export toolbar), **Payments 1.1.8** (Recent payments ledger summary, filters and
 CSV export), **Sat Ops 1.3.2** (SGP4 pass schedule CSV/`.ics` and orbit
 catalog summary/CSV exports), **Ocean Lab 1.4.3** (Harvest Console, Blade
 Studio BEMT, measured-mass displacement check and vehicle/run portfolio CSV
-exports), **Scan to Print 0.10.15**, **Shopping (`purchasing`)
-1.6.1** (price watches and mobile layout), **Embodied Swarm 0.20.9**, **Social
-1.7.8** (multi-platform scheduling queue), **Animatronics 0.2.10**, **Engineering
-shelf 1.0.1**, **Design Studio 0.4.18**, **Intelligent Trades 1.63.0** (AI Quant
+exports), **Scan to Print 0.10.22** (CAD-07 confidence, CAD-08 print prep, scan
+summary and CSV/JSON job exports), **Shopping (`purchasing`) 1.6.1** (price
+watches and mobile layout), **Embodied Swarm 0.20.22** (task summary, filters
+and CSV/JSON exports), **Social 1.7.8** (multi-platform scheduling queue),
+**Animatronics 0.2.19** (shared servo catalog, workshop summary and rig/run
+CSV/JSON exports), **Engineering shelf 1.0.2** (fail-closed shelf authorization
+hardening), **Design Studio 0.4.18**, **Intelligent Trades 1.63.0** (AI Quant
 Desk), **Finance 1.9.0** & **Finance experience 1.1.0** (Plaid link, Update Mode
 and reconciliation), **Publishing Studio 0.5.20** (inline rich text editing and
 creative-suite desktop skin), **Creative Studio 1.5.6** (pre-render scene review
@@ -124,10 +128,29 @@ calibration and CSV/JSON ledger exports), **Fantasy Football 0.5.1** (realised
 win rate grading, week ledger filters and CSV/JSON exports), **Capability
 Ideation 1.0.3** (owner-scoped discovery summary, filters and CSV/JSON
 exports), **Capability Ideator 1.1.13** (operator/`@app-admin` status filters
-and CSV/JSON exports), five newly admitted packages queued for the next `oswarm-apps`
-snapshot cut (**Business Advocate 1.0.0**, **Business Ledger 1.2.0** — advancing
-through `1.4.0` with Schedule C and Form 1099-NEC, **Service Ops 1.0.0**, **Service
-Ops Public Links 1.0.0**, and **Local Growth Engine 1.0.0**), and kernel **Stream
+and CSV/JSON exports), **Circuit Lab 0.9.14** (bought-parts catalog, design
+summary and design/parts CSV exports), **CAD Studio 0.5.23** (CAD-10 structural
+screening/release, model summary and model/feature CSV exports), **Drone Relay
+0.5.10** (LinkTransport, ESP-NOW serial adapter, relay-plan summary and CSV/JSON
+exports), **Intelligent Operations 1.9.25** (investigations summary and RCA
+CSV/JSON exports), **Intelligent Processing 1.1.4** (filtered queue summary and
+CSV/JSON exports), **Hello Open Swarm (`hello-oshal`) 1.2.10** (`status.json`
+attachment download and DOM-only diagnostics), **Intelligent Career group
+(`intelligent-career`) 1.1.16** (Interviews tile and 95/95 Test Lab parity),
+**Intelligent Sports 1.0.6** (toolbar contract and Chromium ribbon E2E),
+**Marketing Suite 1.1.6** (explicit default view and Chromium ribbon E2E),
+**Business experience 1.0.7** & **Classroom experience 1.0.8** (fail-closed
+experience authorization, `nosniff`, featured-bundle alignment and `>= 44px`
+phone controls), **Bot Forge (`codex-packer`) 1.3.3** (pure-DOM workspace,
+Starter Blueprints filter/load/CSV/JSON exports and authored-bot filters),
+**Program Instructions 0.1.10** (service-only distilled bridge/facts catalog
+summary and CSV/JSON exports), five newly admitted packages queued for the next
+`oswarm-apps` snapshot cut (**Business Advocate 1.1.1** with portfolio summary
+and charter/workspace CSV/JSON exports, **Business Ledger 1.2.0** — advancing
+through `1.4.0` with Schedule C and Form 1099-NEC, **Service Ops 1.0.1** with
+1099 Contractors tab and redacted CSV/JSON exports, **Service Ops Public Links
+1.0.0**, and **Local Growth Engine 1.0.1** with traction summary and CSV/JSON
+exports), and kernel **Stream
 Master** ambient transcripts and review in Jarvis. These server shipments are
 tracked ahead of the next `oswarm-apps` catalog cutover; the pinned per-package
 pages under [Application product pages](applications/catalog/README.md) stay
