@@ -47,18 +47,25 @@ native runtime's application contracts.
 For example, the installer's catalog contains Scene Studio **0.4.4**;
 the December 17 snapshot contains **0.4.13**. Shipped application versions on
 active servers also move ahead of the public catalog snapshot between snapshot
-cuts—including **Create 1.20.13**, **Scan to Print 0.10.15**, **Shopping
-(`purchasing`) 1.6.1** (price watches and mobile layout), **Embodied Swarm
-0.20.9**, **Intelligent Career 1.86.6**, **Social 1.7.8** (multi-platform
-scheduling queue), **Animatronics 0.2.10**, **Engineering shelf 1.0.1**,
-**Design Studio 0.4.18**, **Intelligent Trades 1.63.0** (AI Quant Desk),
-**Finance 1.9.0** & **Finance experience 1.1.0** (Plaid link, Update Mode and
-reconciliation), **Business Ledger 1.2.0** (double-entry books, General Ledger
-account register drill-down and accountant CSV exports — admitted to the public
-catalog alongside **Business Advocate 1.0.0** for the next `oswarm-apps`
-snapshot cut), and kernel **Stream Master** ambient transcripts and
-review in Jarvis. These server shipments are tracked ahead of the next
-`oswarm-apps` catalog cutover; the pinned per-package pages under
+cuts—including **Payroll 2.4.22** (all 50 US states + DC, 30 local/SDI/PFML tax
+jurisdictions, top-11 state quarterly return worksheets, and isolated read-only
+Employee Self-Service), **Create 1.20.31** (Spot Heal/Clone Stamp retouching,
+Skew/Perspective/Warp transforms, one-action background removal, selections as a
+tool, PDF 1.4/PSD/WebP exports and custom fonts), **Intelligent Career 1.87.0**
+(assisted-run and mail-check reliability), **Sat Ops 1.3.0** (SGP4 pass schedule
+CSV and `.ics` exports), **Ocean Lab 1.4.0** (RFC 4180 formula-safe Harvest
+Console and Blade Studio BEMT CSV exports), **Scan to Print 0.10.15**,
+**Shopping (`purchasing`) 1.6.1** (price watches and mobile layout), **Embodied
+Swarm 0.20.9**, **Social 1.7.8** (multi-platform scheduling queue),
+**Animatronics 0.2.10**, **Engineering shelf 1.0.1**, **Design Studio 0.4.18**,
+**Intelligent Trades 1.63.0** (AI Quant Desk), **Finance 1.9.0** & **Finance
+experience 1.1.0** (Plaid link, Update Mode and reconciliation), five newly
+admitted packages queued for the next `oswarm-apps` snapshot cut (**Business
+Advocate 1.0.0**, **Business Ledger 1.2.0**, **Service Ops 1.0.0**, **Service
+Ops Public Links 1.0.0**, and **Local Growth Engine 1.0.0**), and kernel
+**Stream Master** ambient transcripts and review in Jarvis. These server
+shipments are tracked ahead of the next `oswarm-apps` catalog cutover; the
+pinned per-package pages under
 [Application product pages](applications/catalog/README.md) stay anchored to
 their reviewed snapshot until the next public catalog snapshot publishes. Read
 the manifest at the selected commit when identifying a package. A README or
