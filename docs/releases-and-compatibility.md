@@ -66,9 +66,26 @@ exports), **Feeds 1.3.0** (interactive channel/mood/keyword triage and CSV/JSON
 exports), **Life 1.1.0** (Life Desk Overview launcher and CSV directory export),
 **Spotify 1.2.0** (live playlist filter, taste profile editor and CSV/JSON exports),
 **Get a Ride (`rides`) 1.6.0** (Trips history search/filter, fare-estimate summary
-and CSV/JSON exports), **Intelligent Career 1.90.0** (assisted-run and mail-check
-reliability, pre-refusal zero-write guards, legacy Mobile retirement and complete
-`kernelWriteRule` audit), **Sat Ops 1.3.0** (SGP4 pass schedule CSV and `.ics`
+and CSV/JSON exports), **Intelligent Career 1.91.0** (assisted-run and mail-check
+reliability, pre-refusal zero-write guards, legacy Mobile retirement, complete
+`kernelWriteRule` audit and bounded zero-PII unknown-page `seen` context on live
+runs and receipts), **Video Studio 1.14.21** (in-place title/caption text styling
+with font, color and background box in live preview and FFmpeg export), **Motion
+Studio 0.4.23** (six dedicated EffectCraft on-screen control areas for blend mode,
+track matte, text animation presets, markers, layer styles and null layers),
+**Portrait Studio 1.18.0** (gallery search/mode/status filters and native CSV/JSON
+exports), **Scene Studio 0.5.0** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
+project/script/revision filters and native CSV/JSON revision exports), **Camera
+Ops 1.3.0** (Captures filter/export toolbar, Command history viewer and native
+CSV/JSON exports), **Audio Studio 1.3.0** (Rendered masters vault, saved-session
+filter and authorized native mix-sheet/mixdowns/report exports), **Cloud 1.3.3**
+(billing accounts overview, billing/keyword filters and GCP projects CSV export),
+**Storage 1.4.7** (DOM-only local files inspector card with quota bar and CSV
+export), **Home Workspace (`workspace`) 1.0.3** (Switchboard Calendar in My Day
+and Career stories setup step), **Vids Studio 1.6.14** (Saved jobs summary and
+CSV export toolbar), **Calling Assistant 0.1.17** (Call reports summary and CSV
+export toolbar), **Payments 1.1.8** (Recent payments ledger summary, filters and
+CSV export), **Sat Ops 1.3.0** (SGP4 pass schedule CSV and `.ics`
 exports), **Ocean Lab 1.4.0** (RFC 4180 formula-safe Harvest Console and Blade
 Studio BEMT CSV exports), **Scan to Print 0.10.15**, **Shopping (`purchasing`)
 1.6.1** (price watches and mobile layout), **Embodied Swarm 0.20.9**, **Social
