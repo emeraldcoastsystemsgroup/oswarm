@@ -40,19 +40,28 @@ native runtime's application contracts.
 | --- | --- | --- |
 | Default server image | `0.7.1`, pinned by digest in [image-release.env](../install/docker/image-release.env) | The image selected by the default installer. |
 | Default catalog | [`ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec), the applications as of November 12 | The catalog selected by [install.sh](../install/install.sh) and [install.ps1](../install/install.ps1). |
-| Public catalog main | [December 17 snapshot `38f5f025`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/38f5f0251180da1bc98f5ece3fa12043e931c40e) | A newer source snapshot. It does not replace the installer's selected catalog. |
+| Public catalog main | [December 17 snapshot `81d5b589`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/81d5b5896c90672eed5f342012d2d3393308aab3) (preceded by [`38f5f025`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/38f5f0251180da1bc98f5ece3fa12043e931c40e), which the catalog guide pins) | Newer source snapshots on `oswarm-apps` `main`. They do not replace the installer's selected catalog. |
 | Public Orbit download (Windows x64) | [Orbit 0.9.4](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.9.4) | Current Windows x64 companion release (NSIS installer, portable ZIP, `SHA256SUMS.txt`) adding the Windows Blender add-on bridge and shell-line cursor/marks visibility fix. |
 | Public Orbit download (Linux / npm) | [Orbit 0.7.40](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.7.40) | Linux companion packages and npm archive published November 17. This does not certify it with every server/catalog combination. |
 
 For example, the installer's catalog contains Scene Studio **0.4.4**;
 the December 17 snapshot contains **0.4.13**. Shipped application versions on
 active servers also move ahead of the public catalog snapshot between snapshot
-cuts—including **Intelligent Trades 1.63.0** (AI Quant Desk), **Finance 1.9.0**
-(Plaid link & Update Mode, reconciliation), **Business Ledger 1.1.0**
-(double-entry books), and kernel **Stream Master** ambient transcripts and
-review in Jarvis. Read the manifest at the selected commit when identifying a
-package. A README or product overview may describe features newer than the
-installer-selected version.
+cuts—including **Create 1.20.13**, **Scan to Print 0.10.15**, **Shopping
+(`purchasing`) 1.6.1** (price watches and mobile layout), **Embodied Swarm
+0.20.9**, **Intelligent Career 1.86.6**, **Social 1.7.8** (multi-platform
+scheduling queue), **Animatronics 0.2.10**, **Engineering shelf 1.0.1**,
+**Design Studio 0.4.18**, **Intelligent Trades 1.63.0** (AI Quant Desk),
+**Finance 1.9.0** & **Finance experience 1.1.0** (Plaid link, Update Mode and
+reconciliation), **Business Ledger 1.1.0** (double-entry books, pending public
+catalog admission review), and kernel **Stream Master** ambient transcripts and
+review in Jarvis. These server shipments are tracked ahead of the next
+`oswarm-apps` catalog cutover; the pinned per-package pages under
+[Application product pages](applications/catalog/README.md) stay anchored to
+their reviewed snapshot until the next public catalog snapshot publishes. Read
+the manifest at the selected commit when identifying a package. A README or
+product overview may describe features newer than the installer-selected
+version.
 
 Ordinary installer reruns retain an existing staged catalog and password. Use
 App Loader's update workflow to review package changes. This page changes no
