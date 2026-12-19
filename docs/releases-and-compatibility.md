@@ -92,7 +92,20 @@ Studio BEMT CSV exports), **Scan to Print 0.10.15**, **Shopping (`purchasing`)
 1.7.8** (multi-platform scheduling queue), **Animatronics 0.2.10**, **Engineering
 shelf 1.0.1**, **Design Studio 0.4.18**, **Intelligent Trades 1.63.0** (AI Quant
 Desk), **Finance 1.9.0** & **Finance experience 1.1.0** (Plaid link, Update Mode
-and reconciliation), five newly admitted packages queued for the next `oswarm-apps`
+and reconciliation), **Publishing Studio 0.5.20** (inline rich text editing and
+creative-suite desktop skin), **Creative Studio 1.5.6** (pre-render scene review
+and voice/captions/music/language controls), **Phone & Device Control 1.21.0**
+(device status filter and owner-scoped CSV/JSON exports), **World Intelligence
+1.5.0** (By source search/rating filters and sentiment CSV/JSON exports),
+**Games 1.1.4** (Games Hub launcher surface), **LoRA Studio 1.10.17** (compact
+desktop skin, model version summary and CSV export), **Dungeon Master (`dnd`)
+0.23.0** (My Characters filter and roster CSV/JSON exports), **Game Show
+0.14.0** (Hall of Fame filter and standings CSV/JSON exports), **Drone Ops
+(`drone`) 1.4.7** (corridor/formation draft handoffs, mission analytics and CSV
+export), **Print Ingest 0.5.6** (Print Inbox summary, search/source filter and
+CSV audit export), **Career Coaching 0.2.0** (coach triage/seeker share filters
+and read-only CSV exports), **Job Apply 1.3.0** (readiness badges, missing-device
+recovery banner and `diagnostics.json` export), five newly admitted packages queued for the next `oswarm-apps`
 snapshot cut (**Business Advocate 1.0.0**, **Business Ledger 1.2.0** — advancing
 through `1.4.0` with Schedule C and Form 1099-NEC, **Service Ops 1.0.0**, **Service
 Ops Public Links 1.0.0**, and **Local Growth Engine 1.0.0**), and kernel **Stream

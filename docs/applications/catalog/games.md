@@ -41,6 +41,8 @@ Use the app's supported export/delete controls for your records. Before uninstal
 
 The default installer catalog contains **1.1.1** of this package. Its version matches this page, but matching version strings alone are not an acceptance result. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
 
+**Newer server shipments queued for the next public catalog cut (through `1.1.4`):** Static Games Hub launcher surface (`games/ui/index.html`) set as the default view with mode filters, search, direct TV and Phone Clicker launch links, and on-demand installed-game status checks (`1.1.4`). This release is not yet in the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 No Test Lab catalog is declared in this snapshot. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/audits/games.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
 
 [Full package notes](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/games/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/games/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)
