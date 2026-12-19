@@ -43,6 +43,8 @@ Before uninstalling, read App Loader's dependency and data impact. Removing this
 
 This package is **absent from the default installer catalog** and was admitted after the December 17 `38f5f025` snapshot cut. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination and [repositories and compatibility](../../releases-and-compatibility.md) for snapshot cutover status.
 
+**Newer server shipments queued for the next public catalog cut (through `1.0.1`):** hardened anonymous 256-bit token routes with `Cache-Control: private, no-store`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer`, `X-Robots-Tag: noindex`, strict HTML CSP, fail-closed format and download query validation, and resilient JSON array parsing (`1.0.1`).
+
 The package declares `service-ops-public/tests/test-lab.yaml` and a pending audit record (`audits/service-ops-public.json`). Test declarations describe scope rather than a passed run, and the public audit record must be read for its actual status once published; publication is not workflow certification.
 
 [Public catalog repository](https://github.com/emeraldcoastsystemsgroup/oswarm-apps) · [Application product guide](README.md) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)

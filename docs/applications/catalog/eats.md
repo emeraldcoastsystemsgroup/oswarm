@@ -37,6 +37,8 @@ Declared network destinations: `places.googleapis.com`, `maps.googleapis.com`. R
 
 This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
 
+**Newer server shipments queued for the next public catalog cut (through `1.5.12`):** owner-scoped hand-off history filtering, repeat-spot analytics (`GET /api/eats/orders/summary`) and formula-safe CSV export (`1.5.11`), plus credential-free owner-scoped JSON attachment export (`GET`/`HEAD /api/eats/orders/export.json`), `Cache-Control: private, no-store` and `X-Content-Type-Options: nosniff` headers across history routes, fail-closed array query validation, and time-window filtering (`1.5.12`). These releases are not yet in the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 The package declares 2 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/eats/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `eats_profile`, `eats_carts`, `eats_cart_items`, `eats_orders`, `eats_conversations`, `eats_messages`, `eats_feedback`, `eats_place_lookups` (see migrations for the rest).
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
