@@ -37,6 +37,8 @@ Declared network destinations: `api.themoviedb.org`. Read the manifest and setup
 
 This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
 
+**Newer server shipments queued for the next public catalog cut (through `1.1.14`):** owner-scoped watchlist status toggle (`PATCH /api/movies/watchlist/:rowId`), summary, filtering and sorting (`GET /api/movies/watchlist/summary`) with formula-safe CSV export (`1.1.13`), plus credential-free JSON attachment export (`GET`/`HEAD /api/movies/watchlist/export.json`), `Cache-Control: private, no-store` and `X-Content-Type-Options: nosniff` headers, and fail-closed array query validation (`1.1.14`). These releases are not yet in the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 The package declares 1 migration file; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/movies/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `movies_profile`, `movies_watchlist`, `movies_conversations`, `movies_messages`, `movies_feedback`.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.

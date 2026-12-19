@@ -45,7 +45,7 @@ Use the app's supported export/delete controls for your records. Before uninstal
 
 This package is **absent from the default installer catalog** and was admitted after the December 17 `38f5f025` snapshot cut. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination and [repositories and compatibility](../../releases-and-compatibility.md) for snapshot cutover status.
 
-**Newer server shipments queued for the next public catalog cut (through `1.4.0`):** IRS Schedule C and quarterly tax set-aside reporting with confirm-gated reserve transfer staging and Balance Sheet / Schedule C CSV exports (`1.3.0`), plus IRS Form 1099-NEC subcontractor worksheets, `vendor_ref` line tagging and formula-safe 1099-NEC CSV exports (`1.4.0`).
+**Newer server shipments queued for the next public catalog cut (through `1.4.1`):** IRS Schedule C and quarterly tax set-aside reporting with confirm-gated reserve transfer staging and Balance Sheet / Schedule C CSV exports (`1.3.0`), IRS Form 1099-NEC subcontractor worksheets, `vendor_ref` line tagging and formula-safe 1099-NEC CSV exports (`1.4.0`), plus AR aging filter and summary controls (`bucket`, `q`, `min_balance_cents`), scope-override query rejection, and native `GET`/`HEAD` formula-safe `ar-aging.csv` and credential-free `ar-aging.json` exports bound under `ledger.export` (`1.4.1`).
 
 The package declares `business-ledger/tests/test-lab.yaml` and a pending audit record (`audits/business-ledger.json`). Test declarations describe scope rather than a passed run, and the public audit record must be read for its actual status once published; publication is not workflow certification.
 

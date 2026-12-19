@@ -37,6 +37,8 @@ Declared network destinations: `gmail.googleapis.com`. Read the manifest and set
 
 This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
 
+**Newer server shipments queued for the next public catalog cut (through `1.9.5`):** Plaid link, Update Mode and reconciliation (`1.9.0`), integer-cents recurring cancel-savings summary (`GET /api/finance/recurring`) and formula-safe recurring CSV export (`GET /api/finance/recurring/export.csv`, `1.9.4`), plus read-only goals filtering and summary (single-currency-honest integer cents), scope-override 400 refusal, and native `GET`/`HEAD` formula-safe goals CSV and credential-free JSON exports (`1.9.5`). These releases are not yet in the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 The package declares 7 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/finance/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `oshal_finance_items`, `oshal_finance_data`, `oshal_finance_payments`, `oshal_finance_analysis`, `finance_books`, `finance_accounts`, `finance_transactions`, `finance_imports` (see migrations for the rest).
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.

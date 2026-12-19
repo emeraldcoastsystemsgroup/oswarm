@@ -37,6 +37,8 @@ Declared network destinations: `api.duffel.com`. Read the manifest and setup not
 
 This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
 
+**Newer server shipments queued for the next public catalog cut (through `1.3.12`):** owner-scoped fare-watch budget summary (`GET /api/travel/watches/summary`), formula-safe CSV (`GET /api/travel/watches/export.csv`) and RFC 5545 `.ics` calendar export (`1.3.11`), plus owner-scoped recent trip search history summary (`GET /api/travel/searches`), formula-safe CSV export (`GET /api/travel/searches/export.csv`), and pure-DOM recent trip searches refill and export strip (`1.3.12`). These releases are not yet in the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 The package declares 1 migration file; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/travel/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `travel_observations`, `travel_profile`, `travel_searches`, `travel_watches`, `travel_conversations`, `travel_messages`, `travel_feedback`.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.

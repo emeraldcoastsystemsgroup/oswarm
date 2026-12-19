@@ -35,6 +35,8 @@ Declared server capabilities: `app-dependencies`, `memory`, `test-catalog`. A ne
 
 This snapshot has no separate `authorization.yaml` role catalog. Use the roles and admission controls reported by the installed server; this does not imply anonymous access. Member or platform permissions can still apply.
 
+**Newer server shipments queued for the next public catalog cut (through `1.4.5`):** owner-scoped per-child top-channel explorer (`GET /api/youtube-kids/channels`), formula-safe CSV (`GET /api/youtube-kids/channels/export.csv`) and Markdown brief export (`1.4.4`), plus credential-free per-child JSON report export (`GET`/`HEAD /api/youtube-kids/channels/export.json`) with strict child-privacy headers (`private, no-store`, `nosniff`, `no-referrer`, `noindex`) across all export routes (`1.4.5`). These releases are not yet in the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 The package declares 3 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/youtube-kids/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `is`, `oshal_youtube_activity`, `oshal_youtube_children`.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
