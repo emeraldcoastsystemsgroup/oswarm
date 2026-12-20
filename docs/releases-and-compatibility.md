@@ -79,8 +79,8 @@ destination and ride-type chips, `Escape`/Clear triage reset, fare-estimate and 
 exports), **Intelligent Career (`career-hunter`) 1.105.0** (detaching-kernel résumé queue take-status reporting, full **Submit with Orbit** assisted-application execution, compact header, instant cached stage tabs, unified collapsible **Running jobs** bar and per-job résumé queue cancellation via `POST /regenerate/cancel-job`, details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
 against large-store timeouts, assisted-run and mail-check reliability, active engine run
 surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
-triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
-(in-place title/caption text styling, full `.srt` SubRip caption import/export and
+triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.24**
+(in-place title/caption text styling, full `.srt` SubRip caption import/export, 29-header pre-read guards, redacted exports and
 project catalog summary with JSON/Markdown brief exports),
 **Motion Studio 0.4.26** (six dedicated EffectCraft on-screen control areas,
 composition catalog summary, quick sort chips, `Escape`/Clear reset and CSV/JSON/Markdown brief exports), **Portrait Studio 1.18.2**
@@ -98,7 +98,7 @@ infrastructure filters and summary across Identity Hub, Storage and Cloud), **Ho
 Workspace (`workspace`) 1.0.4** (Switchboard Calendar in My Day, Career stories setup
 step and pure-DOM readiness chips), **Daily Trade Recap 1.3.14** (owner-scoped recap
 journal summary, pure-DOM status chips and CSV/JSON/Markdown brief exports), **Vids
-Studio 1.6.16** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triage, deterministic sorting and CSV/JSON/Markdown brief export toolbar), **Calling Assistant
+Studio 1.6.17** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triage, 29-header pre-read guards, redacted exports, deterministic sorting and CSV/JSON/Markdown brief export toolbar), **Calling Assistant
 0.1.19** (Call reports summary, status chips, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Payments
 1.1.11** (Recent payments ledger summary, clickable mode pills, full-toolbar `Escape`/Clear triage and redacted CSV/JSON/Markdown
 exports), **Sat Ops 1.3.4** (SGP4 pass schedule CSV/`.ics` and orbit catalog
