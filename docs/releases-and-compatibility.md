@@ -107,17 +107,17 @@ measured-mass displacement check, Explorer medium chips and vehicle/run portfoli
 Print 0.10.25** (CAD-07 confidence, CAD-08 print prep, 29-header pre-read guards, bounded SQL reads, `GET`/`HEAD` scan summary and
 sorted CSV/JSON/Markdown job exports), **Shopping (`purchasing`) 1.6.6** (price watches, monthly budget vs. tracked handoffs,
 price-watch summary, full-toolbar `Escape` triage and List/Handoffs/Price-watch CSV, JSON and Markdown brief exports),
-**Embodied Swarm 0.20.24** (`GET`/`HEAD` task summary, deterministic sorting and
+**Embodied Swarm 0.20.25** (`GET`/`HEAD` task summary, 35-header pre-read guards, bounded SQL reads, `home-summary` hardening, deterministic sorting and
 CSV/JSON/Markdown exports), **Social 1.7.14** (multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
 CSV/JSON/Markdown brief exports), **Travel 1.3.15** (fare-watch budget summary,
 watch and recent-search trip-type chips, Clear/`Escape` triage, 29-header pre-read guards, bounded SQL reads, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
 summary/CSV/JSON/Markdown exports), **Eats 1.5.15** (hand-off history filtering, repeat-spot
 summary, clickable time-window and top-spot chips, Clear/`Escape` triage, 26-header pre-read guards, Settings remembered-notes category chips/exports and CSV/JSON/Markdown brief exports), **Movies &
 TV 1.1.17** (watchlist status toggles, summary/filter/sort, bounded SQL reads, 29-header pre-read guards, CSV/JSON/Markdown exports and
-monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.7**
-(per-child top-channel explorer, summary strip, min-watch chips and
-child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.21** (shared
-servo catalog, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON/Markdown exports), **Engineering shelf
+monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.8**
+(per-child top-channel explorer, summary strip, min-watch chips, 34-header pre-read guards, bounded SQL reads and
+child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.22** (shared
+servo catalog, 35-header pre-read guards, bounded SQL reads, `home-summary` hardening, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON/Markdown exports), **Engineering shelf
 1.0.3** (fail-closed shelf authorization and caller-override/identity bounds hardening), **Design Studio 0.4.25**
 (project progress summary, Products filter toolbar and CSV/JSON/Markdown exports),
 **Brand Graphics 1.4.11** (kinetic storyboard motion, render summary and CSV/JSON/Markdown
@@ -146,12 +146,12 @@ missing-device recovery, `diagnostics.json` and pure-DOM zero-table Apply run-le
 summary with CSV/JSON/Markdown exports), **Futures Research
 1.2.3** (`GET`/`HEAD` overview filters, interactive status triage chips and CSV/JSON/Markdown audit exports), **Kalshi 1.10.10**
 (`GET`/`HEAD` category and alert summaries, triage chips, explicit bounded SQL `LIMIT` caps and markets/alerts CSV/JSON/Markdown exports), **Spaces 0.11.2**
-(scan library chips, 35-header pre-read guards, bounded scan exports, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Venture Plan 1.6.2** (Assumption
-Ledger triage filters, `GET`/`HEAD` summary and sorted CSV/JSON/Markdown exports), **Pumpkin 1.4.9** (`GET`/`HEAD` saved-lines summary,
+(scan library chips, 35-header pre-read guards, bounded scan exports, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Venture Plan 1.6.3** (Assumption
+Ledger triage filters, 30-header pre-read guards, bounded SQL reads, `home-summary` hardening, `GET`/`HEAD` summary and sorted CSV/JSON/Markdown exports), **Pumpkin 1.4.9** (`GET`/`HEAD` saved-lines summary,
 filter and CSV/JSON/Markdown exports), **AI Bake-Off 1.1.13** (portfolio metrics summary, lane
 chips, 19-header pre-read guards, bounded SQL reads and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.11** (operator
-catalog chips, 29-header pre-read guards, RFC-9110 `405`, Clear/`Escape` reset, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.15** (account chips,
-`GET`/`HEAD` inventory summary and redacted CSV/JSON/Markdown exports), **Person Model 1.2.12**
+catalog chips, 29-header pre-read guards, RFC-9110 `405`, Clear/`Escape` reset, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.16** (account chips,
+32-header pre-read guards, bounded SQL reads, `GET`/`HEAD` inventory summary and redacted CSV/JSON/Markdown exports), **Person Model 1.2.12**
 (business-card chips, `GET`/`HEAD` summary and redacted CSV/JSON/Markdown exports),
 **Switchboard 0.7.13** (`GET`/`HEAD` Streams pipeline summary, 29-header pre-read guards, bounded SQL reads, chips and posts CSV/JSON/Markdown exports),
 **Intelligent Communication (`email-summarizer`) 1.9.4** (Inbox Mailbox Watches with 31-header pre-read guards, bounded SQL reads and `hits.{csv,json,md}` exports plus
@@ -160,7 +160,7 @@ summaries, 25-header pre-read guards, bounded SQL reads, clickable triage chips,
 (bye-week outlook, realised win rate grading, 19-header pre-read guards, bounded SQL reads, week ledger filters and `GET`/`HEAD` CSV/JSON/Markdown exports), **Capability
 Ideation 1.0.4** (owner-scoped discovery summary, status chips and CSV/JSON/Markdown exports),
 **Capability Ideator 1.1.14** (operator/`@app-admin` status chips and CSV/JSON/Markdown
-exports), **Circuit Lab 0.9.16** (bought-parts catalog, `GET`/`HEAD` design summary and
+exports), **Circuit Lab 0.9.17** (bought-parts catalog, 30-header pre-read guards, bounded SQL reads, `home-summary` hardening, `GET`/`HEAD` design summary and
 design/parts CSV/JSON/Markdown exports), **CAD Studio 0.5.26** (CAD-10 structural
 screening/release, 29-header pre-read guards, bounded SQL reads, `GET`/`HEAD` model summary and sorted model/feature CSV/JSON/Markdown exports), **Drone Relay
 0.5.12** (LinkTransport, ESP-NOW serial adapter, relay-plan summary, feasibility chips and CSV/JSON/Markdown brief
