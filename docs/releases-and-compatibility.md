@@ -52,13 +52,13 @@ Stamp retouching, Skew/Perspective/Warp transforms, one-action background remova
 selections as a tool, PDF 1.4/PSD/WebP exports, custom fonts, touch pinch-zoom/pan,
 approval-held generative region editing and canvas expansion, curated CC0 1.0 stock
 images with attribution, consent-gated visual readability inspection, and project catalog summary with CSV/JSON/Markdown exports),
-**Payroll 2.4.37** (`51/51` all 50 US states + DC withholding and quarterly returns,
-465 verified 2026 local/transit/OPT/LST/SDI/PFML jurisdictions across CO, DE, IN, MD,
+**Payroll 2.4.38** (`51/51` all 50 US states + DC withholding and quarterly returns,
+515 verified 2026 local/transit/OPT/LST/SDI/PFML jurisdictions across CO, DE, IN, MD,
 MI, MO, NY, WV, OR, OH, PA, KY and AL, statutory garnishment waterfall preview, isolated
 read-only Employee Self-Service, and Annual Employer Tax Reconciliation with Form
 941/W-3 CAWR tie-out, Form 940 FUTA + Schedule A and native CSV export), **AI Office
-(`presentations`) 2.20.30** (full-screen Slide Presenter Mode with speaker notes,
-next-slide preview, timer, 66 Excel workbook formula functions including `XLOOKUP`, `VLOOKUP`,
+(`presentations`) 2.20.31** (full-screen Slide Presenter Mode with speaker notes,
+next-slide preview, timer, 80 Excel workbook formula functions including `XLOOKUP`, `VLOOKUP`,
 `INDEX`/`MATCH`, `SUMIFS`/`AVERAGEIFS`/`SUMPRODUCT` and `NETWORKDAYS`, round-trip Markdown `.md` Word
 document import/export, and formula-safe RFC 4180 CSV/TSV workbook import/export), **PDF Workbench 0.4.13** (drag-and-drop and touch Page
 Organization, CCW/CW 90° rotation, positional source-page insertion, full-document
@@ -70,8 +70,8 @@ and free/busy open-slot finder), **Smart Home 1.9.10** (pure-DOM category/room f
 per-person inventory summary, 18-header guards, bounded caps, CSV/diagnostics JSON/inventory Markdown/Operations Guide Markdown exports
 and note removal), **Feeds 1.3.3** (interactive channel/mood/keyword triage,
 channel and top-voices summaries, pure-DOM SVG timeline and clickable Top voices filters, `Escape`/Clear reset and
-message/channel/voices CSV, JSON and Markdown brief exports), **Life 1.1.2**
-(Life Desk Overview launcher, clickable readiness chips and CSV/JSON/Markdown directory
+message/channel/voices CSV, JSON and Markdown brief exports), **Life 1.1.3**
+(Life Desk Overview launcher, 36-header pre-read guards, RFC-9110 `405`/`HEAD` parity, clickable readiness chips and CSV/JSON/Markdown directory
 exports), **Spotify 1.2.3** (pure-DOM explicit/taste chips, Clear/`Escape` triage, 26-header pre-read guards, taste profile editor,
 library summary and playlists/Top Tracks/offline Taste Notes CSV, JSON and Markdown brief exports),
 **Get a Ride (`rides`) 1.6.3** (Trips history search/filter, 1-tap frequent
@@ -87,7 +87,7 @@ composition catalog summary, quick sort chips, `Escape`/Clear reset and CSV/JSON
 (gallery search/mode/status/sort filters, clickable chips, 19-header pre-read guards, per-mode `GET`/`HEAD` summary
 and redacted CSV/JSON/Markdown exports), **Scene Studio 0.5.3** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
 portfolio catalog summary, pure-DOM kind chips, 29-header pre-read guards, bounded SQL reads, redacted exports, Clear/`Escape` triage and native CSV/JSON/Markdown brief
-exports), **Camera Ops 1.3.2** (Captures filter chips and export toolbar, Fleet Health summary
+exports), **Camera Ops 1.3.3** (30-header pre-read guards, PEM/credential scrubbing, Captures filter chips and export toolbar, Fleet Health summary
 strip, searchable Command history and native CSV/JSON/Markdown exports), **Audio Studio
 1.3.3** (Rendered masters vault, studio mastering summary, explicit SQL `LIMIT` caps, zero-`innerHTML` tracks, saved-session filter and
 authorized native mix-sheet/mixdowns/catalog CSV/JSON/Markdown exports), **Cloud 1.3.6** (billing
@@ -96,13 +96,13 @@ exports), **Storage 1.4.10** (DOM-only local files inspector card with quota bar
 local/notes CSV/JSON/Markdown exports), **System 1.0.4** (System Hub launcher with
 infrastructure filters and summary across Identity Hub, Storage and Cloud), **Home
 Workspace (`workspace`) 1.0.4** (Switchboard Calendar in My Day, Career stories setup
-step and pure-DOM readiness chips), **Daily Trade Recap 1.3.14** (owner-scoped recap
+step and pure-DOM readiness chips), **Daily Trade Recap 1.3.15** (30-header pre-read `403` guards, PEM/credential scrubbing, RFC-9110 `405`, owner-scoped recap
 journal summary, pure-DOM status chips and CSV/JSON/Markdown brief exports), **Vids
 Studio 1.6.17** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triage, 29-header pre-read guards, redacted exports, deterministic sorting and CSV/JSON/Markdown brief export toolbar), **Calling Assistant
 0.1.20** (Call reports summary, status chips, 19-header pre-read guards, bounded SQL reads, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Payments
 1.1.11** (Recent payments ledger summary, clickable mode pills, full-toolbar `Escape`/Clear triage and redacted CSV/JSON/Markdown
 exports), **Sat Ops 1.3.4** (SGP4 pass schedule CSV/`.ics` and orbit catalog
-`GET`/`HEAD` summary/CSV/JSON/Markdown exports), **Ocean Lab 1.4.5** (Harvest Console, Blade Studio BEMT,
+`GET`/`HEAD` summary/CSV/JSON/Markdown exports), **Ocean Lab 1.4.6** (29-header pre-read guards, bounded SQL `LIMIT` caps, Harvest Console, Blade Studio BEMT,
 measured-mass displacement check, Explorer medium chips and vehicle/run portfolio CSV/JSON/Markdown exports), **Aero Lab 1.4.15** (real-chain certification and physical build-evidence gate, 29-header pre-read guards, bounded SQL reads, `home-summary` hardening, owner-scoped vehicle portfolio and parts/BOM summaries, pure-DOM parts triage chips and formula-safe CSV/JSON/Markdown exports), **Scan to
 Print 0.10.25** (CAD-07 confidence, CAD-08 print prep, 29-header pre-read guards, bounded SQL reads, `GET`/`HEAD` scan summary and
 sorted CSV/JSON/Markdown job exports), **Shopping (`purchasing`) 1.6.6** (price watches, monthly budget vs. tracked handoffs,
@@ -118,13 +118,13 @@ monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.8**
 (per-child top-channel explorer, summary strip, min-watch chips, 34-header pre-read guards, bounded SQL reads and
 child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.22** (shared
 servo catalog, 35-header pre-read guards, bounded SQL reads, `home-summary` hardening, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON/Markdown exports), **Engineering shelf
-1.0.3** (fail-closed shelf authorization and caller-override/identity bounds hardening), **Design Studio 0.4.25**
+1.0.4** (38-header pre-read guards, fail-closed shelf authorization and caller-override/identity bounds hardening), **Design Studio 0.4.25**
 (project progress summary, Products filter toolbar and CSV/JSON/Markdown exports),
 **Brand Graphics 1.4.11** (kinetic storyboard motion, render summary and CSV/JSON/Markdown
 exports), **Little Monsters 1.10.7** (My Day assignment summary, filter toolbar, 29-header pre-read guards, bounded `LIMIT 500` assignment reads and
 CSV/JSON/Markdown exports), **Marketing Engine 0.6.20** (campaign portfolio summary, Stage filter, 18-header pre-read guards, bounded SQL reads and Scorecard/ROI
-CSV/JSON/Markdown exports), **Intelligent Trades 1.63.1** (AI Quant Desk plus owner-scoped
-watchlist summary and formula-safe CSV/JSON exports), **Finance 1.9.7** & **Finance experience 1.1.1** (Plaid link, Update
+CSV/JSON/Markdown exports), **Intelligent Trades 1.63.2** (AI Quant Desk plus owner-scoped
+watchlist summary, bounded 500-row reads, pre-read override guards, Clear/`Escape` triage and formula-safe CSV/JSON/Markdown exports), **Finance 1.9.7** & **Finance experience 1.1.1** (Plaid link, Update
 Mode, reconciliation, 29-header pre-read guards, bounded SQL reads, recurring summary and cancel-savings CSV/JSON/Markdown exports, goals summary/CSV/JSON/Markdown exports and
 fail-closed experience readiness root), **Publishing Studio 0.5.23** (inline rich text editing, page/object-scoped
 edits, 29-header pre-read guards, bounded SQL reads, creative-suite desktop skin and `GET`/`HEAD` catalog summary/CSV/JSON/Markdown exports), **Creative Studio 1.5.9** (pre-render scene
@@ -138,16 +138,16 @@ JSON and Markdown brief exports), **Games 1.1.7**
 version summary, clickable status chips, Clear/`Escape` triage, 29-header pre-read guards, bounded SQL reads and redacted CSV/JSON/Markdown exports), **Dungeon
 Master (`dnd`) 0.23.2** (pure-DOM My Characters class chips, search, 18-header guards, bounded SQL caps and roster summary/CSV/JSON/Markdown exports), **Game
 Show 0.14.3** (Hall of Fame show chips, Clear/`Escape` triage, 29-header pre-read guards, bounded SQL reads, `home-summary` hardening, per-show summary and standings CSV/JSON/Markdown
-exports), **Drone Ops (`drone`) 1.4.9** (corridor/formation draft handoffs, `GET`/`HEAD`
+exports), **Drone Ops (`drone`) 1.4.10** (42-header pre-read guards, PEM scrubbing, corridor/formation draft handoffs, `GET`/`HEAD`
 mission analytics and CSV/JSON/Markdown exports), **Print Ingest 0.5.7** (Print Inbox summary,
 source chips and CSV/JSON audit exports), **Career Coaching 0.2.2** (coach/seeker
 clickable chips, 35-header pre-read guards, bounded SQL reads, `GET`/`HEAD` summaries and formula-safe CSV/JSON/Markdown exports), **Job Apply 1.3.1** (readiness badges,
 missing-device recovery, `diagnostics.json` and pure-DOM zero-table Apply run-ledger
 summary with CSV/JSON/Markdown exports), **Futures Research
-1.2.3** (`GET`/`HEAD` overview filters, interactive status triage chips and CSV/JSON/Markdown audit exports), **Kalshi 1.10.10**
-(`GET`/`HEAD` category and alert summaries, triage chips, explicit bounded SQL `LIMIT` caps and markets/alerts CSV/JSON/Markdown exports), **Spaces 0.11.2**
+1.2.4** (30-header pre-read guards, `GET`/`HEAD` overview filters, interactive status triage chips and CSV/JSON/Markdown audit exports), **Kalshi 1.10.11**
+(30-header pre-read guards, `GET`/`HEAD` category and alert summaries, triage chips, explicit bounded SQL `LIMIT` caps and markets/alerts CSV/JSON/Markdown exports), **Spaces 0.11.2**
 (scan library chips, 35-header pre-read guards, bounded scan exports, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Venture Plan 1.6.3** (Assumption
-Ledger triage filters, 30-header pre-read guards, bounded SQL reads, `home-summary` hardening, `GET`/`HEAD` summary and sorted CSV/JSON/Markdown exports), **Pumpkin 1.4.9** (`GET`/`HEAD` saved-lines summary,
+Ledger triage filters, 30-header pre-read guards, bounded SQL reads, `home-summary` hardening, `GET`/`HEAD` summary and sorted CSV/JSON/Markdown exports), **Pumpkin 1.4.10** (35-header pre-read guards, `MAX_CUSTOM_PRESETS` SQL cap, `GET`/`HEAD` saved-lines summary,
 filter and CSV/JSON/Markdown exports), **AI Bake-Off 1.1.13** (portfolio metrics summary, lane
 chips, 19-header pre-read guards, bounded SQL reads and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.11** (operator
 catalog chips, 29-header pre-read guards, RFC-9110 `405`, Clear/`Escape` reset, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.16** (account chips,
@@ -158,15 +158,15 @@ catalog chips, 29-header pre-read guards, RFC-9110 `405`, Clear/`Escape` reset, 
 `GET`/`HEAD` Social desk summary with chips and CSV/JSON/Markdown exports), **Sports Edge 0.12.13** (`GET`/`HEAD` watchlist/slate
 summaries, 25-header pre-read guards, bounded SQL reads, clickable triage chips, Brier calibration and CSV/JSON/Markdown exports), **Fantasy Football 0.5.4**
 (bye-week outlook, realised win rate grading, 19-header pre-read guards, bounded SQL reads, week ledger filters and `GET`/`HEAD` CSV/JSON/Markdown exports), **Capability
-Ideation 1.0.4** (owner-scoped discovery summary, status chips and CSV/JSON/Markdown exports),
-**Capability Ideator 1.1.14** (operator/`@app-admin` status chips and CSV/JSON/Markdown
+Ideation 1.0.5** (35-header pre-read guards, owner-scoped discovery summary, status chips and CSV/JSON/Markdown exports),
+**Capability Ideator 1.1.15** (35-header pre-read guards, operator/`@app-admin` status chips and CSV/JSON/Markdown
 exports), **Circuit Lab 0.9.17** (bought-parts catalog, 30-header pre-read guards, bounded SQL reads, `home-summary` hardening, `GET`/`HEAD` design summary and
 design/parts CSV/JSON/Markdown exports), **CAD Studio 0.5.26** (CAD-10 structural
 screening/release, 29-header pre-read guards, bounded SQL reads, `GET`/`HEAD` model summary and sorted model/feature CSV/JSON/Markdown exports), **Drone Relay
-0.5.12** (LinkTransport, ESP-NOW serial adapter, relay-plan summary, feasibility chips and CSV/JSON/Markdown brief
+0.5.13** (29-header pre-read guards, SQL `LIMIT 500`, LinkTransport, ESP-NOW serial adapter, relay-plan summary, feasibility chips and CSV/JSON/Markdown brief
 exports), **Intelligent Operations 1.9.26** (investigations summary and RCA CSV/JSON/Markdown
 exports), **Intelligent Processing 1.1.5** (filtered queue summary and CSV/JSON/Markdown
-exports), **Hello Open Swarm (`hello-oshal`) 1.2.11** (`status.{json,csv,md}` attachment
+exports), **Hello Open Swarm (`hello-oshal`) 1.2.12** (36-header pre-read guards, `status.{json,csv,md}` attachment
 downloads and DOM-only diagnostics), **Intelligent Career group
 (`intelligent-career`) 1.1.17** (Interviews tile, ADR-141 zero-code/authz cap guards and Test Lab parity),
 **Intelligent Sports 1.0.7** (ADR-141 zero-code/authz cap guards and Chromium ribbon E2E), **Marketing
@@ -176,7 +176,7 @@ Suite 1.1.7** (explicit default view, ADR-141 zero-code/authz cap guards and Chr
 **Studio (`studio-experience`) 1.1.10** (fail-closed experience authorization and
 `GET`/`HEAD /` readiness roots, `nosniff`, `private, no-store`, RFC-9110 `405` parity, `<= 256` member binding
 closure, skip-link accessibility and `>= 44px` phone controls),
-**Bot Forge (`codex-packer`) 1.3.4** (pure-DOM workspace, approval chips and Starter
+**Bot Forge (`codex-packer`) 1.3.5** (35-header pre-read guards, RFC-9110 `405`/`HEAD` parity, pure-DOM workspace, approval chips and Starter
 Blueprints CSV/JSON/Markdown exports), **Program Instructions
 0.1.12** (service-only distilled bridge/facts `GET`/`HEAD` catalog summary, 31-header pre-read guards, bounded limits and hardened CSV/JSON/Markdown exports),
 the five December 19 packages now published in the 94-package `oswarm-apps` `10e51287` snapshot
