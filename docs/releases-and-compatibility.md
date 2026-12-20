@@ -41,7 +41,7 @@ native runtime's application contracts.
 | Default server image | `0.7.1`, pinned by digest in [image-release.env](../install/docker/image-release.env) | The image selected by the default installer. |
 | Default catalog | [`ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec), the applications as of November 12 | The catalog selected by [install.sh](../install/install.sh) and [install.ps1](../install/install.ps1). |
 | Public catalog main | [December 19 snapshot `10e51287`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/10e51287a1c2a7fd3475ff74134ea958346a2667) (**94 public packages**, exported from `b34023f56` with GitHub Actions disabled; preceded by [December 17 snapshot `81d5b589`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/81d5b5896c90672eed5f342012d2d3393308aab3) and [`38f5f025`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/38f5f0251180da1bc98f5ece3fa12043e931c40e), which the catalog guide pins) | Newer source snapshots on `oswarm-apps` `main`. They do not replace the installer's selected catalog. |
-| Public Orbit download (Windows x64) | [Orbit 0.9.4](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.9.4) | Current Windows x64 companion release (`b1beea8b9`: NSIS installer, portable ZIP, `SHA256SUMS.txt`) adding the Windows Blender add-on bridge, ended-run Orbit Browser `0.16.34` tab cleanup, parallel two-pass screen reading, and shell-line cursor/marks visibility fix. |
+| Public Orbit download (Windows x64) | [Orbit 0.9.4](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.9.4) | Current Windows x64 companion release (`3ef7606d6f38`: NSIS installer, portable ZIP, npm tarball, Orbit Browser `0.16.35` Chrome/Firefox packages, and `SHA256SUMS.txt`) adding live Word Moon editing and fixed `orbit-uia.exe`, ended-run Orbit Browser `0.16.35` tab cleanup, the Windows Blender add-on bridge, parallel two-pass screen reading, and shell-line cursor/marks visibility fix. |
 | Public Orbit download (Linux / npm) | [Orbit 0.7.40](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.7.40) | Linux companion packages and npm archive published November 17. This does not certify it with every server/catalog combination. |
 
 For example, the installer's catalog contains Scene Studio **0.4.4**;
@@ -108,7 +108,7 @@ Print 0.10.25** (CAD-07 confidence, CAD-08 print prep, 29-header pre-read guards
 sorted CSV/JSON/Markdown job exports), **Shopping (`purchasing`) 1.6.6** (price watches, monthly budget vs. tracked handoffs,
 price-watch summary, full-toolbar `Escape` triage and List/Handoffs/Price-watch CSV, JSON and Markdown brief exports),
 **Embodied Swarm 0.20.25** (`GET`/`HEAD` task summary, 35-header pre-read guards, bounded SQL reads, `home-summary` hardening, deterministic sorting and
-CSV/JSON/Markdown exports), **Social 1.7.14** (multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
+CSV/JSON/Markdown exports), **Social 1.7.15** (18-header pre-read guards, explicit SQL `LIMIT` caps, multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
 CSV/JSON/Markdown brief exports), **Travel 1.3.15** (fare-watch budget summary,
 watch and recent-search trip-type chips, Clear/`Escape` triage, 29-header pre-read guards, bounded SQL reads, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
 summary/CSV/JSON/Markdown exports), **Eats 1.5.15** (hand-off history filtering, repeat-spot
@@ -168,8 +168,8 @@ exports), **Intelligent Operations 1.9.27** (30-header pre-read guards, bounded 
 exports), **Intelligent Processing 1.1.6** (30-header pre-read guards, filtered queue summary and CSV/JSON/Markdown
 exports), **Hello Open Swarm (`hello-oshal`) 1.2.12** (36-header pre-read guards, `status.{json,csv,md}` attachment
 downloads and DOM-only diagnostics), **Intelligent Career group
-(`intelligent-career`) 1.1.17** (Interviews tile, ADR-141 zero-code/authz cap guards and Test Lab parity),
-**Intelligent Sports 1.0.7** (ADR-141 zero-code/authz cap guards and Chromium ribbon E2E), **Marketing
+(`intelligent-career`) 1.1.18** (Interviews tile, ADR-141 zero-code/authz cap/forced-RLS/Test Lab parity guards),
+**Intelligent Sports 1.0.8** (ADR-141 zero-code/authz cap/forced-RLS/Test Lab parity guards and Chromium ribbon E2E), **Marketing
 Suite 1.1.8** (explicit default view, ADR-141 member contract invariants and Chromium browser hardening E2E), **Home (`home-experience`) 1.0.10**, **Business experience
 1.0.9**, **Classroom experience 1.0.10**, **Commons (`commons-experience`) 1.1.11**,
 **Jarvis (`jarvis-experience`) 1.1.10**, **Orbit (`orbit-experience`) 1.1.11** &
