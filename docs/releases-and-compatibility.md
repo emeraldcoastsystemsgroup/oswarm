@@ -63,11 +63,11 @@ next-slide preview, timer, 66 Excel workbook formula functions including `XLOOKU
 document import/export, and formula-safe RFC 4180 CSV/TSV workbook import/export), **PDF Workbench 0.4.13** (drag-and-drop and touch Page
 Organization, CCW/CW 90° rotation, positional source-page insertion, full-document
 interactive text search, annotations summary, Clear/`Escape` triage and native annotations CSV/JSON/Markdown exports),
-**Calendar Preparation 1.7.2** (RFC 5545 `.ics`, CSV,
+**Calendar Preparation 1.7.3** (RFC 5545 `.ics`, CSV,
 JSON and Markdown agenda exports, owner-scoped schedule summary, interactive source
-chips, skip-link navigation, conflict detection
-and free/busy open-slot finder), **Smart Home 1.9.9** (pure-DOM category/room filters, Clear/`Escape` resets,
-per-person inventory summary, CSV/diagnostics JSON/inventory Markdown/Operations Guide Markdown exports
+chips, skip-link navigation, 29-header pre-read guards, conflict detection
+and free/busy open-slot finder), **Smart Home 1.9.10** (pure-DOM category/room filters, Clear/`Escape` resets,
+per-person inventory summary, 18-header guards, bounded caps, CSV/diagnostics JSON/inventory Markdown/Operations Guide Markdown exports
 and note removal), **Feeds 1.3.3** (interactive channel/mood/keyword triage,
 channel and top-voices summaries, pure-DOM SVG timeline and clickable Top voices filters, `Escape`/Clear reset and
 message/channel/voices CSV, JSON and Markdown brief exports), **Life 1.1.2**
@@ -76,7 +76,7 @@ exports), **Spotify 1.2.3** (pure-DOM explicit/taste chips, Clear/`Escape` triag
 library summary and playlists/Top Tracks/offline Taste Notes CSV, JSON and Markdown brief exports),
 **Get a Ride (`rides`) 1.6.3** (Trips history search/filter, 1-tap frequent
 destination and ride-type chips, `Escape`/Clear triage reset, fare-estimate and destinations summaries, 26-header pre-read guards, and Trips/Destinations CSV, JSON and Markdown brief
-exports), **Intelligent Career (`career-hunter`) 1.104.0** (full **Submit with Orbit** assisted-application execution, compact header, instant cached stage tabs, unified collapsible **Running jobs** bar and per-job résumé queue cancellation via `POST /regenerate/cancel-job`, details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
+exports), **Intelligent Career (`career-hunter`) 1.105.0** (detaching-kernel résumé queue take-status reporting, full **Submit with Orbit** assisted-application execution, compact header, instant cached stage tabs, unified collapsible **Running jobs** bar and per-job résumé queue cancellation via `POST /regenerate/cancel-job`, details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
 against large-store timeouts, assisted-run and mail-check reliability, active engine run
 surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
 triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
@@ -109,8 +109,8 @@ sorted CSV/JSON/Markdown job exports), **Shopping (`purchasing`) 1.6.6** (price 
 price-watch summary, full-toolbar `Escape` triage and List/Handoffs/Price-watch CSV, JSON and Markdown brief exports),
 **Embodied Swarm 0.20.24** (`GET`/`HEAD` task summary, deterministic sorting and
 CSV/JSON/Markdown exports), **Social 1.7.14** (multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
-CSV/JSON/Markdown brief exports), **Travel 1.3.14** (fare-watch budget summary,
-watch and recent-search trip-type chips, Clear/`Escape` triage, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
+CSV/JSON/Markdown brief exports), **Travel 1.3.15** (fare-watch budget summary,
+watch and recent-search trip-type chips, Clear/`Escape` triage, 29-header pre-read guards, bounded SQL reads, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
 summary/CSV/JSON/Markdown exports), **Eats 1.5.15** (hand-off history filtering, repeat-spot
 summary, clickable time-window and top-spot chips, Clear/`Escape` triage, 26-header pre-read guards, Settings remembered-notes category chips/exports and CSV/JSON/Markdown brief exports), **Movies &
 TV 1.1.17** (watchlist status toggles, summary/filter/sort, bounded SQL reads, 29-header pre-read guards, CSV/JSON/Markdown exports and
@@ -133,10 +133,10 @@ source-projects summary with CSV/JSON/Markdown storyboard exports),
 **Phone & Device Control 1.21.2** (`GET`/`HEAD` fleet summary chips, device status
 filter and owner-scoped CSV/JSON/Markdown exports), **World Intelligence 1.5.3** (By source search/rating filters, Entity graph
 co-mention filters, tracked subjects summary, pure-DOM `Escape`/Clear resets and sentiment/neighbors/subjects CSV,
-JSON and Markdown brief exports), **Games 1.1.6**
-(Games Hub launcher with summary chips, filter deep-links, live Markdown brief preview and catalog JSON/CSV/Markdown helpers), **LoRA Studio 1.10.20** (compact desktop skin, model
+JSON and Markdown brief exports), **Games 1.1.7**
+(Games Hub launcher with summary chips, filter deep-links, live Markdown brief preview, Copy catalog CSV and catalog JSON/CSV/Markdown helpers), **LoRA Studio 1.10.20** (compact desktop skin, model
 version summary, clickable status chips, Clear/`Escape` triage, 29-header pre-read guards, bounded SQL reads and redacted CSV/JSON/Markdown exports), **Dungeon
-Master (`dnd`) 0.23.1** (pure-DOM My Characters class chips, search and roster summary/CSV/JSON/Markdown exports), **Game
+Master (`dnd`) 0.23.2** (pure-DOM My Characters class chips, search, 18-header guards, bounded SQL caps and roster summary/CSV/JSON/Markdown exports), **Game
 Show 0.14.2** (Hall of Fame show chips, Clear/`Escape` triage, per-show summary and standings CSV/JSON/Markdown
 exports), **Drone Ops (`drone`) 1.4.9** (corridor/formation draft handoffs, `GET`/`HEAD`
 mission analytics and CSV/JSON/Markdown exports), **Print Ingest 0.5.7** (Print Inbox summary,
