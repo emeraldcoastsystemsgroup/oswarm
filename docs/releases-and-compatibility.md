@@ -40,8 +40,8 @@ native runtime's application contracts.
 | --- | --- | --- |
 | Default server image | `0.7.1`, pinned by digest in [image-release.env](../install/docker/image-release.env) | The image selected by the default installer. |
 | Default catalog | [`ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/ecfc2d8386ba09ca79c49d487caeff65d3ceb9ec), the applications as of November 12 | The catalog selected by [install.sh](../install/install.sh) and [install.ps1](../install/install.ps1). |
-| Public catalog main | [December 17 snapshot `81d5b589`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/81d5b5896c90672eed5f342012d2d3393308aab3) (preceded by [`38f5f025`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/38f5f0251180da1bc98f5ece3fa12043e931c40e), which the catalog guide pins) | Newer source snapshots on `oswarm-apps` `main`. They do not replace the installer's selected catalog. |
-| Public Orbit download (Windows x64) | [Orbit 0.9.4](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.9.4) | Current Windows x64 companion release (NSIS installer, portable ZIP, `SHA256SUMS.txt`) adding the Windows Blender add-on bridge and shell-line cursor/marks visibility fix. |
+| Public catalog main | [December 19 snapshot `10e51287`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/10e51287a1c2a7fd3475ff74134ea958346a2667) (**94 public packages**, exported from `b34023f56` with GitHub Actions disabled; preceded by [December 17 snapshot `81d5b589`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/81d5b5896c90672eed5f342012d2d3393308aab3) and [`38f5f025`](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/tree/38f5f0251180da1bc98f5ece3fa12043e931c40e), which the catalog guide pins) | Newer source snapshots on `oswarm-apps` `main`. They do not replace the installer's selected catalog. |
+| Public Orbit download (Windows x64) | [Orbit 0.9.4](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.9.4) | Current Windows x64 companion release (`b1beea8b9`: NSIS installer, portable ZIP, `SHA256SUMS.txt`) adding the Windows Blender add-on bridge, ended-run Orbit Browser `0.16.34` tab cleanup, parallel two-pass screen reading, and shell-line cursor/marks visibility fix. |
 | Public Orbit download (Linux / npm) | [Orbit 0.7.40](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.7.40) | Linux companion packages and npm archive published November 17. This does not certify it with every server/catalog combination. |
 
 For example, the installer's catalog contains Scene Studio **0.4.4**;
@@ -52,16 +52,15 @@ Stamp retouching, Skew/Perspective/Warp transforms, one-action background remova
 selections as a tool, PDF 1.4/PSD/WebP exports, custom fonts, touch pinch-zoom/pan,
 approval-held generative region editing and canvas expansion, curated CC0 1.0 stock
 images with attribution, and consent-gated visual readability inspection),
-**Payroll 2.4.35** (`51/51` all 50 US states + DC withholding and quarterly returns,
-370 verified 2026 local/transit/OPT/LST/SDI/PFML jurisdictions across 8 complete states
-including CO, DE, IN, MD, MI, MO, NY and OR plus OH/PA/KY/AL municipalities, statutory
-garnishment waterfall preview, isolated read-only Employee Self-Service, and Annual
-Employer Tax Reconciliation with Form 941/W-3 CAWR tie-out, Form 940 FUTA + Schedule A
-and native CSV export), **AI Office
-(`presentations`) 2.20.28** (full-screen Slide Presenter Mode with speaker notes,
-next-slide preview, timer, 40 Excel workbook formula functions including `VLOOKUP`,
-`INDEX`/`MATCH`, `SUMIFS`/`COUNTIFS` and `TEXTJOIN`, plus RFC 4180 CSV workbook import
-and worksheet CSV export), **PDF Workbench 0.4.12** (drag-and-drop and touch Page
+**Payroll 2.4.36** (`51/51` all 50 US states + DC withholding and quarterly returns,
+415 verified 2026 local/transit/OPT/LST/SDI/PFML jurisdictions across CO, DE, IN, MD,
+MI, MO, NY, OR, OH, PA, KY and AL, statutory garnishment waterfall preview, isolated
+read-only Employee Self-Service, and Annual Employer Tax Reconciliation with Form
+941/W-3 CAWR tie-out, Form 940 FUTA + Schedule A and native CSV export), **AI Office
+(`presentations`) 2.20.29** (full-screen Slide Presenter Mode with speaker notes,
+next-slide preview, timer, 52 Excel workbook formula functions including `VLOOKUP`,
+`INDEX`/`MATCH`, `SUMIFS`/`COUNTIFS` and `TEXTJOIN`, round-trip Markdown `.md` Word
+document import/export, and RFC 4180 CSV workbook import/export), **PDF Workbench 0.4.12** (drag-and-drop and touch Page
 Organization, CCW/CW 90° rotation, positional source-page insertion, full-document
 interactive text search, annotations summary and native annotations CSV/JSON exports),
 **Calendar Preparation 1.7.1** (RFC 5545 `.ics`, CSV,
@@ -70,42 +69,45 @@ and free/busy open-slot finder), **Smart Home 1.9.8** (category/room filters,
 per-person inventory summary, CSV/diagnostics JSON/Operations Guide Markdown exports
 and note removal), **Feeds 1.3.2** (interactive channel/mood/keyword triage,
 channel and top-voices summaries, clickable pure-DOM Top voices filters and
-message/channel/voices CSV and JSON exports), **Life 1.1.1**
-(Life Desk Overview launcher, readiness summary filters and CSV/JSON directory
+message/channel/voices CSV and JSON exports), **Life 1.1.2**
+(Life Desk Overview launcher, clickable readiness chips and CSV/JSON/Markdown directory
 exports), **Spotify 1.2.1** (live playlist and taste filters, taste profile editor,
 library summary and playlists/Top Tracks/offline Taste Notes CSV and JSON exports),
 **Get a Ride (`rides`) 1.6.1** (Trips history search/filter, 1-tap frequent
 destination chips, fare-estimate summary and Trips/Destinations CSV and JSON
-exports), **Intelligent Career (`career-hunter`) 1.91.5** (assisted-run and
-mail-check reliability, active engine run surfacing with Cancel run, owner-scoped
-Application tracking ledger, Failed applications triage toolbar with CAPTCHA filter
-and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
+exports), **Intelligent Career (`career-hunter`) 1.91.6** (bounded concierge facts read
+against large-store timeouts, assisted-run and mail-check reliability, active engine run
+surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
+triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
 (in-place title/caption text styling, full `.srt` SubRip caption import/export and
 project catalog summary with JSON/Markdown brief exports),
 **Motion Studio 0.4.25** (six dedicated EffectCraft on-screen control areas,
-composition catalog summary, quick sort chips and CSV/JSON/Markdown brief exports), **Portrait Studio 1.18.1**
-(gallery search/mode/status/sort filters, per-mode summary and native CSV/JSON
-exports), **Scene Studio 0.5.1** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
+composition catalog summary, quick sort chips and CSV/JSON/Markdown brief exports), **Portrait Studio 1.18.2**
+(gallery search/mode/status/sort filters, clickable chips, per-mode `GET`/`HEAD` summary
+and formula-safe CSV/JSON exports), **Scene Studio 0.5.1** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
 portfolio catalog summary, project/script/revision filters and native CSV/JSON
 exports), **Camera Ops 1.3.1** (Captures filter/export toolbar, Fleet Health summary
 strip, searchable Command history and native CSV/JSON exports), **Audio Studio
 1.3.1** (Rendered masters vault, studio mastering summary, saved-session filter and
-authorized native mix-sheet/mixdowns/catalog exports), **Cloud 1.3.3** (billing
-accounts overview, billing/keyword filters and GCP projects CSV export), **Storage
-1.4.8** (DOM-only local files inspector card with quota bar, category filters and
-CSV/JSON/Markdown notes exports), **Home Workspace (`workspace`) 1.0.3** (Switchboard
-Calendar in My Day and Career stories setup step), **Vids Studio 1.6.15** (Saved jobs
-summary, deterministic sorting and CSV/JSON export toolbar), **Calling Assistant
+authorized native mix-sheet/mixdowns/catalog exports), **Cloud 1.3.4** (billing
+accounts overview, billing-account chips and `GET`/`HEAD` GCP projects summary/CSV/JSON
+exports), **Storage 1.4.8** (DOM-only local files inspector card with quota bar, category filters and
+CSV/JSON/Markdown notes exports), **System 1.0.4** (System Hub launcher with
+infrastructure filters and summary across Identity Hub, Storage and Cloud), **Home
+Workspace (`workspace`) 1.0.4** (Switchboard Calendar in My Day, Career stories setup
+step and pure-DOM readiness chips), **Daily Trade Recap 1.3.14** (owner-scoped recap
+journal summary, pure-DOM status chips and CSV/JSON/Markdown brief exports), **Vids
+Studio 1.6.15** (Saved jobs summary, deterministic sorting and CSV/JSON export toolbar), **Calling Assistant
 0.1.18** (Call reports summary, redacted JSON and CSV export toolbar), **Payments
 1.1.9** (Recent payments ledger summary, clickable mode pills and redacted CSV/JSON
-exports), **Sat Ops 1.3.2** (SGP4 pass schedule CSV/`.ics` and orbit catalog
-summary/CSV exports), **Ocean Lab 1.4.3** (Harvest Console, Blade Studio BEMT,
+exports), **Sat Ops 1.3.3** (SGP4 pass schedule CSV/`.ics` and orbit catalog
+`GET`/`HEAD` summary/CSV/JSON exports), **Ocean Lab 1.4.3** (Harvest Console, Blade Studio BEMT,
 measured-mass displacement check and vehicle/run portfolio CSV exports), **Scan to
-Print 0.10.22** (CAD-07 confidence, CAD-08 print prep, scan summary and CSV/JSON job
-exports), **Shopping (`purchasing`) 1.6.4** (price watches, monthly budget vs. tracked handoffs,
+Print 0.10.23** (CAD-07 confidence, CAD-08 print prep, `GET`/`HEAD` scan summary and
+sorted CSV/JSON job exports), **Shopping (`purchasing`) 1.6.4** (price watches, monthly budget vs. tracked handoffs,
 price-watch summary and List/Handoffs/Price-watch CSV and JSON exports),
-**Embodied Swarm 0.20.22** (task summary, filters and CSV/JSON exports), **Social
-1.7.13** (multi-platform scheduling queue, saved-drafts summary, network chips and
+**Embodied Swarm 0.20.23** (`GET`/`HEAD` task summary, deterministic sorting and
+CSV/JSON exports), **Social 1.7.13** (multi-platform scheduling queue, saved-drafts summary, network chips and
 CSV/JSON/Markdown brief exports), **Travel 1.3.13** (fare-watch budget summary,
 trip-type chips, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
 summary/CSV export), **Eats 1.5.13** (hand-off history filtering, repeat-spot
@@ -113,79 +115,80 @@ summary, clickable time-window chips and CSV/JSON/Markdown brief exports), **Mov
 TV 1.1.15** (watchlist status toggles, summary/filter/sort, CSV/JSON exports and
 monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.6**
 (per-child top-channel explorer, summary strip, min-watch chips and
-child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.19** (shared
-servo catalog, workshop summary and rig/run CSV/JSON exports), **Engineering shelf
-1.0.2** (fail-closed shelf authorization hardening), **Design Studio 0.4.24**
+child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.20** (shared
+servo catalog, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON exports), **Engineering shelf
+1.0.3** (fail-closed shelf authorization and caller-override/identity bounds hardening), **Design Studio 0.4.24**
 (project progress summary, Products filter toolbar and CSV/JSON exports),
 **Brand Graphics 1.4.10** (kinetic storyboard motion, render summary and CSV/JSON
 exports), **Little Monsters 1.10.5** (My Day assignment summary, filter toolbar and
 CSV export), **Marketing Engine 0.6.18** (campaign portfolio summary and Scorecard
-CSV/JSON exports), **Intelligent Trades 1.63.0** (AI
-Quant Desk), **Finance 1.9.5** & **Finance experience 1.1.0** (Plaid link, Update
-Mode, reconciliation, recurring cancel-savings CSV and goals summary/CSV/JSON
-exports), **Publishing Studio 0.5.21** (inline rich text editing, page/object-scoped
-edits and creative-suite desktop skin), **Creative Studio 1.5.8** (pre-render scene
+CSV/JSON exports), **Intelligent Trades 1.63.1** (AI Quant Desk plus owner-scoped
+watchlist summary and formula-safe CSV/JSON exports), **Finance 1.9.5** & **Finance experience 1.1.1** (Plaid link, Update
+Mode, reconciliation, recurring cancel-savings CSV, goals summary/CSV/JSON exports and
+fail-closed experience readiness root), **Publishing Studio 0.5.22** (inline rich text editing, page/object-scoped
+edits, creative-suite desktop skin and `GET`/`HEAD` catalog summary/CSV/JSON exports), **Creative Studio 1.5.8** (pre-render scene
 review, voice/captions/music/language controls, Video Studio project handoff and
 source-projects summary with CSV/JSON/Markdown storyboard exports),
-**Phone & Device Control 1.21.0** (device status filter and owner-scoped CSV/JSON
-exports), **World Intelligence 1.5.2** (By source search/rating filters, Entity graph
+**Phone & Device Control 1.21.1** (`GET`/`HEAD` fleet summary chips, device status
+filter and owner-scoped CSV/JSON exports), **World Intelligence 1.5.2** (By source search/rating filters, Entity graph
 co-mention filters, tracked subjects summary and sentiment/neighbors/subjects CSV and
-JSON exports), **Games 1.1.4**
-(Games Hub launcher surface), **LoRA Studio 1.10.18** (compact desktop skin, model
+JSON exports), **Games 1.1.5**
+(Games Hub launcher with summary chips, filter deep-links and catalog JSON/CSV helpers), **LoRA Studio 1.10.18** (compact desktop skin, model
 version summary, clickable status chips and redacted CSV/JSON exports), **Dungeon
 Master (`dnd`) 0.23.0** (My Characters filter and roster CSV/JSON exports), **Game
 Show 0.14.1** (Hall of Fame show chips, per-show summary and standings CSV/JSON
-exports), **Drone Ops (`drone`) 1.4.7** (corridor/formation draft handoffs, mission
-analytics and CSV export), **Print Ingest 0.5.6** (Print Inbox summary, search/source
-filter and CSV audit export), **Career Coaching 0.2.0** (coach triage/seeker share
-filters and read-only CSV exports), **Job Apply 1.3.0** (readiness badges,
-missing-device recovery banner and `diagnostics.json` export), **Futures Research
-1.2.1** (overview filters and native CSV/JSON audit exports), **Kalshi 1.10.8**
-(category edge breakdown and markets/alerts CSV/JSON exports), **Spaces 0.11.0**
-(scan library filters and CSV/JSON exports), **Venture Plan 1.6.0** (Assumption
-Ledger triage filters and CSV/JSON exports), **Pumpkin 1.4.7** (saved-lines summary,
-filter and CSV export), **AI Bake-Off 1.1.11** (portfolio metrics summary, job
-filters and report CSV/JSON exports), **Developer Workspace Index 0.2.9** (operator
-catalog filter and CSV/JSON exports), **Identity Hub 1.2.13** (account filters and
-redacted connection inventory CSV/JSON exports), **Person Model 1.2.10**
-(business-card relationship filters and redacted profile-card CSV/JSON exports),
-**Switchboard 0.7.10** (Streams pipeline summary and posts CSV/JSON exports),
-**Intelligent Communication (`email-summarizer`) 1.9.1** (Inbox Mailbox Watches and
-Social desk summary with CSV/JSON exports), **Sports Edge 0.12.10** (watchlist/slate
-filters, Brier calibration and CSV/JSON ledger exports), **Fantasy Football 0.5.1**
-(realised win rate grading, week ledger filters and CSV/JSON exports), **Capability
-Ideation 1.0.3** (owner-scoped discovery summary, filters and CSV/JSON exports),
-**Capability Ideator 1.1.13** (operator/`@app-admin` status filters and CSV/JSON
-exports), **Circuit Lab 0.9.14** (bought-parts catalog, design summary and
-design/parts CSV exports), **CAD Studio 0.5.23** (CAD-10 structural
-screening/release, model summary and model/feature CSV exports), **Drone Relay
+exports), **Drone Ops (`drone`) 1.4.8** (corridor/formation draft handoffs, `GET`/`HEAD`
+mission analytics and CSV/JSON exports), **Print Ingest 0.5.7** (Print Inbox summary,
+source chips and CSV/JSON audit exports), **Career Coaching 0.2.1** (coach/seeker
+clickable chips, `GET`/`HEAD` summaries and formula-safe CSV/JSON/Markdown exports), **Job Apply 1.3.1** (readiness badges,
+missing-device recovery, `diagnostics.json` and pure-DOM zero-table Apply run-ledger
+summary with CSV/JSON/Markdown exports), **Futures Research
+1.2.2** (`GET`/`HEAD` overview filters, summary chips and CSV/JSON audit exports), **Kalshi 1.10.9**
+(`GET`/`HEAD` category edge breakdown, chips and markets/alerts CSV/JSON exports), **Spaces 0.11.1**
+(scan library chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Venture Plan 1.6.1** (Assumption
+Ledger triage filters, `GET`/`HEAD` summary and sorted CSV/JSON exports), **Pumpkin 1.4.8** (`GET`/`HEAD` saved-lines summary,
+filter and CSV/JSON exports), **AI Bake-Off 1.1.12** (portfolio metrics summary, lane
+chips and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.10** (operator
+catalog chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.14** (account chips,
+`GET`/`HEAD` inventory summary and redacted CSV/JSON exports), **Person Model 1.2.11**
+(business-card chips, `GET`/`HEAD` summary and redacted CSV/JSON/Markdown exports),
+**Switchboard 0.7.11** (`GET`/`HEAD` Streams pipeline summary, chips and posts CSV/JSON exports),
+**Intelligent Communication (`email-summarizer`) 1.9.2** (Inbox Mailbox Watches and
+`GET`/`HEAD` Social desk summary with chips and CSV/JSON exports), **Sports Edge 0.12.11** (`GET`/`HEAD` watchlist/slate
+summaries, Brier calibration and CSV/JSON ledger exports), **Fantasy Football 0.5.2**
+(bye-week outlook, realised win rate grading, week ledger filters and `GET`/`HEAD` CSV/JSON exports), **Capability
+Ideation 1.0.4** (owner-scoped discovery summary, status chips and CSV/JSON/Markdown exports),
+**Capability Ideator 1.1.14** (operator/`@app-admin` status chips and CSV/JSON/Markdown
+exports), **Circuit Lab 0.9.15** (bought-parts catalog, `GET`/`HEAD` design summary and
+design/parts CSV/JSON exports), **CAD Studio 0.5.24** (CAD-10 structural
+screening/release, `GET`/`HEAD` model summary and sorted model/feature CSV/JSON exports), **Drone Relay
 0.5.10** (LinkTransport, ESP-NOW serial adapter, relay-plan summary and CSV/JSON
-exports), **Intelligent Operations 1.9.25** (investigations summary and RCA CSV/JSON
-exports), **Intelligent Processing 1.1.4** (filtered queue summary and CSV/JSON
+exports), **Intelligent Operations 1.9.26** (investigations summary and RCA CSV/JSON/Markdown
+exports), **Intelligent Processing 1.1.5** (filtered queue summary and CSV/JSON/Markdown
 exports), **Hello Open Swarm (`hello-oshal`) 1.2.10** (`status.json` attachment
 download and DOM-only diagnostics), **Intelligent Career group
-(`intelligent-career`) 1.1.16** (Interviews tile and 95/95 Test Lab parity),
-**Intelligent Sports 1.0.6** (toolbar contract and Chromium ribbon E2E), **Marketing
-Suite 1.1.6** (explicit default view and Chromium ribbon E2E), **Business experience
-1.0.7**, **Classroom experience 1.0.8**, **Commons (`commons-experience`) 1.1.9**,
+(`intelligent-career`) 1.1.17** (Interviews tile, ADR-141 zero-code/authz cap guards and Test Lab parity),
+**Intelligent Sports 1.0.7** (ADR-141 zero-code/authz cap guards and Chromium ribbon E2E), **Marketing
+Suite 1.1.7** (explicit default view, ADR-141 zero-code/authz cap guards and Chromium ribbon E2E), **Home (`home-experience`) 1.0.9**, **Business experience
+1.0.8**, **Classroom experience 1.0.9**, **Commons (`commons-experience`) 1.1.10**,
 **Jarvis (`jarvis-experience`) 1.1.8**, **Orbit (`orbit-experience`) 1.1.9** &
-**Studio (`studio-experience`) 1.1.9** (fail-closed experience authorization,
-`nosniff`, `private, no-store`, role-closure contracts and `>= 44px` phone controls),
-**Bot Forge (`codex-packer`) 1.3.3** (pure-DOM workspace, Starter Blueprints
-filter/load/CSV/JSON exports and authored-bot filters), **Program Instructions
-0.1.10** (service-only distilled bridge/facts catalog summary and CSV/JSON exports),
-five newly admitted packages queued for the next `oswarm-apps` snapshot cut
-(**Business Advocate 1.1.1** with portfolio summary and charter/workspace CSV/JSON
+**Studio (`studio-experience`) 1.1.10** (fail-closed experience authorization and
+`GET`/`HEAD /` readiness roots, `nosniff`, `private, no-store`, `<= 256` member binding
+closure and `>= 44px` phone controls),
+**Bot Forge (`codex-packer`) 1.3.4** (pure-DOM workspace, approval chips and Starter
+Blueprints CSV/JSON/Markdown exports), **Program Instructions
+0.1.11** (service-only distilled bridge/facts `GET`/`HEAD` catalog summary and hardened CSV/JSON exports),
+the five December 19 packages now published in the 94-package `oswarm-apps` `10e51287` snapshot
+(**Business Advocate 1.1.2** with portfolio summary and charter/workspace CSV/JSON/Markdown
 exports, **Business Ledger 1.4.1** with Schedule C, Form 1099-NEC and AR aging
-CSV/JSON exports, **Service Ops 1.0.1** with 1099 Contractors tab and redacted
-CSV/JSON exports, **Service Ops Public Links 1.0.1** with strict token-route privacy
-and CSP hardening, and **Local Growth Engine 1.0.1** with traction summary and
-CSV/JSON exports), and kernel **Stream
-Master** ambient transcripts and review in Jarvis. These server shipments are
-tracked ahead of the next `oswarm-apps` catalog cutover; the pinned per-package
+CSV/JSON exports, **Service Ops 1.0.2** with 1099 Contractors tab and redacted
+CSV/JSON/Markdown exports, **Service Ops Public Links 1.0.1** with strict token-route privacy
+and CSP hardening, and **Local Growth Engine 1.0.2** with traction summary, channel chips and
+CSV/JSON/Markdown exports), and kernel **Stream
+Master** ambient transcripts and review in Jarvis. Shipments merged after `b34023f56`
+track ahead of the `10e51287` `oswarm-apps` catalog cutover; the pinned per-package
 pages under [Application product pages](applications/catalog/README.md) stay
-anchored to their reviewed snapshot until the next public catalog snapshot
-publishes. Read the manifest at the selected commit when identifying a package. A
+anchored to their reviewed snapshot until the next per-page snapshot re-pin. Read the manifest at the selected commit when identifying a package. A
 README or product overview may describe features newer than the installer-selected
 version.
 

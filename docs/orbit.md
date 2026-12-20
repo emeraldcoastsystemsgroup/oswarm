@@ -52,6 +52,9 @@ Highlights in **0.9.4**:
   locates `blender.exe` from saved bindings, open windows, `PATH`, and standard
   install folders, waits for Blender to close before installing the bundled
   add-on, and surfaces `blender` in Bound Apps for Scene Studio workflows.
+- **Orbit Browser `0.16.34` tab lifecycle & parallel screen reading:** closes
+  automation tabs cleanly when a run ends while preserving user tabs, and
+  parallelizes two-pass desktop screen reading for lower latency.
 - **Terminal line visibility:** ensures typed shell lines containing marks, and
   the text cursor following them, remain visible in terminal output views.
 

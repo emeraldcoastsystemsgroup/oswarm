@@ -41,6 +41,8 @@ Use the app's supported export/delete controls for your records. Before uninstal
 
 The default installer catalog contains **1.0.2** of this package. This page can therefore describe features unavailable in a default installation. See the [release evidence](../../release-validation-2026-11-30.md) for the exact tested server/catalog combination.
 
+**Newer server shipments tracked after the pinned `38f5f025` snapshot (through `1.0.4`):** static System Hub launcher surface (`1.0.4`) with direct infrastructure status cards, category/search filtering, summary counts and keyboard skip-link/`Escape` navigation across Identity Hub, Storage and Cloud. These releases are newer than the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 No Test Lab catalog is declared in this snapshot. The [public audit record](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/audits/system.json) must be read for its actual status; publication is not workflow certification. This documentation review did not execute this application's provider, engine or full user workflow.
 
 [Full package notes](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/system/README.md) · [Manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/system/oshal-app.yaml) · [Choose and use applications](../using-applications.md) · [Report a problem](../../support.md)
