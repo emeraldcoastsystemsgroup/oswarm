@@ -76,7 +76,7 @@ exports), **Spotify 1.2.2** (pure-DOM explicit/taste chips, Clear/`Escape` triag
 library summary and playlists/Top Tracks/offline Taste Notes CSV, JSON and Markdown brief exports),
 **Get a Ride (`rides`) 1.6.2** (Trips history search/filter, 1-tap frequent
 destination and ride-type chips, `Escape` triage reset, fare-estimate and destinations summaries, and Trips/Destinations CSV, JSON and Markdown brief
-exports), **Intelligent Career (`career-hunter`) 1.98.0** (unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
+exports), **Intelligent Career (`career-hunter`) 1.99.0** (deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
 against large-store timeouts, assisted-run and mail-check reliability, active engine run
 surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
 triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
@@ -102,22 +102,22 @@ Studio 1.6.16** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triag
 0.1.19** (Call reports summary, status chips, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Payments
 1.1.10** (Recent payments ledger summary, clickable mode pills, Clear/`Escape` triage and redacted CSV/JSON/Markdown
 exports), **Sat Ops 1.3.4** (SGP4 pass schedule CSV/`.ics` and orbit catalog
-`GET`/`HEAD` summary/CSV/JSON/Markdown exports), **Ocean Lab 1.4.4** (Harvest Console, Blade Studio BEMT,
-measured-mass displacement check, Explorer medium chips and vehicle/run portfolio CSV/JSON exports), **Aero Lab 1.4.14** (real-chain certification and physical build-evidence gate, owner-scoped vehicle portfolio and parts/BOM summaries, pure-DOM parts triage chips and formula-safe CSV/JSON/Markdown exports), **Scan to
+`GET`/`HEAD` summary/CSV/JSON/Markdown exports), **Ocean Lab 1.4.5** (Harvest Console, Blade Studio BEMT,
+measured-mass displacement check, Explorer medium chips and vehicle/run portfolio CSV/JSON/Markdown exports), **Aero Lab 1.4.14** (real-chain certification and physical build-evidence gate, owner-scoped vehicle portfolio and parts/BOM summaries, pure-DOM parts triage chips and formula-safe CSV/JSON/Markdown exports), **Scan to
 Print 0.10.24** (CAD-07 confidence, CAD-08 print prep, `GET`/`HEAD` scan summary and
 sorted CSV/JSON/Markdown job exports), **Shopping (`purchasing`) 1.6.5** (price watches, monthly budget vs. tracked handoffs,
 price-watch summary and List/Handoffs/Price-watch CSV, JSON and Markdown brief exports),
-**Embodied Swarm 0.20.23** (`GET`/`HEAD` task summary, deterministic sorting and
-CSV/JSON exports), **Social 1.7.14** (multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
+**Embodied Swarm 0.20.24** (`GET`/`HEAD` task summary, deterministic sorting and
+CSV/JSON/Markdown exports), **Social 1.7.14** (multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
 CSV/JSON/Markdown brief exports), **Travel 1.3.14** (fare-watch budget summary,
 watch and recent-search trip-type chips, Clear/`Escape` triage, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
 summary/CSV/JSON/Markdown exports), **Eats 1.5.14** (hand-off history filtering, repeat-spot
 summary, clickable time-window and top-spot chips, Clear/`Escape` triage, Settings remembered-notes category chips/exports and CSV/JSON/Markdown brief exports), **Movies &
 TV 1.1.16** (watchlist status toggles, summary/filter/sort, CSV/JSON/Markdown exports and
-monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.6**
+monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.7**
 (per-child top-channel explorer, summary strip, min-watch chips and
-child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.20** (shared
-servo catalog, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON exports), **Engineering shelf
+child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.21** (shared
+servo catalog, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON/Markdown exports), **Engineering shelf
 1.0.3** (fail-closed shelf authorization and caller-override/identity bounds hardening), **Design Studio 0.4.24**
 (project progress summary, Products filter toolbar and CSV/JSON exports),
 **Brand Graphics 1.4.10** (kinetic storyboard motion, render summary and CSV/JSON
@@ -144,14 +144,14 @@ source chips and CSV/JSON audit exports), **Career Coaching 0.2.1** (coach/seeke
 clickable chips, `GET`/`HEAD` summaries and formula-safe CSV/JSON/Markdown exports), **Job Apply 1.3.1** (readiness badges,
 missing-device recovery, `diagnostics.json` and pure-DOM zero-table Apply run-ledger
 summary with CSV/JSON/Markdown exports), **Futures Research
-1.2.2** (`GET`/`HEAD` overview filters, summary chips and CSV/JSON audit exports), **Kalshi 1.10.9**
-(`GET`/`HEAD` category edge breakdown, chips and markets/alerts CSV/JSON exports), **Spaces 0.11.1**
-(scan library chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Venture Plan 1.6.1** (Assumption
-Ledger triage filters, `GET`/`HEAD` summary and sorted CSV/JSON exports), **Pumpkin 1.4.8** (`GET`/`HEAD` saved-lines summary,
-filter and CSV/JSON exports), **AI Bake-Off 1.1.12** (portfolio metrics summary, lane
+1.2.3** (`GET`/`HEAD` overview filters, interactive status triage chips and CSV/JSON/Markdown audit exports), **Kalshi 1.10.10**
+(`GET`/`HEAD` category and alert summaries, triage chips, explicit bounded SQL `LIMIT` caps and markets/alerts CSV/JSON/Markdown exports), **Spaces 0.11.1**
+(scan library chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Venture Plan 1.6.2** (Assumption
+Ledger triage filters, `GET`/`HEAD` summary and sorted CSV/JSON/Markdown exports), **Pumpkin 1.4.9** (`GET`/`HEAD` saved-lines summary,
+filter and CSV/JSON/Markdown exports), **AI Bake-Off 1.1.12** (portfolio metrics summary, lane
 chips and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.10** (operator
-catalog chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.14** (account chips,
-`GET`/`HEAD` inventory summary and redacted CSV/JSON exports), **Person Model 1.2.11**
+catalog chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.15** (account chips,
+`GET`/`HEAD` inventory summary and redacted CSV/JSON/Markdown exports), **Person Model 1.2.12**
 (business-card chips, `GET`/`HEAD` summary and redacted CSV/JSON/Markdown exports),
 **Switchboard 0.7.12** (`GET`/`HEAD` Streams pipeline summary, chips and posts CSV/JSON/Markdown exports),
 **Intelligent Communication (`email-summarizer`) 1.9.3** (Inbox Mailbox Watches and
@@ -160,10 +160,10 @@ summaries, clickable triage chips, Brier calibration and CSV/JSON/Markdown expor
 (bye-week outlook, realised win rate grading, week ledger filters and `GET`/`HEAD` CSV/JSON/Markdown exports), **Capability
 Ideation 1.0.4** (owner-scoped discovery summary, status chips and CSV/JSON/Markdown exports),
 **Capability Ideator 1.1.14** (operator/`@app-admin` status chips and CSV/JSON/Markdown
-exports), **Circuit Lab 0.9.15** (bought-parts catalog, `GET`/`HEAD` design summary and
-design/parts CSV/JSON exports), **CAD Studio 0.5.25** (CAD-10 structural
+exports), **Circuit Lab 0.9.16** (bought-parts catalog, `GET`/`HEAD` design summary and
+design/parts CSV/JSON/Markdown exports), **CAD Studio 0.5.25** (CAD-10 structural
 screening/release, `GET`/`HEAD` model summary and sorted model/feature CSV/JSON/Markdown exports), **Drone Relay
-0.5.11** (LinkTransport, ESP-NOW serial adapter, relay-plan summary, feasibility chips and CSV/JSON/Markdown brief
+0.5.12** (LinkTransport, ESP-NOW serial adapter, relay-plan summary, feasibility chips and CSV/JSON/Markdown brief
 exports), **Intelligent Operations 1.9.26** (investigations summary and RCA CSV/JSON/Markdown
 exports), **Intelligent Processing 1.1.5** (filtered queue summary and CSV/JSON/Markdown
 exports), **Hello Open Swarm (`hello-oshal`) 1.2.11** (`status.{json,csv,md}` attachment
