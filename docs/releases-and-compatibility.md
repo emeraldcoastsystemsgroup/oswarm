@@ -124,7 +124,7 @@ servo catalog, 35-header pre-read guards, bounded SQL reads, `home-summary` hard
 exports), **Little Monsters 1.10.7** (My Day assignment summary, filter toolbar, 29-header pre-read guards, bounded `LIMIT 500` assignment reads and
 CSV/JSON/Markdown exports), **Marketing Engine 0.6.20** (campaign portfolio summary, Stage filter, 18-header pre-read guards, bounded SQL reads and Scorecard/ROI
 CSV/JSON/Markdown exports), **Intelligent Trades 1.63.2** (AI Quant Desk plus owner-scoped
-watchlist summary, bounded 500-row reads, pre-read override guards, Clear/`Escape` triage and formula-safe CSV/JSON/Markdown exports), **Finance 1.9.7** & **Finance experience 1.1.1** (Plaid link, Update
+watchlist summary, bounded 500-row reads, pre-read override guards, Clear/`Escape` triage and formula-safe CSV/JSON/Markdown exports), **Finance 1.9.7** & **Finance experience 1.1.2** (Plaid link, Update
 Mode, reconciliation, 29-header pre-read guards, bounded SQL reads, recurring summary and cancel-savings CSV/JSON/Markdown exports, goals summary/CSV/JSON/Markdown exports and
 fail-closed experience readiness root), **Publishing Studio 0.5.23** (inline rich text editing, page/object-scoped
 edits, 29-header pre-read guards, bounded SQL reads, creative-suite desktop skin and `GET`/`HEAD` catalog summary/CSV/JSON/Markdown exports), **Creative Studio 1.5.9** (pre-render scene
@@ -139,9 +139,9 @@ version summary, clickable status chips, Clear/`Escape` triage, 29-header pre-re
 Master (`dnd`) 0.23.2** (pure-DOM My Characters class chips, search, 18-header guards, bounded SQL caps and roster summary/CSV/JSON/Markdown exports), **Game
 Show 0.14.3** (Hall of Fame show chips, Clear/`Escape` triage, 29-header pre-read guards, bounded SQL reads, `home-summary` hardening, per-show summary and standings CSV/JSON/Markdown
 exports), **Drone Ops (`drone`) 1.4.10** (42-header pre-read guards, PEM scrubbing, corridor/formation draft handoffs, `GET`/`HEAD`
-mission analytics and CSV/JSON/Markdown exports), **Print Ingest 0.5.7** (Print Inbox summary,
+mission analytics and CSV/JSON/Markdown exports), **Print Ingest 0.5.8** (30-header pre-read guards, PEM scrubbing, Print Inbox summary,
 source chips and CSV/JSON audit exports), **Career Coaching 0.2.2** (coach/seeker
-clickable chips, 35-header pre-read guards, bounded SQL reads, `GET`/`HEAD` summaries and formula-safe CSV/JSON/Markdown exports), **Job Apply 1.3.1** (readiness badges,
+clickable chips, 35-header pre-read guards, bounded SQL reads, `GET`/`HEAD` summaries and formula-safe CSV/JSON/Markdown exports), **Job Apply 1.3.2** (47-header pre-read guards, readiness badges,
 missing-device recovery, `diagnostics.json` and pure-DOM zero-table Apply run-ledger
 summary with CSV/JSON/Markdown exports), **Futures Research
 1.2.4** (30-header pre-read guards, `GET`/`HEAD` overview filters, interactive status triage chips and CSV/JSON/Markdown audit exports), **Kalshi 1.10.11**
@@ -170,9 +170,9 @@ exports), **Hello Open Swarm (`hello-oshal`) 1.2.12** (36-header pre-read guards
 downloads and DOM-only diagnostics), **Intelligent Career group
 (`intelligent-career`) 1.1.17** (Interviews tile, ADR-141 zero-code/authz cap guards and Test Lab parity),
 **Intelligent Sports 1.0.7** (ADR-141 zero-code/authz cap guards and Chromium ribbon E2E), **Marketing
-Suite 1.1.7** (explicit default view, ADR-141 zero-code/authz cap guards and Chromium ribbon E2E), **Home (`home-experience`) 1.0.9**, **Business experience
-1.0.8**, **Classroom experience 1.0.9**, **Commons (`commons-experience`) 1.1.10**,
-**Jarvis (`jarvis-experience`) 1.1.9**, **Orbit (`orbit-experience`) 1.1.10** &
+Suite 1.1.8** (explicit default view, ADR-141 member contract invariants and Chromium browser hardening E2E), **Home (`home-experience`) 1.0.9**, **Business experience
+1.0.8**, **Classroom experience 1.0.9**, **Commons (`commons-experience`) 1.1.11**,
+**Jarvis (`jarvis-experience`) 1.1.9**, **Orbit (`orbit-experience`) 1.1.11** &
 **Studio (`studio-experience`) 1.1.10** (fail-closed experience authorization and
 `GET`/`HEAD /` readiness roots, `nosniff`, `private, no-store`, RFC-9110 `405` parity, `<= 256` member binding
 closure, skip-link accessibility and `>= 44px` phone controls),
