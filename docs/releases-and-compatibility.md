@@ -60,9 +60,9 @@ read-only Employee Self-Service, and Annual Employer Tax Reconciliation with For
 (`presentations`) 2.20.30** (full-screen Slide Presenter Mode with speaker notes,
 next-slide preview, timer, 66 Excel workbook formula functions including `XLOOKUP`, `VLOOKUP`,
 `INDEX`/`MATCH`, `SUMIFS`/`AVERAGEIFS`/`SUMPRODUCT` and `NETWORKDAYS`, round-trip Markdown `.md` Word
-document import/export, and formula-safe RFC 4180 CSV/TSV workbook import/export), **PDF Workbench 0.4.12** (drag-and-drop and touch Page
+document import/export, and formula-safe RFC 4180 CSV/TSV workbook import/export), **PDF Workbench 0.4.13** (drag-and-drop and touch Page
 Organization, CCW/CW 90° rotation, positional source-page insertion, full-document
-interactive text search, annotations summary and native annotations CSV/JSON exports),
+interactive text search, annotations summary, Clear/`Escape` triage and native annotations CSV/JSON/Markdown exports),
 **Calendar Preparation 1.7.2** (RFC 5545 `.ics`, CSV,
 JSON and Markdown agenda exports, owner-scoped schedule summary, interactive source
 chips, skip-link navigation, conflict detection
@@ -74,16 +74,16 @@ message/channel/voices CSV, JSON and Markdown brief exports), **Life 1.1.2**
 (Life Desk Overview launcher, clickable readiness chips and CSV/JSON/Markdown directory
 exports), **Spotify 1.2.2** (pure-DOM explicit/taste chips, Clear/`Escape` triage, taste profile editor,
 library summary and playlists/Top Tracks/offline Taste Notes CSV, JSON and Markdown brief exports),
-**Get a Ride (`rides`) 1.6.2** (Trips history search/filter, 1-tap frequent
-destination and ride-type chips, `Escape` triage reset, fare-estimate and destinations summaries, and Trips/Destinations CSV, JSON and Markdown brief
+**Get a Ride (`rides`) 1.6.3** (Trips history search/filter, 1-tap frequent
+destination and ride-type chips, `Escape`/Clear triage reset, fare-estimate and destinations summaries, 26-header pre-read guards, and Trips/Destinations CSV, JSON and Markdown brief
 exports), **Intelligent Career (`career-hunter`) 1.102.0** (details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
 against large-store timeouts, assisted-run and mail-check reliability, active engine run
 surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
 triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
 (in-place title/caption text styling, full `.srt` SubRip caption import/export and
 project catalog summary with JSON/Markdown brief exports),
-**Motion Studio 0.4.25** (six dedicated EffectCraft on-screen control areas,
-composition catalog summary, quick sort chips and CSV/JSON/Markdown brief exports), **Portrait Studio 1.18.2**
+**Motion Studio 0.4.26** (six dedicated EffectCraft on-screen control areas,
+composition catalog summary, quick sort chips, `Escape`/Clear reset and CSV/JSON/Markdown brief exports), **Portrait Studio 1.18.2**
 (gallery search/mode/status/sort filters, clickable chips, per-mode `GET`/`HEAD` summary
 and formula-safe CSV/JSON exports), **Scene Studio 0.5.2** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
 portfolio catalog summary, pure-DOM kind chips, Clear/`Escape` triage and native CSV/JSON/Markdown brief
@@ -111,16 +111,16 @@ price-watch summary and List/Handoffs/Price-watch CSV, JSON and Markdown brief e
 CSV/JSON/Markdown exports), **Social 1.7.14** (multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
 CSV/JSON/Markdown brief exports), **Travel 1.3.14** (fare-watch budget summary,
 watch and recent-search trip-type chips, Clear/`Escape` triage, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
-summary/CSV/JSON/Markdown exports), **Eats 1.5.14** (hand-off history filtering, repeat-spot
-summary, clickable time-window and top-spot chips, Clear/`Escape` triage, Settings remembered-notes category chips/exports and CSV/JSON/Markdown brief exports), **Movies &
+summary/CSV/JSON/Markdown exports), **Eats 1.5.15** (hand-off history filtering, repeat-spot
+summary, clickable time-window and top-spot chips, Clear/`Escape` triage, 26-header pre-read guards, Settings remembered-notes category chips/exports and CSV/JSON/Markdown brief exports), **Movies &
 TV 1.1.16** (watchlist status toggles, summary/filter/sort, CSV/JSON/Markdown exports and
 monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.7**
 (per-child top-channel explorer, summary strip, min-watch chips and
 child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.21** (shared
 servo catalog, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON/Markdown exports), **Engineering shelf
-1.0.3** (fail-closed shelf authorization and caller-override/identity bounds hardening), **Design Studio 0.4.24**
-(project progress summary, Products filter toolbar and CSV/JSON exports),
-**Brand Graphics 1.4.10** (kinetic storyboard motion, render summary and CSV/JSON
+1.0.3** (fail-closed shelf authorization and caller-override/identity bounds hardening), **Design Studio 0.4.25**
+(project progress summary, Products filter toolbar and CSV/JSON/Markdown exports),
+**Brand Graphics 1.4.11** (kinetic storyboard motion, render summary and CSV/JSON/Markdown
 exports), **Little Monsters 1.10.6** (My Day assignment summary, filter toolbar and
 CSV/JSON/Markdown exports), **Marketing Engine 0.6.19** (campaign portfolio summary, Stage filter and Scorecard
 CSV/JSON/Markdown exports), **Intelligent Trades 1.63.1** (AI Quant Desk plus owner-scoped
