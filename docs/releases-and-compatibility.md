@@ -3,7 +3,7 @@
 oswarm has separate server, application and computer-companion releases. This
 page identifies their roles, the published installer defaults observed on
 **November 30, 2026**, and newer published companion and shipped application
-milestones as of **December 19, 2026**. Read the
+milestones as of **December 20, 2026**. Read the
 [actual release validation](release-validation-2026-11-30.md) for the isolated
 installer, native-example and published Orbit protocol results. The linked
 installer locks and release notes remain the authorities for the version you
@@ -68,15 +68,15 @@ JSON and Markdown agenda exports, owner-scoped schedule summary, interactive sou
 chips, skip-link navigation, conflict detection
 and free/busy open-slot finder), **Smart Home 1.9.9** (pure-DOM category/room filters, Clear/`Escape` resets,
 per-person inventory summary, CSV/diagnostics JSON/inventory Markdown/Operations Guide Markdown exports
-and note removal), **Feeds 1.3.2** (interactive channel/mood/keyword triage,
-channel and top-voices summaries, clickable pure-DOM Top voices filters and
-message/channel/voices CSV and JSON exports), **Life 1.1.2**
+and note removal), **Feeds 1.3.3** (interactive channel/mood/keyword triage,
+channel and top-voices summaries, pure-DOM SVG timeline and clickable Top voices filters, `Escape`/Clear reset and
+message/channel/voices CSV, JSON and Markdown brief exports), **Life 1.1.2**
 (Life Desk Overview launcher, clickable readiness chips and CSV/JSON/Markdown directory
 exports), **Spotify 1.2.2** (pure-DOM explicit/taste chips, Clear/`Escape` triage, taste profile editor,
 library summary and playlists/Top Tracks/offline Taste Notes CSV, JSON and Markdown brief exports),
 **Get a Ride (`rides`) 1.6.2** (Trips history search/filter, 1-tap frequent
 destination and ride-type chips, `Escape` triage reset, fare-estimate and destinations summaries, and Trips/Destinations CSV, JSON and Markdown brief
-exports), **Intelligent Career (`career-hunter`) 1.99.0** (deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
+exports), **Intelligent Career (`career-hunter`) 1.102.0** (details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
 against large-store timeouts, assisted-run and mail-check reliability, active engine run
 surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
 triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
@@ -131,9 +131,9 @@ edits, creative-suite desktop skin and `GET`/`HEAD` catalog summary/CSV/JSON exp
 review, voice/captions/music/language controls, Video Studio project handoff and
 source-projects summary with CSV/JSON/Markdown storyboard exports),
 **Phone & Device Control 1.21.2** (`GET`/`HEAD` fleet summary chips, device status
-filter and owner-scoped CSV/JSON/Markdown exports), **World Intelligence 1.5.2** (By source search/rating filters, Entity graph
-co-mention filters, tracked subjects summary and sentiment/neighbors/subjects CSV and
-JSON exports), **Games 1.1.6**
+filter and owner-scoped CSV/JSON/Markdown exports), **World Intelligence 1.5.3** (By source search/rating filters, Entity graph
+co-mention filters, tracked subjects summary, pure-DOM `Escape`/Clear resets and sentiment/neighbors/subjects CSV,
+JSON and Markdown brief exports), **Games 1.1.6**
 (Games Hub launcher with summary chips, filter deep-links, live Markdown brief preview and catalog JSON/CSV/Markdown helpers), **LoRA Studio 1.10.19** (compact desktop skin, model
 version summary, clickable status chips, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Dungeon
 Master (`dnd`) 0.23.1** (pure-DOM My Characters class chips, search and roster summary/CSV/JSON/Markdown exports), **Game
