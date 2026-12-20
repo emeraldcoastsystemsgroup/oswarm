@@ -37,6 +37,8 @@ Declared server capabilities: `app-dependencies`, `application-authorization`, `
 
 The authorization catalog declares `sources` (own), `legacy` (own). Inspect its permission and binding tables for the exact scope of a read, change, export or execution.
 
+**Newer server shipments queued for the next public catalog cut (through `1.4.10`):** kinetic slide-up card entrances, stepped storyboard progress accent bar and single-scene opening/closing callout motion in the local FFmpeg renderer (`1.4.9`), plus owner-scoped render summary (`GET`/`HEAD /api/brand-graphics/render-summary`), formula-safe CSV and credential-free JSON exports (`/api/brand-graphics/render-export?format=csv|json`), and a pure-DOM Recorded work filter/export toolbar (`1.4.10`). These releases are not yet in the December 17 `38f5f025` snapshot pinned above; see [repositories and compatibility](../../releases-and-compatibility.md).
+
 The package declares 2 migration files; review [its manifest](https://github.com/emeraldcoastsystemsgroup/oswarm-apps/blob/38f5f0251180da1bc98f5ece3fa12043e931c40e/brand-graphics/oshal-app.yaml) and migration files for saved records. Declared SQL tables include `brand_source_projects`, `brand_source_revisions`, `brand_source_assets`, `brand_source_chunks`, `brand_source_references`, `brand_source_requests`. It also declares lasting file storage.
 
 Use the app's supported export/delete controls for your records. Before uninstalling, read App Loader's dependency and data impact. Deactivation, uninstall with retained data, destructive data removal and deleting a connected provider's copy are separate operations. Back up work that matters; do not assume uninstall erases remote records.
