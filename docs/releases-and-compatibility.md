@@ -47,11 +47,11 @@ native runtime's application contracts.
 For example, the installer's catalog contains Scene Studio **0.4.4**;
 the December 17 snapshot contains **0.4.13**. Shipped application versions on
 active servers also move ahead of the public catalog snapshot between snapshot
-cuts—including **Create 1.20.36** (`29/29 = 100%` Create tool parity: Spot Heal/Clone
+cuts—including **Create 1.20.37** (`29/29 = 100%` Create tool parity: Spot Heal/Clone
 Stamp retouching, Skew/Perspective/Warp transforms, one-action background removal,
 selections as a tool, PDF 1.4/PSD/WebP exports, custom fonts, touch pinch-zoom/pan,
 approval-held generative region editing and canvas expansion, curated CC0 1.0 stock
-images with attribution, and consent-gated visual readability inspection),
+images with attribution, consent-gated visual readability inspection, and project catalog summary with CSV/JSON/Markdown exports),
 **Payroll 2.4.36** (`51/51` all 50 US states + DC withholding and quarterly returns,
 415 verified 2026 local/transit/OPT/LST/SDI/PFML jurisdictions across CO, DE, IN, MD,
 MI, MO, NY, OR, OH, PA, KY and AL, statutory garnishment waterfall preview, isolated
@@ -72,8 +72,8 @@ and note removal), **Feeds 1.3.2** (interactive channel/mood/keyword triage,
 channel and top-voices summaries, clickable pure-DOM Top voices filters and
 message/channel/voices CSV and JSON exports), **Life 1.1.2**
 (Life Desk Overview launcher, clickable readiness chips and CSV/JSON/Markdown directory
-exports), **Spotify 1.2.1** (live playlist and taste filters, taste profile editor,
-library summary and playlists/Top Tracks/offline Taste Notes CSV and JSON exports),
+exports), **Spotify 1.2.2** (pure-DOM explicit/taste chips, Clear/`Escape` triage, taste profile editor,
+library summary and playlists/Top Tracks/offline Taste Notes CSV, JSON and Markdown brief exports),
 **Get a Ride (`rides`) 1.6.2** (Trips history search/filter, 1-tap frequent
 destination and ride-type chips, `Escape` triage reset, fare-estimate and destinations summaries, and Trips/Destinations CSV, JSON and Markdown brief
 exports), **Intelligent Career (`career-hunter`) 1.94.0** (detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
@@ -99,8 +99,8 @@ Workspace (`workspace`) 1.0.4** (Switchboard Calendar in My Day, Career stories 
 step and pure-DOM readiness chips), **Daily Trade Recap 1.3.14** (owner-scoped recap
 journal summary, pure-DOM status chips and CSV/JSON/Markdown brief exports), **Vids
 Studio 1.6.16** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triage, deterministic sorting and CSV/JSON/Markdown brief export toolbar), **Calling Assistant
-0.1.18** (Call reports summary, redacted JSON and CSV export toolbar), **Payments
-1.1.9** (Recent payments ledger summary, clickable mode pills and redacted CSV/JSON
+0.1.19** (Call reports summary, status chips, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Payments
+1.1.10** (Recent payments ledger summary, clickable mode pills, Clear/`Escape` triage and redacted CSV/JSON/Markdown
 exports), **Sat Ops 1.3.3** (SGP4 pass schedule CSV/`.ics` and orbit catalog
 `GET`/`HEAD` summary/CSV/JSON exports), **Ocean Lab 1.4.4** (Harvest Console, Blade Studio BEMT,
 measured-mass displacement check, Explorer medium chips and vehicle/run portfolio CSV/JSON exports), **Aero Lab 1.4.14** (real-chain certification and physical build-evidence gate, owner-scoped vehicle portfolio and parts/BOM summaries, pure-DOM parts triage chips and formula-safe CSV/JSON/Markdown exports), **Scan to
@@ -108,7 +108,7 @@ Print 0.10.23** (CAD-07 confidence, CAD-08 print prep, `GET`/`HEAD` scan summary
 sorted CSV/JSON job exports), **Shopping (`purchasing`) 1.6.4** (price watches, monthly budget vs. tracked handoffs,
 price-watch summary and List/Handoffs/Price-watch CSV and JSON exports),
 **Embodied Swarm 0.20.23** (`GET`/`HEAD` task summary, deterministic sorting and
-CSV/JSON exports), **Social 1.7.13** (multi-platform scheduling queue, saved-drafts summary, network chips and
+CSV/JSON exports), **Social 1.7.14** (multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
 CSV/JSON/Markdown brief exports), **Travel 1.3.14** (fare-watch budget summary,
 watch and recent-search trip-type chips, Clear/`Escape` triage, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
 summary/CSV/JSON/Markdown exports), **Eats 1.5.14** (hand-off history filtering, repeat-spot
@@ -134,10 +134,10 @@ source-projects summary with CSV/JSON/Markdown storyboard exports),
 filter and owner-scoped CSV/JSON exports), **World Intelligence 1.5.2** (By source search/rating filters, Entity graph
 co-mention filters, tracked subjects summary and sentiment/neighbors/subjects CSV and
 JSON exports), **Games 1.1.5**
-(Games Hub launcher with summary chips, filter deep-links and catalog JSON/CSV helpers), **LoRA Studio 1.10.18** (compact desktop skin, model
-version summary, clickable status chips and redacted CSV/JSON exports), **Dungeon
+(Games Hub launcher with summary chips, filter deep-links and catalog JSON/CSV helpers), **LoRA Studio 1.10.19** (compact desktop skin, model
+version summary, clickable status chips, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Dungeon
 Master (`dnd`) 0.23.1** (pure-DOM My Characters class chips, search and roster summary/CSV/JSON/Markdown exports), **Game
-Show 0.14.1** (Hall of Fame show chips, per-show summary and standings CSV/JSON
+Show 0.14.2** (Hall of Fame show chips, Clear/`Escape` triage, per-show summary and standings CSV/JSON/Markdown
 exports), **Drone Ops (`drone`) 1.4.8** (corridor/formation draft handoffs, `GET`/`HEAD`
 mission analytics and CSV/JSON exports), **Print Ingest 0.5.7** (Print Inbox summary,
 source chips and CSV/JSON audit exports), **Career Coaching 0.2.1** (coach/seeker
@@ -183,8 +183,7 @@ the five December 19 packages now published in the 94-package `oswarm-apps` `10e
 (**Business Advocate 1.1.2** with portfolio summary and charter/workspace CSV/JSON/Markdown
 exports, **Business Ledger 1.4.2** with Schedule C, Form 1099-NEC and AR aging
 CSV/JSON/Markdown exports and overdue chips, **Service Ops 1.0.2** with 1099 Contractors tab and redacted
-CSV/JSON/Markdown exports, **Service Ops Public Links 1.0.1** with strict token-route privacy
-and CSP hardening, and **Local Growth Engine 1.0.2** with traction summary, channel chips and
+CSV/JSON/Markdown exports, **Service Ops Public Links 1.0.2** with strict token-route privacy, CSP hardening and `GET`/`HEAD` HTML/JSON/CSV/Markdown downloads, and **Local Growth Engine 1.0.2** with traction summary, channel chips and
 CSV/JSON/Markdown exports), and kernel **Stream
 Master** ambient transcripts and review in Jarvis. Shipments merged after `b34023f56`
 track ahead of the `10e51287` `oswarm-apps` catalog cutover; the pinned per-package
