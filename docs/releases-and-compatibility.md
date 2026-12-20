@@ -104,7 +104,7 @@ Studio 1.6.17** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triag
 exports), **Sat Ops 1.3.4** (SGP4 pass schedule CSV/`.ics` and orbit catalog
 `GET`/`HEAD` summary/CSV/JSON/Markdown exports), **Ocean Lab 1.4.5** (Harvest Console, Blade Studio BEMT,
 measured-mass displacement check, Explorer medium chips and vehicle/run portfolio CSV/JSON/Markdown exports), **Aero Lab 1.4.14** (real-chain certification and physical build-evidence gate, owner-scoped vehicle portfolio and parts/BOM summaries, pure-DOM parts triage chips and formula-safe CSV/JSON/Markdown exports), **Scan to
-Print 0.10.24** (CAD-07 confidence, CAD-08 print prep, `GET`/`HEAD` scan summary and
+Print 0.10.25** (CAD-07 confidence, CAD-08 print prep, 29-header pre-read guards, bounded SQL reads, `GET`/`HEAD` scan summary and
 sorted CSV/JSON/Markdown job exports), **Shopping (`purchasing`) 1.6.6** (price watches, monthly budget vs. tracked handoffs,
 price-watch summary, full-toolbar `Escape` triage and List/Handoffs/Price-watch CSV, JSON and Markdown brief exports),
 **Embodied Swarm 0.20.24** (`GET`/`HEAD` task summary, deterministic sorting and
@@ -122,7 +122,7 @@ servo catalog, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON/Markdow
 (project progress summary, Products filter toolbar and CSV/JSON/Markdown exports),
 **Brand Graphics 1.4.11** (kinetic storyboard motion, render summary and CSV/JSON/Markdown
 exports), **Little Monsters 1.10.7** (My Day assignment summary, filter toolbar, 29-header pre-read guards, bounded `LIMIT 500` assignment reads and
-CSV/JSON/Markdown exports), **Marketing Engine 0.6.19** (campaign portfolio summary, Stage filter and Scorecard
+CSV/JSON/Markdown exports), **Marketing Engine 0.6.20** (campaign portfolio summary, Stage filter, 18-header pre-read guards, bounded SQL reads and Scorecard/ROI
 CSV/JSON/Markdown exports), **Intelligent Trades 1.63.1** (AI Quant Desk plus owner-scoped
 watchlist summary and formula-safe CSV/JSON exports), **Finance 1.9.6** & **Finance experience 1.1.1** (Plaid link, Update
 Mode, reconciliation, recurring summary and cancel-savings CSV/JSON exports, goals summary/CSV/JSON/Markdown exports and
@@ -153,10 +153,10 @@ chips and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.10*
 catalog chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.15** (account chips,
 `GET`/`HEAD` inventory summary and redacted CSV/JSON/Markdown exports), **Person Model 1.2.12**
 (business-card chips, `GET`/`HEAD` summary and redacted CSV/JSON/Markdown exports),
-**Switchboard 0.7.12** (`GET`/`HEAD` Streams pipeline summary, chips and posts CSV/JSON/Markdown exports),
+**Switchboard 0.7.13** (`GET`/`HEAD` Streams pipeline summary, 29-header pre-read guards, bounded SQL reads, chips and posts CSV/JSON/Markdown exports),
 **Intelligent Communication (`email-summarizer`) 1.9.3** (Inbox Mailbox Watches and
-`GET`/`HEAD` Social desk summary with chips and CSV/JSON/Markdown exports), **Sports Edge 0.12.12** (`GET`/`HEAD` watchlist/slate
-summaries, clickable triage chips, Brier calibration and CSV/JSON/Markdown exports), **Fantasy Football 0.5.3**
+`GET`/`HEAD` Social desk summary with chips and CSV/JSON/Markdown exports), **Sports Edge 0.12.13** (`GET`/`HEAD` watchlist/slate
+summaries, 25-header pre-read guards, bounded SQL reads, clickable triage chips, Brier calibration and CSV/JSON/Markdown exports), **Fantasy Football 0.5.3**
 (bye-week outlook, realised win rate grading, week ledger filters and `GET`/`HEAD` CSV/JSON/Markdown exports), **Capability
 Ideation 1.0.4** (owner-scoped discovery summary, status chips and CSV/JSON/Markdown exports),
 **Capability Ideator 1.1.14** (operator/`@app-admin` status chips and CSV/JSON/Markdown
