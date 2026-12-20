@@ -66,8 +66,8 @@ interactive text search, annotations summary and native annotations CSV/JSON exp
 **Calendar Preparation 1.7.2** (RFC 5545 `.ics`, CSV,
 JSON and Markdown agenda exports, owner-scoped schedule summary, interactive source
 chips, skip-link navigation, conflict detection
-and free/busy open-slot finder), **Smart Home 1.9.8** (category/room filters,
-per-person inventory summary, CSV/diagnostics JSON/Operations Guide Markdown exports
+and free/busy open-slot finder), **Smart Home 1.9.9** (pure-DOM category/room filters, Clear/`Escape` resets,
+per-person inventory summary, CSV/diagnostics JSON/inventory Markdown/Operations Guide Markdown exports
 and note removal), **Feeds 1.3.2** (interactive channel/mood/keyword triage,
 channel and top-voices summaries, clickable pure-DOM Top voices filters and
 message/channel/voices CSV and JSON exports), **Life 1.1.2**
@@ -109,9 +109,9 @@ sorted CSV/JSON job exports), **Shopping (`purchasing`) 1.6.4** (price watches, 
 price-watch summary and List/Handoffs/Price-watch CSV and JSON exports),
 **Embodied Swarm 0.20.23** (`GET`/`HEAD` task summary, deterministic sorting and
 CSV/JSON exports), **Social 1.7.13** (multi-platform scheduling queue, saved-drafts summary, network chips and
-CSV/JSON/Markdown brief exports), **Travel 1.3.13** (fare-watch budget summary,
-trip-type chips, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
-summary/CSV export), **Eats 1.5.13** (hand-off history filtering, repeat-spot
+CSV/JSON/Markdown brief exports), **Travel 1.3.14** (fare-watch budget summary,
+watch and recent-search trip-type chips, Clear/`Escape` triage, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
+summary/CSV/JSON/Markdown exports), **Eats 1.5.13** (hand-off history filtering, repeat-spot
 summary, clickable time-window chips and CSV/JSON/Markdown brief exports), **Movies &
 TV 1.1.15** (watchlist status toggles, summary/filter/sort, CSV/JSON exports and
 monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.6**
