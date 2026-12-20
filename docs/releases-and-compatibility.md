@@ -76,7 +76,7 @@ exports), **Spotify 1.2.3** (pure-DOM explicit/taste chips, Clear/`Escape` triag
 library summary and playlists/Top Tracks/offline Taste Notes CSV, JSON and Markdown brief exports),
 **Get a Ride (`rides`) 1.6.3** (Trips history search/filter, 1-tap frequent
 destination and ride-type chips, `Escape`/Clear triage reset, fare-estimate and destinations summaries, 26-header pre-read guards, and Trips/Destinations CSV, JSON and Markdown brief
-exports), **Intelligent Career (`career-hunter`) 1.103.0** (compact header, instant cached stage tabs, unified collapsible **Running jobs** bar and per-job résumé queue cancellation via `POST /regenerate/cancel-job`, details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
+exports), **Intelligent Career (`career-hunter`) 1.104.0** (full **Submit with Orbit** assisted-application execution, compact header, instant cached stage tabs, unified collapsible **Running jobs** bar and per-job résumé queue cancellation via `POST /regenerate/cancel-job`, details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
 against large-store timeouts, assisted-run and mail-check reliability, active engine run
 surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
 triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
@@ -121,7 +121,7 @@ servo catalog, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON/Markdow
 1.0.3** (fail-closed shelf authorization and caller-override/identity bounds hardening), **Design Studio 0.4.25**
 (project progress summary, Products filter toolbar and CSV/JSON/Markdown exports),
 **Brand Graphics 1.4.11** (kinetic storyboard motion, render summary and CSV/JSON/Markdown
-exports), **Little Monsters 1.10.6** (My Day assignment summary, filter toolbar and
+exports), **Little Monsters 1.10.7** (My Day assignment summary, filter toolbar, 29-header pre-read guards, bounded `LIMIT 500` assignment reads and
 CSV/JSON/Markdown exports), **Marketing Engine 0.6.19** (campaign portfolio summary, Stage filter and Scorecard
 CSV/JSON/Markdown exports), **Intelligent Trades 1.63.1** (AI Quant Desk plus owner-scoped
 watchlist summary and formula-safe CSV/JSON exports), **Finance 1.9.6** & **Finance experience 1.1.1** (Plaid link, Update
@@ -134,8 +134,8 @@ source-projects summary with CSV/JSON/Markdown storyboard exports),
 filter and owner-scoped CSV/JSON/Markdown exports), **World Intelligence 1.5.3** (By source search/rating filters, Entity graph
 co-mention filters, tracked subjects summary, pure-DOM `Escape`/Clear resets and sentiment/neighbors/subjects CSV,
 JSON and Markdown brief exports), **Games 1.1.6**
-(Games Hub launcher with summary chips, filter deep-links, live Markdown brief preview and catalog JSON/CSV/Markdown helpers), **LoRA Studio 1.10.19** (compact desktop skin, model
-version summary, clickable status chips, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Dungeon
+(Games Hub launcher with summary chips, filter deep-links, live Markdown brief preview and catalog JSON/CSV/Markdown helpers), **LoRA Studio 1.10.20** (compact desktop skin, model
+version summary, clickable status chips, Clear/`Escape` triage, 29-header pre-read guards, bounded SQL reads and redacted CSV/JSON/Markdown exports), **Dungeon
 Master (`dnd`) 0.23.1** (pure-DOM My Characters class chips, search and roster summary/CSV/JSON/Markdown exports), **Game
 Show 0.14.2** (Hall of Fame show chips, Clear/`Escape` triage, per-show summary and standings CSV/JSON/Markdown
 exports), **Drone Ops (`drone`) 1.4.9** (corridor/formation draft handoffs, `GET`/`HEAD`
