@@ -72,11 +72,11 @@ and note removal), **Feeds 1.3.3** (interactive channel/mood/keyword triage,
 channel and top-voices summaries, pure-DOM SVG timeline and clickable Top voices filters, `Escape`/Clear reset and
 message/channel/voices CSV, JSON and Markdown brief exports), **Life 1.1.2**
 (Life Desk Overview launcher, clickable readiness chips and CSV/JSON/Markdown directory
-exports), **Spotify 1.2.2** (pure-DOM explicit/taste chips, Clear/`Escape` triage, taste profile editor,
+exports), **Spotify 1.2.3** (pure-DOM explicit/taste chips, Clear/`Escape` triage, 26-header pre-read guards, taste profile editor,
 library summary and playlists/Top Tracks/offline Taste Notes CSV, JSON and Markdown brief exports),
 **Get a Ride (`rides`) 1.6.3** (Trips history search/filter, 1-tap frequent
 destination and ride-type chips, `Escape`/Clear triage reset, fare-estimate and destinations summaries, 26-header pre-read guards, and Trips/Destinations CSV, JSON and Markdown brief
-exports), **Intelligent Career (`career-hunter`) 1.102.0** (details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
+exports), **Intelligent Career (`career-hunter`) 1.103.0** (compact header, instant cached stage tabs, unified collapsible **Running jobs** bar and per-job résumé queue cancellation via `POST /regenerate/cancel-job`, details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
 against large-store timeouts, assisted-run and mail-check reliability, active engine run
 surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
 triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
@@ -90,30 +90,30 @@ portfolio catalog summary, pure-DOM kind chips, Clear/`Escape` triage and native
 exports), **Camera Ops 1.3.2** (Captures filter chips and export toolbar, Fleet Health summary
 strip, searchable Command history and native CSV/JSON/Markdown exports), **Audio Studio
 1.3.2** (Rendered masters vault, studio mastering summary, zero-`innerHTML` tracks, saved-session filter and
-authorized native mix-sheet/mixdowns/catalog CSV/JSON/Markdown exports), **Cloud 1.3.5** (billing
-accounts overview, clickable billing-status triage chips and `GET`/`HEAD` GCP projects summary/CSV/JSON/Markdown
-exports), **Storage 1.4.9** (DOM-only local files inspector card with quota bar, category filters, Clear/`Escape` resets and
-CSV/JSON/Markdown notes exports), **System 1.0.4** (System Hub launcher with
+authorized native mix-sheet/mixdowns/catalog CSV/JSON/Markdown exports), **Cloud 1.3.6** (billing
+accounts overview, clickable billing-status triage chips, `Escape` reset and `GET`/`HEAD` GCP projects summary/CSV/JSON/Markdown
+exports), **Storage 1.4.10** (DOM-only local files inspector card with quota bar, category filters, Clear/`Escape` resets and
+local/notes CSV/JSON/Markdown exports), **System 1.0.4** (System Hub launcher with
 infrastructure filters and summary across Identity Hub, Storage and Cloud), **Home
 Workspace (`workspace`) 1.0.4** (Switchboard Calendar in My Day, Career stories setup
 step and pure-DOM readiness chips), **Daily Trade Recap 1.3.14** (owner-scoped recap
 journal summary, pure-DOM status chips and CSV/JSON/Markdown brief exports), **Vids
 Studio 1.6.16** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triage, deterministic sorting and CSV/JSON/Markdown brief export toolbar), **Calling Assistant
 0.1.19** (Call reports summary, status chips, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Payments
-1.1.10** (Recent payments ledger summary, clickable mode pills, Clear/`Escape` triage and redacted CSV/JSON/Markdown
+1.1.11** (Recent payments ledger summary, clickable mode pills, full-toolbar `Escape`/Clear triage and redacted CSV/JSON/Markdown
 exports), **Sat Ops 1.3.4** (SGP4 pass schedule CSV/`.ics` and orbit catalog
 `GET`/`HEAD` summary/CSV/JSON/Markdown exports), **Ocean Lab 1.4.5** (Harvest Console, Blade Studio BEMT,
 measured-mass displacement check, Explorer medium chips and vehicle/run portfolio CSV/JSON/Markdown exports), **Aero Lab 1.4.14** (real-chain certification and physical build-evidence gate, owner-scoped vehicle portfolio and parts/BOM summaries, pure-DOM parts triage chips and formula-safe CSV/JSON/Markdown exports), **Scan to
 Print 0.10.24** (CAD-07 confidence, CAD-08 print prep, `GET`/`HEAD` scan summary and
-sorted CSV/JSON/Markdown job exports), **Shopping (`purchasing`) 1.6.5** (price watches, monthly budget vs. tracked handoffs,
-price-watch summary and List/Handoffs/Price-watch CSV, JSON and Markdown brief exports),
+sorted CSV/JSON/Markdown job exports), **Shopping (`purchasing`) 1.6.6** (price watches, monthly budget vs. tracked handoffs,
+price-watch summary, full-toolbar `Escape` triage and List/Handoffs/Price-watch CSV, JSON and Markdown brief exports),
 **Embodied Swarm 0.20.24** (`GET`/`HEAD` task summary, deterministic sorting and
 CSV/JSON/Markdown exports), **Social 1.7.14** (multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
 CSV/JSON/Markdown brief exports), **Travel 1.3.14** (fare-watch budget summary,
 watch and recent-search trip-type chips, Clear/`Escape` triage, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
 summary/CSV/JSON/Markdown exports), **Eats 1.5.15** (hand-off history filtering, repeat-spot
 summary, clickable time-window and top-spot chips, Clear/`Escape` triage, 26-header pre-read guards, Settings remembered-notes category chips/exports and CSV/JSON/Markdown brief exports), **Movies &
-TV 1.1.16** (watchlist status toggles, summary/filter/sort, CSV/JSON/Markdown exports and
+TV 1.1.17** (watchlist status toggles, summary/filter/sort, bounded SQL reads, 29-header pre-read guards, CSV/JSON/Markdown exports and
 monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.7**
 (per-child top-channel explorer, summary strip, min-watch chips and
 child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.21** (shared
