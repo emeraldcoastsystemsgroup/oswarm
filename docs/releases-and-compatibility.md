@@ -101,7 +101,7 @@ journal summary, pure-DOM status chips and CSV/JSON/Markdown brief exports), **V
 Studio 1.6.17** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triage, 29-header pre-read guards, redacted exports, deterministic sorting and CSV/JSON/Markdown brief export toolbar), **Calling Assistant
 0.1.20** (Call reports summary, status chips, 19-header pre-read guards, bounded SQL reads, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Payments
 1.1.11** (Recent payments ledger summary, clickable mode pills, full-toolbar `Escape`/Clear triage and redacted CSV/JSON/Markdown
-exports), **Sat Ops 1.3.4** (SGP4 pass schedule CSV/`.ics` and orbit catalog
+exports), **Sat Ops 1.3.5** (42-header pre-read guards, SGP4 pass schedule CSV/`.ics` and orbit catalog
 `GET`/`HEAD` summary/CSV/JSON/Markdown exports), **Ocean Lab 1.4.6** (29-header pre-read guards, bounded SQL `LIMIT` caps, Harvest Console, Blade Studio BEMT,
 measured-mass displacement check, Explorer medium chips and vehicle/run portfolio CSV/JSON/Markdown exports), **Aero Lab 1.4.15** (real-chain certification and physical build-evidence gate, 29-header pre-read guards, bounded SQL reads, `home-summary` hardening, owner-scoped vehicle portfolio and parts/BOM summaries, pure-DOM parts triage chips and formula-safe CSV/JSON/Markdown exports), **Scan to
 Print 0.10.25** (CAD-07 confidence, CAD-08 print prep, 29-header pre-read guards, bounded SQL reads, `GET`/`HEAD` scan summary and
@@ -151,8 +151,8 @@ Ledger triage filters, 30-header pre-read guards, bounded SQL reads, `home-summa
 filter and CSV/JSON/Markdown exports), **AI Bake-Off 1.1.13** (portfolio metrics summary, lane
 chips, 19-header pre-read guards, bounded SQL reads and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.11** (operator
 catalog chips, 29-header pre-read guards, RFC-9110 `405`, Clear/`Escape` reset, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.16** (account chips,
-32-header pre-read guards, bounded SQL reads, `GET`/`HEAD` inventory summary and redacted CSV/JSON/Markdown exports), **Person Model 1.2.12**
-(business-card chips, `GET`/`HEAD` summary and redacted CSV/JSON/Markdown exports),
+32-header pre-read guards, bounded SQL reads, `GET`/`HEAD` inventory summary and redacted CSV/JSON/Markdown exports), **Person Model 1.2.13**
+(36-header pre-read guards, business-card chips, `GET`/`HEAD` summary and redacted CSV/JSON/Markdown exports),
 **Switchboard 0.7.13** (`GET`/`HEAD` Streams pipeline summary, 29-header pre-read guards, bounded SQL reads, chips and posts CSV/JSON/Markdown exports),
 **Intelligent Communication (`email-summarizer`) 1.9.4** (Inbox Mailbox Watches with 31-header pre-read guards, bounded SQL reads and `hits.{csv,json,md}` exports plus
 `GET`/`HEAD` Social desk summary with chips and CSV/JSON/Markdown exports), **Sports Edge 0.12.13** (`GET`/`HEAD` watchlist/slate
@@ -164,15 +164,15 @@ exports), **Circuit Lab 0.9.17** (bought-parts catalog, 30-header pre-read guard
 design/parts CSV/JSON/Markdown exports), **CAD Studio 0.5.26** (CAD-10 structural
 screening/release, 29-header pre-read guards, bounded SQL reads, `GET`/`HEAD` model summary and sorted model/feature CSV/JSON/Markdown exports), **Drone Relay
 0.5.13** (29-header pre-read guards, SQL `LIMIT 500`, LinkTransport, ESP-NOW serial adapter, relay-plan summary, feasibility chips and CSV/JSON/Markdown brief
-exports), **Intelligent Operations 1.9.26** (investigations summary and RCA CSV/JSON/Markdown
-exports), **Intelligent Processing 1.1.5** (filtered queue summary and CSV/JSON/Markdown
+exports), **Intelligent Operations 1.9.27** (30-header pre-read guards, bounded SQL caps, investigations summary and RCA CSV/JSON/Markdown
+exports), **Intelligent Processing 1.1.6** (30-header pre-read guards, filtered queue summary and CSV/JSON/Markdown
 exports), **Hello Open Swarm (`hello-oshal`) 1.2.12** (36-header pre-read guards, `status.{json,csv,md}` attachment
 downloads and DOM-only diagnostics), **Intelligent Career group
 (`intelligent-career`) 1.1.17** (Interviews tile, ADR-141 zero-code/authz cap guards and Test Lab parity),
 **Intelligent Sports 1.0.7** (ADR-141 zero-code/authz cap guards and Chromium ribbon E2E), **Marketing
-Suite 1.1.8** (explicit default view, ADR-141 member contract invariants and Chromium browser hardening E2E), **Home (`home-experience`) 1.0.9**, **Business experience
-1.0.8**, **Classroom experience 1.0.9**, **Commons (`commons-experience`) 1.1.11**,
-**Jarvis (`jarvis-experience`) 1.1.9**, **Orbit (`orbit-experience`) 1.1.11** &
+Suite 1.1.8** (explicit default view, ADR-141 member contract invariants and Chromium browser hardening E2E), **Home (`home-experience`) 1.0.10**, **Business experience
+1.0.9**, **Classroom experience 1.0.10**, **Commons (`commons-experience`) 1.1.11**,
+**Jarvis (`jarvis-experience`) 1.1.10**, **Orbit (`orbit-experience`) 1.1.11** &
 **Studio (`studio-experience`) 1.1.10** (fail-closed experience authorization and
 `GET`/`HEAD /` readiness roots, `nosniff`, `private, no-store`, RFC-9110 `405` parity, `<= 256` member binding
 closure, skip-link accessibility and `>= 44px` phone controls),
