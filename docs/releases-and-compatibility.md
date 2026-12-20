@@ -85,8 +85,8 @@ project catalog summary with JSON/Markdown brief exports),
 **Motion Studio 0.4.26** (six dedicated EffectCraft on-screen control areas,
 composition catalog summary, quick sort chips, `Escape`/Clear reset and CSV/JSON/Markdown brief exports), **Portrait Studio 1.18.2**
 (gallery search/mode/status/sort filters, clickable chips, per-mode `GET`/`HEAD` summary
-and formula-safe CSV/JSON exports), **Scene Studio 0.5.2** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
-portfolio catalog summary, pure-DOM kind chips, Clear/`Escape` triage and native CSV/JSON/Markdown brief
+and formula-safe CSV/JSON exports), **Scene Studio 0.5.3** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
+portfolio catalog summary, pure-DOM kind chips, 29-header pre-read guards, bounded SQL reads, redacted exports, Clear/`Escape` triage and native CSV/JSON/Markdown brief
 exports), **Camera Ops 1.3.2** (Captures filter chips and export toolbar, Fleet Health summary
 strip, searchable Command history and native CSV/JSON/Markdown exports), **Audio Studio
 1.3.2** (Rendered masters vault, studio mastering summary, zero-`innerHTML` tracks, saved-session filter and
@@ -148,21 +148,21 @@ summary with CSV/JSON/Markdown exports), **Futures Research
 (`GET`/`HEAD` category and alert summaries, triage chips, explicit bounded SQL `LIMIT` caps and markets/alerts CSV/JSON/Markdown exports), **Spaces 0.11.1**
 (scan library chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Venture Plan 1.6.2** (Assumption
 Ledger triage filters, `GET`/`HEAD` summary and sorted CSV/JSON/Markdown exports), **Pumpkin 1.4.9** (`GET`/`HEAD` saved-lines summary,
-filter and CSV/JSON/Markdown exports), **AI Bake-Off 1.1.12** (portfolio metrics summary, lane
-chips and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.10** (operator
+filter and CSV/JSON/Markdown exports), **AI Bake-Off 1.1.13** (portfolio metrics summary, lane
+chips, 19-header pre-read guards, bounded SQL reads and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.10** (operator
 catalog chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.15** (account chips,
 `GET`/`HEAD` inventory summary and redacted CSV/JSON/Markdown exports), **Person Model 1.2.12**
 (business-card chips, `GET`/`HEAD` summary and redacted CSV/JSON/Markdown exports),
 **Switchboard 0.7.13** (`GET`/`HEAD` Streams pipeline summary, 29-header pre-read guards, bounded SQL reads, chips and posts CSV/JSON/Markdown exports),
 **Intelligent Communication (`email-summarizer`) 1.9.3** (Inbox Mailbox Watches and
 `GET`/`HEAD` Social desk summary with chips and CSV/JSON/Markdown exports), **Sports Edge 0.12.13** (`GET`/`HEAD` watchlist/slate
-summaries, 25-header pre-read guards, bounded SQL reads, clickable triage chips, Brier calibration and CSV/JSON/Markdown exports), **Fantasy Football 0.5.3**
-(bye-week outlook, realised win rate grading, week ledger filters and `GET`/`HEAD` CSV/JSON/Markdown exports), **Capability
+summaries, 25-header pre-read guards, bounded SQL reads, clickable triage chips, Brier calibration and CSV/JSON/Markdown exports), **Fantasy Football 0.5.4**
+(bye-week outlook, realised win rate grading, 19-header pre-read guards, bounded SQL reads, week ledger filters and `GET`/`HEAD` CSV/JSON/Markdown exports), **Capability
 Ideation 1.0.4** (owner-scoped discovery summary, status chips and CSV/JSON/Markdown exports),
 **Capability Ideator 1.1.14** (operator/`@app-admin` status chips and CSV/JSON/Markdown
 exports), **Circuit Lab 0.9.16** (bought-parts catalog, `GET`/`HEAD` design summary and
-design/parts CSV/JSON/Markdown exports), **CAD Studio 0.5.25** (CAD-10 structural
-screening/release, `GET`/`HEAD` model summary and sorted model/feature CSV/JSON/Markdown exports), **Drone Relay
+design/parts CSV/JSON/Markdown exports), **CAD Studio 0.5.26** (CAD-10 structural
+screening/release, 29-header pre-read guards, bounded SQL reads, `GET`/`HEAD` model summary and sorted model/feature CSV/JSON/Markdown exports), **Drone Relay
 0.5.12** (LinkTransport, ESP-NOW serial adapter, relay-plan summary, feasibility chips and CSV/JSON/Markdown brief
 exports), **Intelligent Operations 1.9.26** (investigations summary and RCA CSV/JSON/Markdown
 exports), **Intelligent Processing 1.1.5** (filtered queue summary and CSV/JSON/Markdown
