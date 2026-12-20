@@ -74,9 +74,9 @@ message/channel/voices CSV and JSON exports), **Life 1.1.2**
 (Life Desk Overview launcher, clickable readiness chips and CSV/JSON/Markdown directory
 exports), **Spotify 1.2.1** (live playlist and taste filters, taste profile editor,
 library summary and playlists/Top Tracks/offline Taste Notes CSV and JSON exports),
-**Get a Ride (`rides`) 1.6.1** (Trips history search/filter, 1-tap frequent
-destination chips, fare-estimate summary and Trips/Destinations CSV and JSON
-exports), **Intelligent Career (`career-hunter`) 1.91.6** (bounded concierge facts read
+**Get a Ride (`rides`) 1.6.2** (Trips history search/filter, 1-tap frequent
+destination and ride-type chips, `Escape` triage reset, fare-estimate and destinations summaries, and Trips/Destinations CSV, JSON and Markdown brief
+exports), **Intelligent Career (`career-hunter`) 1.94.0** (detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
 against large-store timeouts, assisted-run and mail-check reliability, active engine run
 surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
 triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
@@ -111,8 +111,8 @@ price-watch summary and List/Handoffs/Price-watch CSV and JSON exports),
 CSV/JSON exports), **Social 1.7.13** (multi-platform scheduling queue, saved-drafts summary, network chips and
 CSV/JSON/Markdown brief exports), **Travel 1.3.14** (fare-watch budget summary,
 watch and recent-search trip-type chips, Clear/`Escape` triage, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
-summary/CSV/JSON/Markdown exports), **Eats 1.5.13** (hand-off history filtering, repeat-spot
-summary, clickable time-window chips and CSV/JSON/Markdown brief exports), **Movies &
+summary/CSV/JSON/Markdown exports), **Eats 1.5.14** (hand-off history filtering, repeat-spot
+summary, clickable time-window and top-spot chips, Clear/`Escape` triage, Settings remembered-notes category chips/exports and CSV/JSON/Markdown brief exports), **Movies &
 TV 1.1.15** (watchlist status toggles, summary/filter/sort, CSV/JSON exports and
 monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.6**
 (per-child top-channel explorer, summary strip, min-watch chips and
