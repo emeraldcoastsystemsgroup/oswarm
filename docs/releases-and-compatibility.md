@@ -52,15 +52,15 @@ Stamp retouching, Skew/Perspective/Warp transforms, one-action background remova
 selections as a tool, PDF 1.4/PSD/WebP exports, custom fonts, touch pinch-zoom/pan,
 approval-held generative region editing and canvas expansion, curated CC0 1.0 stock
 images with attribution, consent-gated visual readability inspection, and project catalog summary with CSV/JSON/Markdown exports),
-**Payroll 2.4.36** (`51/51` all 50 US states + DC withholding and quarterly returns,
-415 verified 2026 local/transit/OPT/LST/SDI/PFML jurisdictions across CO, DE, IN, MD,
-MI, MO, NY, OR, OH, PA, KY and AL, statutory garnishment waterfall preview, isolated
+**Payroll 2.4.37** (`51/51` all 50 US states + DC withholding and quarterly returns,
+465 verified 2026 local/transit/OPT/LST/SDI/PFML jurisdictions across CO, DE, IN, MD,
+MI, MO, NY, WV, OR, OH, PA, KY and AL, statutory garnishment waterfall preview, isolated
 read-only Employee Self-Service, and Annual Employer Tax Reconciliation with Form
 941/W-3 CAWR tie-out, Form 940 FUTA + Schedule A and native CSV export), **AI Office
-(`presentations`) 2.20.29** (full-screen Slide Presenter Mode with speaker notes,
-next-slide preview, timer, 52 Excel workbook formula functions including `VLOOKUP`,
-`INDEX`/`MATCH`, `SUMIFS`/`COUNTIFS` and `TEXTJOIN`, round-trip Markdown `.md` Word
-document import/export, and RFC 4180 CSV workbook import/export), **PDF Workbench 0.4.12** (drag-and-drop and touch Page
+(`presentations`) 2.20.30** (full-screen Slide Presenter Mode with speaker notes,
+next-slide preview, timer, 66 Excel workbook formula functions including `XLOOKUP`, `VLOOKUP`,
+`INDEX`/`MATCH`, `SUMIFS`/`AVERAGEIFS`/`SUMPRODUCT` and `NETWORKDAYS`, round-trip Markdown `.md` Word
+document import/export, and formula-safe RFC 4180 CSV/TSV workbook import/export), **PDF Workbench 0.4.12** (drag-and-drop and touch Page
 Organization, CCW/CW 90° rotation, positional source-page insertion, full-document
 interactive text search, annotations summary and native annotations CSV/JSON exports),
 **Calendar Preparation 1.7.2** (RFC 5545 `.ics`, CSV,
@@ -76,7 +76,7 @@ exports), **Spotify 1.2.2** (pure-DOM explicit/taste chips, Clear/`Escape` triag
 library summary and playlists/Top Tracks/offline Taste Notes CSV, JSON and Markdown brief exports),
 **Get a Ride (`rides`) 1.6.2** (Trips history search/filter, 1-tap frequent
 destination and ride-type chips, `Escape` triage reset, fare-estimate and destinations summaries, and Trips/Destinations CSV, JSON and Markdown brief
-exports), **Intelligent Career (`career-hunter`) 1.94.0** (detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
+exports), **Intelligent Career (`career-hunter`) 1.98.0** (unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
 against large-store timeouts, assisted-run and mail-check reliability, active engine run
 surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
 triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
@@ -90,8 +90,8 @@ portfolio catalog summary, pure-DOM kind chips, Clear/`Escape` triage and native
 exports), **Camera Ops 1.3.2** (Captures filter chips and export toolbar, Fleet Health summary
 strip, searchable Command history and native CSV/JSON/Markdown exports), **Audio Studio
 1.3.2** (Rendered masters vault, studio mastering summary, zero-`innerHTML` tracks, saved-session filter and
-authorized native mix-sheet/mixdowns/catalog CSV/JSON/Markdown exports), **Cloud 1.3.4** (billing
-accounts overview, billing-account chips and `GET`/`HEAD` GCP projects summary/CSV/JSON
+authorized native mix-sheet/mixdowns/catalog CSV/JSON/Markdown exports), **Cloud 1.3.5** (billing
+accounts overview, clickable billing-status triage chips and `GET`/`HEAD` GCP projects summary/CSV/JSON/Markdown
 exports), **Storage 1.4.9** (DOM-only local files inspector card with quota bar, category filters, Clear/`Escape` resets and
 CSV/JSON/Markdown notes exports), **System 1.0.4** (System Hub launcher with
 infrastructure filters and summary across Identity Hub, Storage and Cloud), **Home
@@ -101,19 +101,19 @@ journal summary, pure-DOM status chips and CSV/JSON/Markdown brief exports), **V
 Studio 1.6.16** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triage, deterministic sorting and CSV/JSON/Markdown brief export toolbar), **Calling Assistant
 0.1.19** (Call reports summary, status chips, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Payments
 1.1.10** (Recent payments ledger summary, clickable mode pills, Clear/`Escape` triage and redacted CSV/JSON/Markdown
-exports), **Sat Ops 1.3.3** (SGP4 pass schedule CSV/`.ics` and orbit catalog
-`GET`/`HEAD` summary/CSV/JSON exports), **Ocean Lab 1.4.4** (Harvest Console, Blade Studio BEMT,
+exports), **Sat Ops 1.3.4** (SGP4 pass schedule CSV/`.ics` and orbit catalog
+`GET`/`HEAD` summary/CSV/JSON/Markdown exports), **Ocean Lab 1.4.4** (Harvest Console, Blade Studio BEMT,
 measured-mass displacement check, Explorer medium chips and vehicle/run portfolio CSV/JSON exports), **Aero Lab 1.4.14** (real-chain certification and physical build-evidence gate, owner-scoped vehicle portfolio and parts/BOM summaries, pure-DOM parts triage chips and formula-safe CSV/JSON/Markdown exports), **Scan to
-Print 0.10.23** (CAD-07 confidence, CAD-08 print prep, `GET`/`HEAD` scan summary and
-sorted CSV/JSON job exports), **Shopping (`purchasing`) 1.6.4** (price watches, monthly budget vs. tracked handoffs,
-price-watch summary and List/Handoffs/Price-watch CSV and JSON exports),
+Print 0.10.24** (CAD-07 confidence, CAD-08 print prep, `GET`/`HEAD` scan summary and
+sorted CSV/JSON/Markdown job exports), **Shopping (`purchasing`) 1.6.5** (price watches, monthly budget vs. tracked handoffs,
+price-watch summary and List/Handoffs/Price-watch CSV, JSON and Markdown brief exports),
 **Embodied Swarm 0.20.23** (`GET`/`HEAD` task summary, deterministic sorting and
 CSV/JSON exports), **Social 1.7.14** (multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
 CSV/JSON/Markdown brief exports), **Travel 1.3.14** (fare-watch budget summary,
 watch and recent-search trip-type chips, Clear/`Escape` triage, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
 summary/CSV/JSON/Markdown exports), **Eats 1.5.14** (hand-off history filtering, repeat-spot
 summary, clickable time-window and top-spot chips, Clear/`Escape` triage, Settings remembered-notes category chips/exports and CSV/JSON/Markdown brief exports), **Movies &
-TV 1.1.15** (watchlist status toggles, summary/filter/sort, CSV/JSON exports and
+TV 1.1.16** (watchlist status toggles, summary/filter/sort, CSV/JSON/Markdown exports and
 monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.6**
 (per-child top-channel explorer, summary strip, min-watch chips and
 child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.20** (shared
@@ -121,25 +121,25 @@ servo catalog, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON exports
 1.0.3** (fail-closed shelf authorization and caller-override/identity bounds hardening), **Design Studio 0.4.24**
 (project progress summary, Products filter toolbar and CSV/JSON exports),
 **Brand Graphics 1.4.10** (kinetic storyboard motion, render summary and CSV/JSON
-exports), **Little Monsters 1.10.5** (My Day assignment summary, filter toolbar and
-CSV export), **Marketing Engine 0.6.18** (campaign portfolio summary and Scorecard
-CSV/JSON exports), **Intelligent Trades 1.63.1** (AI Quant Desk plus owner-scoped
+exports), **Little Monsters 1.10.6** (My Day assignment summary, filter toolbar and
+CSV/JSON/Markdown exports), **Marketing Engine 0.6.19** (campaign portfolio summary, Stage filter and Scorecard
+CSV/JSON/Markdown exports), **Intelligent Trades 1.63.1** (AI Quant Desk plus owner-scoped
 watchlist summary and formula-safe CSV/JSON exports), **Finance 1.9.6** & **Finance experience 1.1.1** (Plaid link, Update
 Mode, reconciliation, recurring summary and cancel-savings CSV/JSON exports, goals summary/CSV/JSON/Markdown exports and
 fail-closed experience readiness root), **Publishing Studio 0.5.22** (inline rich text editing, page/object-scoped
 edits, creative-suite desktop skin and `GET`/`HEAD` catalog summary/CSV/JSON exports), **Creative Studio 1.5.8** (pre-render scene
 review, voice/captions/music/language controls, Video Studio project handoff and
 source-projects summary with CSV/JSON/Markdown storyboard exports),
-**Phone & Device Control 1.21.1** (`GET`/`HEAD` fleet summary chips, device status
-filter and owner-scoped CSV/JSON exports), **World Intelligence 1.5.2** (By source search/rating filters, Entity graph
+**Phone & Device Control 1.21.2** (`GET`/`HEAD` fleet summary chips, device status
+filter and owner-scoped CSV/JSON/Markdown exports), **World Intelligence 1.5.2** (By source search/rating filters, Entity graph
 co-mention filters, tracked subjects summary and sentiment/neighbors/subjects CSV and
-JSON exports), **Games 1.1.5**
-(Games Hub launcher with summary chips, filter deep-links and catalog JSON/CSV helpers), **LoRA Studio 1.10.19** (compact desktop skin, model
+JSON exports), **Games 1.1.6**
+(Games Hub launcher with summary chips, filter deep-links, live Markdown brief preview and catalog JSON/CSV/Markdown helpers), **LoRA Studio 1.10.19** (compact desktop skin, model
 version summary, clickable status chips, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Dungeon
 Master (`dnd`) 0.23.1** (pure-DOM My Characters class chips, search and roster summary/CSV/JSON/Markdown exports), **Game
 Show 0.14.2** (Hall of Fame show chips, Clear/`Escape` triage, per-show summary and standings CSV/JSON/Markdown
-exports), **Drone Ops (`drone`) 1.4.8** (corridor/formation draft handoffs, `GET`/`HEAD`
-mission analytics and CSV/JSON exports), **Print Ingest 0.5.7** (Print Inbox summary,
+exports), **Drone Ops (`drone`) 1.4.9** (corridor/formation draft handoffs, `GET`/`HEAD`
+mission analytics and CSV/JSON/Markdown exports), **Print Ingest 0.5.7** (Print Inbox summary,
 source chips and CSV/JSON audit exports), **Career Coaching 0.2.1** (coach/seeker
 clickable chips, `GET`/`HEAD` summaries and formula-safe CSV/JSON/Markdown exports), **Job Apply 1.3.1** (readiness badges,
 missing-device recovery, `diagnostics.json` and pure-DOM zero-table Apply run-ledger
@@ -153,21 +153,21 @@ chips and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.10*
 catalog chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.14** (account chips,
 `GET`/`HEAD` inventory summary and redacted CSV/JSON exports), **Person Model 1.2.11**
 (business-card chips, `GET`/`HEAD` summary and redacted CSV/JSON/Markdown exports),
-**Switchboard 0.7.11** (`GET`/`HEAD` Streams pipeline summary, chips and posts CSV/JSON exports),
-**Intelligent Communication (`email-summarizer`) 1.9.2** (Inbox Mailbox Watches and
-`GET`/`HEAD` Social desk summary with chips and CSV/JSON exports), **Sports Edge 0.12.11** (`GET`/`HEAD` watchlist/slate
-summaries, Brier calibration and CSV/JSON ledger exports), **Fantasy Football 0.5.2**
-(bye-week outlook, realised win rate grading, week ledger filters and `GET`/`HEAD` CSV/JSON exports), **Capability
+**Switchboard 0.7.12** (`GET`/`HEAD` Streams pipeline summary, chips and posts CSV/JSON/Markdown exports),
+**Intelligent Communication (`email-summarizer`) 1.9.3** (Inbox Mailbox Watches and
+`GET`/`HEAD` Social desk summary with chips and CSV/JSON/Markdown exports), **Sports Edge 0.12.12** (`GET`/`HEAD` watchlist/slate
+summaries, clickable triage chips, Brier calibration and CSV/JSON/Markdown exports), **Fantasy Football 0.5.3**
+(bye-week outlook, realised win rate grading, week ledger filters and `GET`/`HEAD` CSV/JSON/Markdown exports), **Capability
 Ideation 1.0.4** (owner-scoped discovery summary, status chips and CSV/JSON/Markdown exports),
 **Capability Ideator 1.1.14** (operator/`@app-admin` status chips and CSV/JSON/Markdown
 exports), **Circuit Lab 0.9.15** (bought-parts catalog, `GET`/`HEAD` design summary and
-design/parts CSV/JSON exports), **CAD Studio 0.5.24** (CAD-10 structural
-screening/release, `GET`/`HEAD` model summary and sorted model/feature CSV/JSON exports), **Drone Relay
+design/parts CSV/JSON exports), **CAD Studio 0.5.25** (CAD-10 structural
+screening/release, `GET`/`HEAD` model summary and sorted model/feature CSV/JSON/Markdown exports), **Drone Relay
 0.5.11** (LinkTransport, ESP-NOW serial adapter, relay-plan summary, feasibility chips and CSV/JSON/Markdown brief
 exports), **Intelligent Operations 1.9.26** (investigations summary and RCA CSV/JSON/Markdown
 exports), **Intelligent Processing 1.1.5** (filtered queue summary and CSV/JSON/Markdown
-exports), **Hello Open Swarm (`hello-oshal`) 1.2.10** (`status.json` attachment
-download and DOM-only diagnostics), **Intelligent Career group
+exports), **Hello Open Swarm (`hello-oshal`) 1.2.11** (`status.{json,csv,md}` attachment
+downloads and DOM-only diagnostics), **Intelligent Career group
 (`intelligent-career`) 1.1.17** (Interviews tile, ADR-141 zero-code/authz cap guards and Test Lab parity),
 **Intelligent Sports 1.0.7** (ADR-141 zero-code/authz cap guards and Chromium ribbon E2E), **Marketing
 Suite 1.1.7** (explicit default view, ADR-141 zero-code/authz cap guards and Chromium ribbon E2E), **Home (`home-experience`) 1.0.9**, **Business experience
