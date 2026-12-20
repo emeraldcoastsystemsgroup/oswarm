@@ -85,8 +85,8 @@ project catalog summary with JSON/Markdown brief exports),
 **Motion Studio 0.4.25** (six dedicated EffectCraft on-screen control areas,
 composition catalog summary, quick sort chips and CSV/JSON/Markdown brief exports), **Portrait Studio 1.18.2**
 (gallery search/mode/status/sort filters, clickable chips, per-mode `GET`/`HEAD` summary
-and formula-safe CSV/JSON exports), **Scene Studio 0.5.1** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
-portfolio catalog summary, project/script/revision filters and native CSV/JSON
+and formula-safe CSV/JSON exports), **Scene Studio 0.5.2** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
+portfolio catalog summary, pure-DOM kind chips, Clear/`Escape` triage and native CSV/JSON/Markdown brief
 exports), **Camera Ops 1.3.2** (Captures filter chips and export toolbar, Fleet Health summary
 strip, searchable Command history and native CSV/JSON/Markdown exports), **Audio Studio
 1.3.2** (Rendered masters vault, studio mastering summary, zero-`innerHTML` tracks, saved-session filter and
@@ -98,12 +98,12 @@ infrastructure filters and summary across Identity Hub, Storage and Cloud), **Ho
 Workspace (`workspace`) 1.0.4** (Switchboard Calendar in My Day, Career stories setup
 step and pure-DOM readiness chips), **Daily Trade Recap 1.3.14** (owner-scoped recap
 journal summary, pure-DOM status chips and CSV/JSON/Markdown brief exports), **Vids
-Studio 1.6.15** (Saved jobs summary, deterministic sorting and CSV/JSON export toolbar), **Calling Assistant
+Studio 1.6.16** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triage, deterministic sorting and CSV/JSON/Markdown brief export toolbar), **Calling Assistant
 0.1.18** (Call reports summary, redacted JSON and CSV export toolbar), **Payments
 1.1.9** (Recent payments ledger summary, clickable mode pills and redacted CSV/JSON
 exports), **Sat Ops 1.3.3** (SGP4 pass schedule CSV/`.ics` and orbit catalog
-`GET`/`HEAD` summary/CSV/JSON exports), **Ocean Lab 1.4.3** (Harvest Console, Blade Studio BEMT,
-measured-mass displacement check and vehicle/run portfolio CSV exports), **Aero Lab 1.4.14** (real-chain certification and physical build-evidence gate, owner-scoped vehicle portfolio and parts/BOM summaries, pure-DOM parts triage chips and formula-safe CSV/JSON/Markdown exports), **Scan to
+`GET`/`HEAD` summary/CSV/JSON exports), **Ocean Lab 1.4.4** (Harvest Console, Blade Studio BEMT,
+measured-mass displacement check, Explorer medium chips and vehicle/run portfolio CSV/JSON exports), **Aero Lab 1.4.14** (real-chain certification and physical build-evidence gate, owner-scoped vehicle portfolio and parts/BOM summaries, pure-DOM parts triage chips and formula-safe CSV/JSON/Markdown exports), **Scan to
 Print 0.10.23** (CAD-07 confidence, CAD-08 print prep, `GET`/`HEAD` scan summary and
 sorted CSV/JSON job exports), **Shopping (`purchasing`) 1.6.4** (price watches, monthly budget vs. tracked handoffs,
 price-watch summary and List/Handoffs/Price-watch CSV and JSON exports),
@@ -163,7 +163,7 @@ Ideation 1.0.4** (owner-scoped discovery summary, status chips and CSV/JSON/Mark
 exports), **Circuit Lab 0.9.15** (bought-parts catalog, `GET`/`HEAD` design summary and
 design/parts CSV/JSON exports), **CAD Studio 0.5.24** (CAD-10 structural
 screening/release, `GET`/`HEAD` model summary and sorted model/feature CSV/JSON exports), **Drone Relay
-0.5.10** (LinkTransport, ESP-NOW serial adapter, relay-plan summary and CSV/JSON
+0.5.11** (LinkTransport, ESP-NOW serial adapter, relay-plan summary, feasibility chips and CSV/JSON/Markdown brief
 exports), **Intelligent Operations 1.9.26** (investigations summary and RCA CSV/JSON/Markdown
 exports), **Intelligent Processing 1.1.5** (filtered queue summary and CSV/JSON/Markdown
 exports), **Hello Open Swarm (`hello-oshal`) 1.2.10** (`status.json` attachment
