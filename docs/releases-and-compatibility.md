@@ -124,8 +124,8 @@ servo catalog, `GET`/`HEAD` workshop summary and sorted rig/run CSV/JSON/Markdow
 exports), **Little Monsters 1.10.7** (My Day assignment summary, filter toolbar, 29-header pre-read guards, bounded `LIMIT 500` assignment reads and
 CSV/JSON/Markdown exports), **Marketing Engine 0.6.20** (campaign portfolio summary, Stage filter, 18-header pre-read guards, bounded SQL reads and Scorecard/ROI
 CSV/JSON/Markdown exports), **Intelligent Trades 1.63.1** (AI Quant Desk plus owner-scoped
-watchlist summary and formula-safe CSV/JSON exports), **Finance 1.9.6** & **Finance experience 1.1.1** (Plaid link, Update
-Mode, reconciliation, recurring summary and cancel-savings CSV/JSON exports, goals summary/CSV/JSON/Markdown exports and
+watchlist summary and formula-safe CSV/JSON exports), **Finance 1.9.7** & **Finance experience 1.1.1** (Plaid link, Update
+Mode, reconciliation, 29-header pre-read guards, bounded SQL reads, recurring summary and cancel-savings CSV/JSON/Markdown exports, goals summary/CSV/JSON/Markdown exports and
 fail-closed experience readiness root), **Publishing Studio 0.5.22** (inline rich text editing, page/object-scoped
 edits, creative-suite desktop skin and `GET`/`HEAD` catalog summary/CSV/JSON exports), **Creative Studio 1.5.8** (pre-render scene
 review, voice/captions/music/language controls, Video Studio project handoff and
@@ -181,9 +181,9 @@ Blueprints CSV/JSON/Markdown exports), **Program Instructions
 0.1.11** (service-only distilled bridge/facts `GET`/`HEAD` catalog summary and hardened CSV/JSON exports),
 the five December 19 packages now published in the 94-package `oswarm-apps` `10e51287` snapshot
 (**Business Advocate 1.1.3** with portfolio summary, 19-header pre-read guards, bounded SQL reads and charter/workspace CSV/JSON/Markdown
-exports, **Business Ledger 1.4.2** with Schedule C, Form 1099-NEC and AR aging
-CSV/JSON/Markdown exports and overdue chips, **Service Ops 1.0.2** with 1099 Contractors tab and redacted
-CSV/JSON/Markdown exports, **Service Ops Public Links 1.0.2** with strict token-route privacy, CSP hardening and `GET`/`HEAD` HTML/JSON/CSV/Markdown downloads, and **Local Growth Engine 1.0.3** with traction summary, 19-header pre-read guards, bounded SQL reads, channel chips and
+exports, **Business Ledger 1.4.3** with Schedule C, Form 1099-NEC, 29-header pre-read guards, bounded SQL reads, `home-summary` hardening and AR aging
+CSV/JSON/Markdown exports and overdue chips, **Service Ops 1.0.3** with 1099 Contractors tab, 25-header pre-read guards, bounded SQL reads and redacted
+CSV/JSON/Markdown exports, **Service Ops Public Links 1.0.3** with strict token-route privacy, RFC-9110 `405`, CSP hardening and `GET`/`HEAD` HTML/JSON/CSV/Markdown downloads, and **Local Growth Engine 1.0.3** with traction summary, 19-header pre-read guards, bounded SQL reads, channel chips and
 CSV/JSON/Markdown exports), and kernel **Stream
 Master** ambient transcripts and review in Jarvis. Shipments merged after `b34023f56`
 track ahead of the `10e51287` `oswarm-apps` catalog cutover; the pinned per-package
