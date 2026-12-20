@@ -52,32 +52,38 @@ Stamp retouching, Skew/Perspective/Warp transforms, one-action background remova
 selections as a tool, PDF 1.4/PSD/WebP exports, custom fonts, touch pinch-zoom/pan,
 approval-held generative region editing and canvas expansion, curated CC0 1.0 stock
 images with attribution, and consent-gated visual readability inspection),
-**Payroll 2.4.31** (`51/51` all 50 US states + DC withholding and quarterly returns,
-235 verified 2026 local/transit/SDI/PFML jurisdictions across 6 complete states
-including all 24/24 Michigan cities, statutory garnishment waterfall preview, isolated
-read-only Employee Self-Service, and Annual Employer Tax Reconciliation with Form
-941/W-3 CAWR tie-out, Form 940 FUTA + Schedule A and native CSV export), **AI Office
-(`presentations`) 2.20.27** (full-screen Slide Presenter Mode with speaker notes,
-next-slide preview, timer, 30 Excel workbook formula functions and worksheet CSV
-export), **PDF Workbench 0.4.11** (drag-and-drop and touch Page Organization, CCW/CW
-90° rotation, positional source-page insertion, full-document interactive text search
-and annotations CSV export), **Calendar Preparation 1.7.1** (RFC 5545 `.ics`, CSV,
+**Payroll 2.4.35** (`51/51` all 50 US states + DC withholding and quarterly returns,
+370 verified 2026 local/transit/OPT/LST/SDI/PFML jurisdictions across 8 complete states
+including CO, DE, IN, MD, MI, MO, NY and OR plus OH/PA/KY/AL municipalities, statutory
+garnishment waterfall preview, isolated read-only Employee Self-Service, and Annual
+Employer Tax Reconciliation with Form 941/W-3 CAWR tie-out, Form 940 FUTA + Schedule A
+and native CSV export), **AI Office
+(`presentations`) 2.20.28** (full-screen Slide Presenter Mode with speaker notes,
+next-slide preview, timer, 40 Excel workbook formula functions including `VLOOKUP`,
+`INDEX`/`MATCH`, `SUMIFS`/`COUNTIFS` and `TEXTJOIN`, plus RFC 4180 CSV workbook import
+and worksheet CSV export), **PDF Workbench 0.4.12** (drag-and-drop and touch Page
+Organization, CCW/CW 90° rotation, positional source-page insertion, full-document
+interactive text search, annotations summary and native annotations CSV/JSON exports),
+**Calendar Preparation 1.7.1** (RFC 5545 `.ics`, CSV,
 JSON and Markdown agenda exports, owner-scoped schedule summary, conflict detection
 and free/busy open-slot finder), **Smart Home 1.9.8** (category/room filters,
 per-person inventory summary, CSV/diagnostics JSON/Operations Guide Markdown exports
-and note removal), **Feeds 1.3.1** (interactive channel/mood/keyword triage,
-channel activity summary and message/channel CSV and JSON exports), **Life 1.1.1**
+and note removal), **Feeds 1.3.2** (interactive channel/mood/keyword triage,
+channel and top-voices summaries, clickable pure-DOM Top voices filters and
+message/channel/voices CSV and JSON exports), **Life 1.1.1**
 (Life Desk Overview launcher, readiness summary filters and CSV/JSON directory
 exports), **Spotify 1.2.1** (live playlist and taste filters, taste profile editor,
 library summary and playlists/Top Tracks/offline Taste Notes CSV and JSON exports),
 **Get a Ride (`rides`) 1.6.1** (Trips history search/filter, 1-tap frequent
 destination chips, fare-estimate summary and Trips/Destinations CSV and JSON
-exports), **Intelligent Career (`career-hunter`) 1.91.3** (assisted-run and
+exports), **Intelligent Career (`career-hunter`) 1.91.5** (assisted-run and
 mail-check reliability, active engine run surfacing with Cancel run, owner-scoped
-Application tracking ledger and lifecycle CSV/JSON exports), **Video Studio 1.14.22**
-(in-place title/caption text styling and full `.srt` SubRip caption import/export),
-**Motion Studio 0.4.24** (six dedicated EffectCraft on-screen control areas,
-composition catalog summary and CSV/JSON exports), **Portrait Studio 1.18.1**
+Application tracking ledger, Failed applications triage toolbar with CAPTCHA filter
+and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.23**
+(in-place title/caption text styling, full `.srt` SubRip caption import/export and
+project catalog summary with JSON/Markdown brief exports),
+**Motion Studio 0.4.25** (six dedicated EffectCraft on-screen control areas,
+composition catalog summary, quick sort chips and CSV/JSON/Markdown brief exports), **Portrait Studio 1.18.1**
 (gallery search/mode/status/sort filters, per-mode summary and native CSV/JSON
 exports), **Scene Studio 0.5.1** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
 portfolio catalog summary, project/script/revision filters and native CSV/JSON
@@ -96,25 +102,35 @@ exports), **Sat Ops 1.3.2** (SGP4 pass schedule CSV/`.ics` and orbit catalog
 summary/CSV exports), **Ocean Lab 1.4.3** (Harvest Console, Blade Studio BEMT,
 measured-mass displacement check and vehicle/run portfolio CSV exports), **Scan to
 Print 0.10.22** (CAD-07 confidence, CAD-08 print prep, scan summary and CSV/JSON job
-exports), **Shopping (`purchasing`) 1.6.1** (price watches and mobile layout),
+exports), **Shopping (`purchasing`) 1.6.4** (price watches, monthly budget vs. tracked handoffs,
+price-watch summary and List/Handoffs/Price-watch CSV and JSON exports),
 **Embodied Swarm 0.20.22** (task summary, filters and CSV/JSON exports), **Social
-1.7.12** (multi-platform scheduling queue, saved-drafts summary and CSV/JSON
-exports), **Travel 1.3.12** (fare-watch budget summary, `.ics`/CSV exports and recent
-trip search history summary/CSV export), **Eats 1.5.12** (hand-off history filtering,
-repeat-spot summary, time-window filter and CSV/JSON exports), **Movies & TV 1.1.14**
-(watchlist status toggles, summary/filter/sort and CSV/JSON exports), **Kid Lens
-(`youtube-kids`) 1.4.5** (per-child top-channel explorer and child-privacy-hardened
-CSV/JSON/Markdown exports), **Animatronics 0.2.19** (shared servo catalog, workshop
-summary and rig/run CSV/JSON exports), **Engineering shelf 1.0.2** (fail-closed shelf
-authorization hardening), **Design Studio 0.4.18**, **Intelligent Trades 1.63.0** (AI
+1.7.13** (multi-platform scheduling queue, saved-drafts summary, network chips and
+CSV/JSON/Markdown brief exports), **Travel 1.3.13** (fare-watch budget summary,
+trip-type chips, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
+summary/CSV export), **Eats 1.5.13** (hand-off history filtering, repeat-spot
+summary, clickable time-window chips and CSV/JSON/Markdown brief exports), **Movies &
+TV 1.1.15** (watchlist status toggles, summary/filter/sort, CSV/JSON exports and
+monotonic taste-preference hydration guard), **Kid Lens (`youtube-kids`) 1.4.6**
+(per-child top-channel explorer, summary strip, min-watch chips and
+child-privacy-hardened CSV/JSON/Markdown exports), **Animatronics 0.2.19** (shared
+servo catalog, workshop summary and rig/run CSV/JSON exports), **Engineering shelf
+1.0.2** (fail-closed shelf authorization hardening), **Design Studio 0.4.24**
+(project progress summary, Products filter toolbar and CSV/JSON exports),
+**Brand Graphics 1.4.10** (kinetic storyboard motion, render summary and CSV/JSON
+exports), **Little Monsters 1.10.5** (My Day assignment summary, filter toolbar and
+CSV export), **Marketing Engine 0.6.18** (campaign portfolio summary and Scorecard
+CSV/JSON exports), **Intelligent Trades 1.63.0** (AI
 Quant Desk), **Finance 1.9.5** & **Finance experience 1.1.0** (Plaid link, Update
 Mode, reconciliation, recurring cancel-savings CSV and goals summary/CSV/JSON
 exports), **Publishing Studio 0.5.21** (inline rich text editing, page/object-scoped
-edits and creative-suite desktop skin), **Creative Studio 1.5.7** (pre-render scene
-review, voice/captions/music/language controls and Video Studio project handoff),
+edits and creative-suite desktop skin), **Creative Studio 1.5.8** (pre-render scene
+review, voice/captions/music/language controls, Video Studio project handoff and
+source-projects summary with CSV/JSON/Markdown storyboard exports),
 **Phone & Device Control 1.21.0** (device status filter and owner-scoped CSV/JSON
-exports), **World Intelligence 1.5.1** (By source search/rating filters, Entity graph
-co-mention filters and sentiment/neighbors CSV and JSON exports), **Games 1.1.4**
+exports), **World Intelligence 1.5.2** (By source search/rating filters, Entity graph
+co-mention filters, tracked subjects summary and sentiment/neighbors/subjects CSV and
+JSON exports), **Games 1.1.4**
 (Games Hub launcher surface), **LoRA Studio 1.10.18** (compact desktop skin, model
 version summary, clickable status chips and redacted CSV/JSON exports), **Dungeon
 Master (`dnd`) 0.23.0** (My Characters filter and roster CSV/JSON exports), **Game
