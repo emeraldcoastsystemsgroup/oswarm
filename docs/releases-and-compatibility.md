@@ -83,9 +83,9 @@ triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.24**
 (in-place title/caption text styling, full `.srt` SubRip caption import/export, 29-header pre-read guards, redacted exports and
 project catalog summary with JSON/Markdown brief exports),
 **Motion Studio 0.4.26** (six dedicated EffectCraft on-screen control areas,
-composition catalog summary, quick sort chips, `Escape`/Clear reset and CSV/JSON/Markdown brief exports), **Portrait Studio 1.18.2**
-(gallery search/mode/status/sort filters, clickable chips, per-mode `GET`/`HEAD` summary
-and formula-safe CSV/JSON exports), **Scene Studio 0.5.3** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
+composition catalog summary, quick sort chips, `Escape`/Clear reset and CSV/JSON/Markdown brief exports), **Portrait Studio 1.18.3**
+(gallery search/mode/status/sort filters, clickable chips, 19-header pre-read guards, per-mode `GET`/`HEAD` summary
+and redacted CSV/JSON/Markdown exports), **Scene Studio 0.5.3** (self-contained glTF 2.0 / GLB 3-D PBR viewer,
 portfolio catalog summary, pure-DOM kind chips, 29-header pre-read guards, bounded SQL reads, redacted exports, Clear/`Escape` triage and native CSV/JSON/Markdown brief
 exports), **Camera Ops 1.3.2** (Captures filter chips and export toolbar, Fleet Health summary
 strip, searchable Command history and native CSV/JSON/Markdown exports), **Audio Studio
@@ -99,7 +99,7 @@ Workspace (`workspace`) 1.0.4** (Switchboard Calendar in My Day, Career stories 
 step and pure-DOM readiness chips), **Daily Trade Recap 1.3.14** (owner-scoped recap
 journal summary, pure-DOM status chips and CSV/JSON/Markdown brief exports), **Vids
 Studio 1.6.17** (pure-DOM Saved jobs summary, status chips, Clear/`Escape` triage, 29-header pre-read guards, redacted exports, deterministic sorting and CSV/JSON/Markdown brief export toolbar), **Calling Assistant
-0.1.19** (Call reports summary, status chips, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Payments
+0.1.20** (Call reports summary, status chips, 19-header pre-read guards, bounded SQL reads, Clear/`Escape` triage and redacted CSV/JSON/Markdown exports), **Payments
 1.1.11** (Recent payments ledger summary, clickable mode pills, full-toolbar `Escape`/Clear triage and redacted CSV/JSON/Markdown
 exports), **Sat Ops 1.3.4** (SGP4 pass schedule CSV/`.ics` and orbit catalog
 `GET`/`HEAD` summary/CSV/JSON/Markdown exports), **Ocean Lab 1.4.5** (Harvest Console, Blade Studio BEMT,
@@ -130,8 +130,8 @@ fail-closed experience readiness root), **Publishing Studio 0.5.22** (inline ric
 edits, creative-suite desktop skin and `GET`/`HEAD` catalog summary/CSV/JSON exports), **Creative Studio 1.5.8** (pre-render scene
 review, voice/captions/music/language controls, Video Studio project handoff and
 source-projects summary with CSV/JSON/Markdown storyboard exports),
-**Phone & Device Control 1.21.2** (`GET`/`HEAD` fleet summary chips, device status
-filter and owner-scoped CSV/JSON/Markdown exports), **World Intelligence 1.5.3** (By source search/rating filters, Entity graph
+**Phone & Device Control 1.21.3** (`GET`/`HEAD` fleet summary chips, device status
+filter, 29-header pre-read guards, bounded SQL reads, `home-summary` hardening and owner-scoped CSV/JSON/Markdown exports), **World Intelligence 1.5.3** (By source search/rating filters, Entity graph
 co-mention filters, tracked subjects summary, pure-DOM `Escape`/Clear resets and sentiment/neighbors/subjects CSV,
 JSON and Markdown brief exports), **Games 1.1.7**
 (Games Hub launcher with summary chips, filter deep-links, live Markdown brief preview, Copy catalog CSV and catalog JSON/CSV/Markdown helpers), **LoRA Studio 1.10.20** (compact desktop skin, model
@@ -149,8 +149,8 @@ summary with CSV/JSON/Markdown exports), **Futures Research
 (scan library chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Venture Plan 1.6.2** (Assumption
 Ledger triage filters, `GET`/`HEAD` summary and sorted CSV/JSON/Markdown exports), **Pumpkin 1.4.9** (`GET`/`HEAD` saved-lines summary,
 filter and CSV/JSON/Markdown exports), **AI Bake-Off 1.1.13** (portfolio metrics summary, lane
-chips, 19-header pre-read guards, bounded SQL reads and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.10** (operator
-catalog chips, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.15** (account chips,
+chips, 19-header pre-read guards, bounded SQL reads and report CSV/JSON/Markdown exports), **Developer Workspace Index 0.2.11** (operator
+catalog chips, 29-header pre-read guards, RFC-9110 `405`, Clear/`Escape` reset, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Identity Hub 1.2.15** (account chips,
 `GET`/`HEAD` inventory summary and redacted CSV/JSON/Markdown exports), **Person Model 1.2.12**
 (business-card chips, `GET`/`HEAD` summary and redacted CSV/JSON/Markdown exports),
 **Switchboard 0.7.13** (`GET`/`HEAD` Streams pipeline summary, 29-header pre-read guards, bounded SQL reads, chips and posts CSV/JSON/Markdown exports),
@@ -180,10 +180,10 @@ closure, skip-link accessibility and `>= 44px` phone controls),
 Blueprints CSV/JSON/Markdown exports), **Program Instructions
 0.1.11** (service-only distilled bridge/facts `GET`/`HEAD` catalog summary and hardened CSV/JSON exports),
 the five December 19 packages now published in the 94-package `oswarm-apps` `10e51287` snapshot
-(**Business Advocate 1.1.2** with portfolio summary and charter/workspace CSV/JSON/Markdown
+(**Business Advocate 1.1.3** with portfolio summary, 19-header pre-read guards, bounded SQL reads and charter/workspace CSV/JSON/Markdown
 exports, **Business Ledger 1.4.2** with Schedule C, Form 1099-NEC and AR aging
 CSV/JSON/Markdown exports and overdue chips, **Service Ops 1.0.2** with 1099 Contractors tab and redacted
-CSV/JSON/Markdown exports, **Service Ops Public Links 1.0.2** with strict token-route privacy, CSP hardening and `GET`/`HEAD` HTML/JSON/CSV/Markdown downloads, and **Local Growth Engine 1.0.2** with traction summary, channel chips and
+CSV/JSON/Markdown exports, **Service Ops Public Links 1.0.2** with strict token-route privacy, CSP hardening and `GET`/`HEAD` HTML/JSON/CSV/Markdown downloads, and **Local Growth Engine 1.0.3** with traction summary, 19-header pre-read guards, bounded SQL reads, channel chips and
 CSV/JSON/Markdown exports), and kernel **Stream
 Master** ambient transcripts and review in Jarvis. Shipments merged after `b34023f56`
 track ahead of the `10e51287` `oswarm-apps` catalog cutover; the pinned per-package
