@@ -111,6 +111,42 @@ pattern:
    through lease-bounded `FOR UPDATE SKIP LOCKED` updates, verified per person through idempotent
    `/cutover/backfill` receipts (`career_user_relational_backfill`).
 
+## Adopted relational package schemas and bounded blob/RAG decomposition
+
+Across the public application catalog, relational package schemas pair normalized `scope_key`-led
+tables in `pkg_<name>` with bounded disk-blob and chunked-text discipline so no single PostgreSQL
+row grows without bound:
+
+- **Finance, trading and communication ledgers:** [Intelligent Trades](catalog/trading.md) (`1.64.0`,
+  `pkg_intelligent_trades`), [Kalshi](catalog/kalshi.md) (`1.11.0`, `pkg_kalshi`),
+  [Intelligent Communication](catalog/email-summarizer.md) (`1.10.0`, `pkg_email_summarizer`),
+  [Finance](catalog/finance.md) (`1.10.0`, `pkg_finance`),
+  [Business Ledger](catalog/business-ledger.md) (`1.5.0`, `pkg_business_ledger`), and
+  [Social](catalog/social.md) (`1.8.0`, `pkg_social`) enforce literal `ENABLE` and
+  `FORCE ROW LEVEL SECURITY` plus natural anti-duplication unique indexes on legacy `public`
+  tables alongside normalized `native: relational` schemas and `pool.relational` adapters.
+- **Operations, classroom rosters and decomposed RAG chunks:**
+  [Intelligent Operations](catalog/intelligent-operations.md) (`1.10.0`,
+  `pkg_intelligent_operations`, 35 `scope_key`-led tables plus literal Forced RLS across all 34
+  `operations_*` tables), [Little Monsters](catalog/little-monsters.md) (`1.11.0`,
+  `pkg_little_monsters`, 39 `scope_key`-led tables with 71 composite `scope_key`-led foreign keys,
+  `<= 64 KiB` classroom RAG chunks, and literal Forced RLS across all 36 `lm_*` tables), and
+  [Print Ingest](catalog/print-ingest.md) (`0.6.0`, `pkg_print_ingest`, 7 `scope_key`-led tables
+  plus literal Forced RLS on `print_intake` and `print_intake_rule`, decomposing
+  `native_rag_collections` mega-rows into normalized collection, document, and `<= 32 KiB` chunk
+  rows well below `4 MiB`).
+- **Disk-blob and local-SQLite metadata projection:** [Ambient Recall](catalog/person-model.md)
+  (`1.3.0`, `pkg_person_model`, 6 tables with `fact_norm` and `name_norm` anti-duplication unique
+  constraints), [Smart Home](catalog/home.md) (`1.10.0`, `pkg_home`, 13 tables excluding connector
+  secrets and binary snapshots), [Spaces](catalog/spaces.md) (`0.12.0`, `pkg_spaces`, 5 metadata
+  tables keeping `.ply`/`.splat` geometry on disk), [Phone & Device Control](catalog/phone-control.md)
+  (`1.22.0`, `pkg_phone_control`, 10 metadata tables keeping screenshots, recordings, and file
+  transfers on disk), [Audio Studio](catalog/audio.md) (`1.4.0`, `pkg_audio`, 6 tables with
+  primary-read/dual-write repository wiring while raw WAV/MP3 media stays in `BlobStore` on disk),
+  and [Motion Studio](catalog/motion-studio.md) (`0.5.0`, `pkg_motion_studio`, 11 metadata tables
+  projecting composition revisions, asset descriptors, render jobs, and transfers while binary
+  footage and rendered outputs remain on disk).
+
 Related: [authority and data](../architecture/security-and-data.md),
 [application contract](../architecture/application-contract.md),
 [application authoring](authoring.md),
