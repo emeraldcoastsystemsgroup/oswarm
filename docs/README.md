@@ -56,6 +56,9 @@ pairs diagrams with steps, failure paths and related reading.
 ## Applications
 
 - [applications/README.md](applications/README.md): the application contracts.
+- [applications/relational-package-store.md](applications/relational-package-store.md):
+  per-package relational PostgreSQL schemas (`native: relational`), Forced RLS on `scope_key`,
+  `pool.relational` transactions and async queues.
 - [applications/package-anonymous-routes.md](applications/package-anonymous-routes.md):
   routes a package may serve without a signed-in person.
 - [applications/motion-native-integrations.md](applications/motion-native-integrations.md):

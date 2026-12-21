@@ -26,14 +26,18 @@ describes composite roles, required mappings and optional components.
 | Information | Storage responsibility | Operating consequence |
 | --- | --- | --- |
 | Accounts, settings, tickets and scoped records | Kernel-managed PostgreSQL state. | Retain and back up the database. |
-| Package-owned records and declared schema | The application's namespace within admitted storage. | Review migrations and retained-data behavior before changes. |
+| Package-owned records and declared schema | The application's namespace within admitted storage, including dedicated `pkg_<name>` PostgreSQL schemas for `native: relational` migrations (`pool.relational`). | Review migrations, `scope_key`-led keys, Forced RLS and retained-data behavior before changes. |
 | Uploads, application files and persistent package data | Persistent installation storage and the package's own writable data area. | Preserve files as well as database rows. |
 | Service/provider credentials | Installation credential management and its vault key. | Protect the key and credential-bearing configuration; include necessary secrets in a protected recovery plan. |
 | Connected-computer identity | Orbit's private local connection state. | Treat each computer's setup and permissions as its own trust boundary. |
 
 Person and tenant scope are established from admitted identity. Database row
 security and package namespaces enforce relevant storage boundaries together with
-the roles, policies and adapters that use them. A scope identifier or hash alone
+the roles, policies and adapters that use them: tables in a package's relational
+PostgreSQL schema (`native: relational`) run under a dedicated `NOBYPASSRLS`
+runtime role with both `ENABLE ROW LEVEL SECURITY` and `FORCE ROW LEVEL SECURITY`
+pinned to the caller's `scope_key` (see the [relational package store contract](../applications/relational-package-store.md)).
+A scope identifier or hash alone
 is not proof of isolation. File handling has its own ownership and sandbox rules;
 a database policy does not automatically protect an arbitrary host file.
 
