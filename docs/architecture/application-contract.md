@@ -13,7 +13,7 @@ screens, tools, saved data and setup instructions before anyone reads its code.
 | Tools and bots | Domain operations and the specialists allowed to use them. |
 | Dependencies and `uses` | Required/optional application components and kernel capabilities. |
 | Authorization declarations | The roles and component mappings administrators may assign. |
-| Schema and migrations | Package-owned saved records and their evolution. |
+| Schema and migrations | Package-owned saved records and their evolution, including `native: relational` PostgreSQL schemas (`pool.relational`) walled by `scope_key` and Forced RLS. |
 | Egress and connections | Declared transport needs and the person's setup prerequisites. |
 | Product and setup guides | A first useful result, access requirements, failure recovery and evidence scope. |
 

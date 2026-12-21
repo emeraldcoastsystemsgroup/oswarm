@@ -116,7 +116,15 @@ optional. See [application dependencies](../reference/application-dependencies.m
 
 Use the platform's connection and identity contracts. Network access is governed
 by [package egress](../architecture/package-egress.md); adding a URL to interface
-code is not a connection declaration. Authenticated routes and caller-owned data
+code is not a connection declaration. When a package stores per-person or concurrent
+records in PostgreSQL, follow the [relational package store contract](relational-package-store.md):
+declare `native: relational` migrations with `scope_key text NOT NULL` and
+`scope_key`-led primary, unique and foreign keys under Forced RLS, decompose JSONB
+arrays into typed tables with anti-duplication unique indexes, bound SQL `SELECT`
+queries with explicit `LIMIT` caps, refuse caller-override scope headers before
+database reads, and serve formula-safe CSV, credential-scrubbed JSON and Markdown
+exports with `Cache-Control: private, no-store` and `X-Content-Type-Options: nosniff`.
+Authenticated routes and caller-owned data
 need explicit coverage in the package's tests.
 
 ## Validate against the server you intend to support

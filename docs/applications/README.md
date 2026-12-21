@@ -29,6 +29,7 @@ with it.
 
 | Page | What it covers |
 | --- | --- |
+| [relational-package-store.md](./relational-package-store.md) | Dedicated `pkg_<name>` PostgreSQL schemas (`native: relational`), `NOBYPASSRLS` runtime roles, `scope_key`-led keys under Forced RLS, transactional `pool.relational` calls, async `FOR UPDATE SKIP LOCKED` queues and anti-replication requisition tombstones. |
 | [package-anonymous-routes.md](./package-anonymous-routes.md) | Exact GET/HEAD reads served without a sign-in, and the kernel-held link registry that scopes them to the person who published the link. |
 | [motion-native-integrations.md](./motion-native-integrations.md) | Original-owner engine runs, the native artifact exchange, typed Motion transfer and render profiles, and the Video consumer. |
 | [../reference/application-dependencies.md](../reference/application-dependencies.md) | Dependencies, composite roles, and the `extends` add-on data namespace. |

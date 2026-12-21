@@ -3,7 +3,7 @@
 oswarm has separate server, application and computer-companion releases. This
 page identifies their roles, the published installer defaults observed on
 **November 30, 2026**, and newer published companion and shipped application
-milestones as of **December 20, 2026**. Read the
+milestones as of **December 21, 2026**. Read the
 [actual release validation](release-validation-2026-11-30.md) for the isolated
 installer, native-example and published Orbit protocol results. The linked
 installer locks and release notes remain the authorities for the version you
@@ -76,7 +76,7 @@ exports), **Spotify 1.2.3** (pure-DOM explicit/taste chips, Clear/`Escape` triag
 library summary and playlists/Top Tracks/offline Taste Notes CSV, JSON and Markdown brief exports),
 **Get a Ride (`rides`) 1.6.3** (Trips history search/filter, 1-tap frequent
 destination and ride-type chips, `Escape`/Clear triage reset, fare-estimate and destinations summaries, 26-header pre-read guards, and Trips/Destinations CSV, JSON and Markdown brief
-exports), **Intelligent Career (`career-hunter`) 1.106.0** (parallel résumé queue running up to 3 jobs concurrently, detaching-kernel résumé queue take-status reporting, full **Submit with Orbit** assisted-application execution, compact header, instant cached stage tabs, unified collapsible **Running jobs** bar and per-job résumé queue cancellation via `POST /regenerate/cancel-job`, details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
+exports), **Intelligent Career (`career-hunter`) 1.110.0** (`native: relational` `pkg_career_hunter` schema and `pool.relational` adapter under Forced RLS, relational requisition spine with read-only master requisitions, `career_user_reqs` permanent `suppressed_from_matching` + `canonical_req_fingerprint` deletion/repost tombstones, composite `(scope_key, req_id)` versioned documents, zero-raw-OTP application emails, mandatory req-linked interviews, sub-10 ms `FOR UPDATE SKIP LOCKED` async regenerate/submission/posting-read queues, idempotent `GET`/`POST /cutover/backfill` receipts, expanded ATS verification-code sender profiles, non-blocking multi-job resubmit modal, row Play queue-position badges, parallel résumé queue running up to 3 jobs concurrently, detaching-kernel résumé queue take-status reporting, full **Submit with Orbit** assisted-application execution, compact header, instant cached stage tabs, unified collapsible **Running jobs** bar and per-job résumé queue cancellation via `POST /regenerate/cancel-job`, details-needed posting-page reader schedule `career-posting-reads`, nightly closed-posting archival and job-page questions/resubmit panel, direct-opportunity intake and full recruiter contacts, deleted-job restoration via `career_restore_job` and history view, unified non-blocking server-side résumé generation queue, detached concurrent résumé and cover-letter runs with three-way `POST /runs/commit` merge, bounded concierge facts read
 against large-store timeouts, assisted-run and mail-check reliability, active engine run
 surfacing with Cancel run, Application tracking ledger, Failed applications CAPTCHA
 triage and lifecycle/failed CSV and JSON exports), **Video Studio 1.14.24**
@@ -108,7 +108,7 @@ Print 0.10.25** (CAD-07 confidence, CAD-08 print prep, 29-header pre-read guards
 sorted CSV/JSON/Markdown job exports), **Shopping (`purchasing`) 1.6.6** (price watches, monthly budget vs. tracked handoffs,
 price-watch summary, full-toolbar `Escape` triage and List/Handoffs/Price-watch CSV, JSON and Markdown brief exports),
 **Embodied Swarm 0.20.25** (`GET`/`HEAD` task summary, 35-header pre-read guards, bounded SQL reads, `home-summary` hardening, deterministic sorting and
-CSV/JSON/Markdown exports), **Social 1.7.15** (18-header pre-read guards, explicit SQL `LIMIT` caps, multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
+CSV/JSON/Markdown exports), **Social 1.8.0** (`ENABLE` and `FORCE ROW LEVEL SECURITY` across all legacy social tables, `ON DELETE SET NULL` draft-reference cleanup, normalized `native: relational` `pkg_social` schema, 18-header pre-read guards, explicit SQL `LIMIT` caps, multi-platform scheduling queue, pure-DOM Engage Signals and saved-drafts summaries, network chips, Clear/`Escape` triage and
 CSV/JSON/Markdown brief exports), **Travel 1.3.15** (fare-watch budget summary,
 watch and recent-search trip-type chips, Clear/`Escape` triage, 29-header pre-read guards, bounded SQL reads, `.ics`/CSV/JSON/Markdown watch exports and recent trip search
 summary/CSV/JSON/Markdown exports), **Eats 1.5.15** (hand-off history filtering, repeat-spot
@@ -123,8 +123,8 @@ servo catalog, 35-header pre-read guards, bounded SQL reads, `home-summary` hard
 **Brand Graphics 1.4.11** (kinetic storyboard motion, render summary and CSV/JSON/Markdown
 exports), **Little Monsters 1.10.7** (My Day assignment summary, filter toolbar, 29-header pre-read guards, bounded `LIMIT 500` assignment reads and
 CSV/JSON/Markdown exports), **Marketing Engine 0.6.20** (campaign portfolio summary, Stage filter, 18-header pre-read guards, bounded SQL reads and Scorecard/ROI
-CSV/JSON/Markdown exports), **Intelligent Trades 1.63.2** (AI Quant Desk plus owner-scoped
-watchlist summary, bounded 500-row reads, pre-read override guards, Clear/`Escape` triage and formula-safe CSV/JSON/Markdown exports), **Finance 1.9.7** & **Finance experience 1.1.2** (Plaid link, Update
+CSV/JSON/Markdown exports), **Intelligent Trades 1.64.0** (Forced RLS across all legacy trading tables, 25-table normalized `native: relational` `pkg_intelligent_trades` schema and `pool.relational` adapter, AI Quant Desk plus owner-scoped
+watchlist summary, bounded 500-row reads, pre-read override guards, Clear/`Escape` triage and formula-safe CSV/JSON/Markdown exports), **Finance 1.10.0** & **Finance experience 1.1.2** (Forced RLS across all 23 legacy finance tables, normalized `native: relational` `pkg_finance` schema and `pool.relational` adapter, Plaid link, Update
 Mode, reconciliation, 29-header pre-read guards, bounded SQL reads, recurring summary and cancel-savings CSV/JSON/Markdown exports, goals summary/CSV/JSON/Markdown exports and
 fail-closed experience readiness root), **Publishing Studio 0.5.23** (inline rich text editing, page/object-scoped
 edits, 29-header pre-read guards, bounded SQL reads, creative-suite desktop skin and `GET`/`HEAD` catalog summary/CSV/JSON/Markdown exports), **Creative Studio 1.5.9** (pre-render scene
@@ -144,8 +144,8 @@ source chips and CSV/JSON audit exports), **Career Coaching 0.2.2** (coach/seeke
 clickable chips, 35-header pre-read guards, bounded SQL reads, `GET`/`HEAD` summaries and formula-safe CSV/JSON/Markdown exports), **Job Apply 1.3.2** (47-header pre-read guards, readiness badges,
 missing-device recovery, `diagnostics.json` and pure-DOM zero-table Apply run-ledger
 summary with CSV/JSON/Markdown exports), **Futures Research
-1.2.4** (30-header pre-read guards, `GET`/`HEAD` overview filters, interactive status triage chips and CSV/JSON/Markdown audit exports), **Kalshi 1.10.11**
-(30-header pre-read guards, `GET`/`HEAD` category and alert summaries, triage chips, explicit bounded SQL `LIMIT` caps and markets/alerts CSV/JSON/Markdown exports), **Spaces 0.11.2**
+1.2.4** (30-header pre-read guards, `GET`/`HEAD` overview filters, interactive status triage chips and CSV/JSON/Markdown audit exports), **Kalshi 1.11.0**
+(Forced RLS across all legacy Kalshi tables, normalized `native: relational` `pkg_kalshi` schema and `pool.relational` adapter, 30-header pre-read guards, `GET`/`HEAD` category and alert summaries, triage chips, explicit bounded SQL `LIMIT` caps and markets/alerts CSV/JSON/Markdown exports), **Spaces 0.11.2**
 (scan library chips, 35-header pre-read guards, bounded scan exports, `GET`/`HEAD` summary and CSV/JSON/Markdown exports), **Venture Plan 1.6.3** (Assumption
 Ledger triage filters, 30-header pre-read guards, bounded SQL reads, `home-summary` hardening, `GET`/`HEAD` summary and sorted CSV/JSON/Markdown exports), **Pumpkin 1.4.10** (35-header pre-read guards, `MAX_CUSTOM_PRESETS` SQL cap, `GET`/`HEAD` saved-lines summary,
 filter and CSV/JSON/Markdown exports), **AI Bake-Off 1.1.13** (portfolio metrics summary, lane
@@ -154,7 +154,7 @@ catalog chips, 29-header pre-read guards, RFC-9110 `405`, Clear/`Escape` reset, 
 32-header pre-read guards, bounded SQL reads, `GET`/`HEAD` inventory summary and redacted CSV/JSON/Markdown exports), **Person Model 1.2.13**
 (36-header pre-read guards, business-card chips, `GET`/`HEAD` summary and redacted CSV/JSON/Markdown exports),
 **Switchboard 0.7.13** (`GET`/`HEAD` Streams pipeline summary, 29-header pre-read guards, bounded SQL reads, chips and posts CSV/JSON/Markdown exports),
-**Intelligent Communication (`email-summarizer`) 1.9.4** (Inbox Mailbox Watches with 31-header pre-read guards, bounded SQL reads and `hits.{csv,json,md}` exports plus
+**Intelligent Communication (`email-summarizer`) 1.10.0** (Forced RLS across all legacy mail, digest, watch and social tables, normalized `native: relational` `pkg_email_summarizer` schema and `pool.relational` adapter, Inbox Mailbox Watches with 31-header pre-read guards, bounded SQL reads and `hits.{csv,json,md}` exports plus
 `GET`/`HEAD` Social desk summary with chips and CSV/JSON/Markdown exports), **Sports Edge 0.12.13** (`GET`/`HEAD` watchlist/slate
 summaries, 25-header pre-read guards, bounded SQL reads, clickable triage chips, Brier calibration and CSV/JSON/Markdown exports), **Fantasy Football 0.5.4**
 (bye-week outlook, realised win rate grading, 19-header pre-read guards, bounded SQL reads, week ledger filters and `GET`/`HEAD` CSV/JSON/Markdown exports), **Capability
@@ -181,7 +181,7 @@ Blueprints CSV/JSON/Markdown exports), **Program Instructions
 0.1.12** (service-only distilled bridge/facts `GET`/`HEAD` catalog summary, 31-header pre-read guards, bounded limits and hardened CSV/JSON/Markdown exports),
 the five December 19 packages now published in the 94-package `oswarm-apps` `10e51287` snapshot
 (**Business Advocate 1.1.3** with portfolio summary, 19-header pre-read guards, bounded SQL reads and charter/workspace CSV/JSON/Markdown
-exports, **Business Ledger 1.4.3** with Schedule C, Form 1099-NEC, 29-header pre-read guards, bounded SQL reads, `home-summary` hardening and AR aging
+exports, **Business Ledger 1.5.0** with entity/account/reversal foreign-key constraints, normalized `native: relational` `pkg_business_ledger` schema, Schedule C, Form 1099-NEC, 29-header pre-read guards, bounded SQL reads, `home-summary` hardening and AR aging
 CSV/JSON/Markdown exports and overdue chips, **Service Ops 1.0.3** with 1099 Contractors tab, 25-header pre-read guards, bounded SQL reads and redacted
 CSV/JSON/Markdown exports, **Service Ops Public Links 1.0.3** with strict token-route privacy, RFC-9110 `405`, CSP hardening and `GET`/`HEAD` HTML/JSON/CSV/Markdown downloads, and **Local Growth Engine 1.0.3** with traction summary, 19-header pre-read guards, bounded SQL reads, channel chips and
 CSV/JSON/Markdown exports), and kernel **Stream
