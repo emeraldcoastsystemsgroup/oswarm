@@ -38,10 +38,18 @@ sign-in actions requested through your workspace. Local and cloud models use
 the same computer permissions. Disable computer control in Orbit to refuse
 further commands.
 
+## Download Orbit
+
+Every Orbit release, newest first, is on
+[oswarm-releases Releases](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases);
+Windows and Linux are published as separate releases, so pick the newest one that lists your
+platform's file, and verify it against that release's `SHA256SUMS.txt`. A Swarm server also serves
+the Orbit builds it was released with on its own download page.
+
 ## Open Swarm Orbit 0.9.4 (Windows x64)
 
 [Open Swarm Orbit 0.9.4](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.9.4)
-is the current Windows x64 companion release (`Open-Swarm-Orbit-0.9.4-win-x64-setup.exe`,
+is the Windows x64 companion release verified for this guide (`Open-Swarm-Orbit-0.9.4-win-x64-setup.exe`,
 portable `Open-Swarm-Orbit-0.9.4-win-x64.zip`, and `SHA256SUMS.txt`). Linux
 packages remain published in
 [Orbit 0.7.40](https://github.com/emeraldcoastsystemsgroup/oswarm-releases/releases/tag/orbit-v0.7.40).
