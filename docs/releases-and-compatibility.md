@@ -121,8 +121,7 @@ servo catalog, 35-header pre-read guards, bounded SQL reads, `home-summary` hard
 1.0.4** (38-header pre-read guards, fail-closed shelf authorization and caller-override/identity bounds hardening), **Design Studio 0.4.25**
 (project progress summary, Products filter toolbar and CSV/JSON/Markdown exports),
 **Brand Graphics 1.4.11** (kinetic storyboard motion, render summary and CSV/JSON/Markdown
-exports), **Little Monsters 1.11.0** (`ENABLE` and `FORCE ROW LEVEL SECURITY` and natural anti-duplication unique indexes across all 36 `lm_*` tables, 39-table `native: relational` `pkg_little_monsters` schema with 71 composite foreign keys and `<= 64 KiB` classroom RAG chunks, My Day assignment summary, filter toolbar, 29-header pre-read guards, bounded `LIMIT 500` assignment reads and
-CSV/JSON/Markdown exports), **Marketing Engine 0.6.20** (campaign portfolio summary, Stage filter, 18-header pre-read guards, bounded SQL reads and Scorecard/ROI
+exports), **Marketing Engine 0.6.20** (campaign portfolio summary, Stage filter, 18-header pre-read guards, bounded SQL reads and Scorecard/ROI
 CSV/JSON/Markdown exports), **Intelligent Trades 1.64.0** (Forced RLS across all legacy trading tables, 25-table normalized `native: relational` `pkg_intelligent_trades` schema and `pool.relational` adapter, AI Quant Desk plus owner-scoped
 watchlist summary, bounded 500-row reads, pre-read override guards, Clear/`Escape` triage and formula-safe CSV/JSON/Markdown exports), **Finance 1.10.0** & **Finance experience 1.1.2** (Forced RLS across all 23 legacy finance tables, normalized `native: relational` `pkg_finance` schema and `pool.relational` adapter, Plaid link, Update
 Mode, reconciliation, 29-header pre-read guards, bounded SQL reads, recurring summary and cancel-savings CSV/JSON/Markdown exports, goals summary/CSV/JSON/Markdown exports and

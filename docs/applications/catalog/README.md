@@ -29,7 +29,6 @@ Install and review updates through App Loader. Begin with [using applications](.
 | [Capability Ideator](capability-ideator.md) | Discover sourced tools and integration opportunities for business processes, grounded in installed applications and explicit connection requirements. | 1.1.11 | 1.1.9 |
 | [Career Coaching](career-coaching.md) | Share a summary of your job search with your career coach for a few days, and stop sharing whenever you like. | 0.1.3 | Absent |
 | [Circuit Lab](circuit-lab.md) | A local circuit and mechanism lab the swarm can drive. | 0.9.9 | 0.9.3 |
-| [Classroom](classroom-experience.md) | Classwork, class schedules and personal learning through existing school roles and roster rules. | 1.0.7 | 1.0.6 |
 | [Cloud](cloud.md) | Inspect and operate your Google Cloud by chat. | 1.3.2 | 1.3.1 |
 | [Commons](commons-experience.md) | Your applications, shared rooms and conversations, with existing household and team boundaries. | 1.1.8 | 1.1.8 |
 | [Create](create.md) | Generate a picture from a sentence, or draw one in editable layers. | 1.20.11 | 1.20.1 |
@@ -67,7 +66,6 @@ Install and review updates through App Loader. Begin with [using applications](.
 | [Kalshi Prediction Markets](kalshi.md) | Browse Kalshi's open event contracts with a verdict on every one, and ask the quant why a bet is bad or good. | 1.10.7 | 1.9.1 |
 | [Kid Lens](youtube-kids.md) | Upload your YouTube Takeout watch history for each child in your household (up to 8 profiles) and get a parent-friendly brief on what each kid is into — top interests, what the unfamiliar channels actually are, gift ideas, and conversation openers. | 1.4.2 | 1.4.0 |
 | [Life](life.md) | One desk for everything lifestyle: movies & TV, music, food delivery, rides, shopping, travel, payments, and the weekly AI Bake-Off — each already its own app, gathered here so you don't have to hunt the full catalog for them. | 1.0.3 | 1.0.2 |
-| [Little Monsters](little-monsters.md) | SAT and ACT Study Lab with a shared question bank, private answer and timing history, progress dashboard, saved topic training, monster-taught lesson videos and a Jarvis study coach, plus class lectures, flashcards and tutoring. | 1.10.1 | 1.9.2 |
 | [Local Growth Engine](local-growth.md) | Google Business Profile location creation and verification tracking, local Twilio phone provisioning and live website publishing, owner-approved Google LSA, Search, Meta and crew-recruiting ads, NAP citations, B2B property-manager outreach, printable flyers and channel ROAS. | 1.0.0 (next cut) | Absent |
 | [LoRA Studio](lora.md) | Owned character identity and dataset captions with in-place editing, worker-confirmed synchronization and guarded training. | 1.10.14 | 1.10.4 |
 | [Marketing](marketing-suite.md) | One front door for taking a product to market. | 1.1.5 | 1.1.3 |

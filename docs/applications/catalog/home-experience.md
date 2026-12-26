@@ -17,7 +17,7 @@ Install through App Loader, review the source and readiness result, and assign a
 
 | Requirement | Declaration at this snapshot |
 | --- | --- |
-| Required applications | [Shopping](purchasing.md), [Smart Home](home.md), [Finance](finance.md), [Little Monsters](little-monsters.md), [Movies & TV](movies.md), [Spotify](spotify.md), [Travel](travel.md), [AI Office](presentations.md), [Calendar Preparation](calendar.md), [Circuit Lab](circuit-lab.md), [Intelligent Communication](email-summarizer.md) |
+| Required applications | [Shopping](purchasing.md), [Smart Home](home.md), [Finance](finance.md), [Movies & TV](movies.md), [Spotify](spotify.md), [Travel](travel.md), [AI Office](presentations.md), [Calendar Preparation](calendar.md), [Circuit Lab](circuit-lab.md), [Intelligent Communication](email-summarizer.md) |
 | Required connectors | None declared |
 | Required tools | None declared |
 | Optional applications | None declared |

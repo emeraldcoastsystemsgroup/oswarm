@@ -125,12 +125,10 @@ row grows without bound:
   [Social](catalog/social.md) (`1.8.0`, `pkg_social`) enforce literal `ENABLE` and
   `FORCE ROW LEVEL SECURITY` plus natural anti-duplication unique indexes on legacy `public`
   tables alongside normalized `native: relational` schemas and `pool.relational` adapters.
-- **Operations, classroom rosters and decomposed RAG chunks:**
+- **Operations and decomposed RAG chunks:**
   [Intelligent Operations](catalog/intelligent-operations.md) (`1.10.0`,
   `pkg_intelligent_operations`, 35 `scope_key`-led tables plus literal Forced RLS across all 34
-  `operations_*` tables), [Little Monsters](catalog/little-monsters.md) (`1.11.0`,
-  `pkg_little_monsters`, 39 `scope_key`-led tables with 71 composite `scope_key`-led foreign keys,
-  `<= 64 KiB` classroom RAG chunks, and literal Forced RLS across all 36 `lm_*` tables), and
+  `operations_*` tables), and
   [Print Ingest](catalog/print-ingest.md) (`0.6.0`, `pkg_print_ingest`, 7 `scope_key`-led tables
   plus literal Forced RLS on `print_intake` and `print_intake_rule`, decomposing
   `native_rag_collections` mega-rows into normalized collection, document, and `<= 32 KiB` chunk
