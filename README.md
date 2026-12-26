@@ -15,7 +15,7 @@ The tour shows the running product with sample data. With sound:
 
 | | |
 | --- | --- |
-| [![Home: a week's schedule, the shopping list and recent work for a sample household.](docs/assets/screens/home.webp)](docs/assets/screens/home.webp) **Home** keeps the day, the lists and recent work together. | [![Little Monsters: three study games behind a warm-up question.](docs/assets/screens/little-monsters.webp)](docs/assets/screens/little-monsters.webp) **Little Monsters** has lessons, flashcards, games and a tutor. |
+| [![Home: a week's schedule, the shopping list and recent work for a sample household.](docs/assets/screens/home.webp)](docs/assets/screens/home.webp) **Home** keeps the day, the lists and recent work together. | **Publishing Studio** composes multi-page documents and Typst layouts with exact PDF previews. |
 | [![Intelligent Career: new job matches and the state of every application.](docs/assets/screens/career.webp)](docs/assets/screens/career.webp) **Intelligent Career** scores openings against your own profile. | [![Intelligent Operations: the health of a server, its cluster and its databases, with two alerts.](docs/assets/screens/operations.webp)](docs/assets/screens/operations.webp) **Intelligent Operations** follows an alert down to its cause. |
 | [![CAD Studio: a mounting plate with five holes, its feature tree and its revisions.](docs/assets/screens/cad-studio.webp)](docs/assets/screens/cad-studio.webp) **CAD Studio** rebuilds solid geometry (Open CASCADE) with each feature. | [![Circuit Lab: the current through an LED over time, and the solver's readings.](docs/assets/screens/circuit-lab.webp)](docs/assets/screens/circuit-lab.webp) **Circuit Lab** compiles the sketch and solves the circuit with ngspice. |
 
@@ -27,7 +27,6 @@ containers of their own; see [engineering applications](#engineering-application
 | Part of your day | Applications to explore | Work they support |
 | --- | --- | --- |
 | Home and everyday life | Calendar, Smart Home and Marquee | Organize your day, find connected devices and plan what to watch. |
-| Learning | Little Monsters | Lessons, practice, flashcards and a tutor working with class materials. |
 | Work and opportunity | Intelligent Career, Intelligent Trades, Finance, Business Ledger and Intelligent Operations | Organize a job search, test quant strategies in a paper book, manage household money and double-entry books, and investigate operational alerts. |
 | Create and make | Create, Presentations, Scene Studio and CAD Studio | Work on images, decks, 3D scenes (including desktop Blender over Orbit) and engineering documents in the applications that own them. |
 
